@@ -1,0 +1,12 @@
+# Overview
+To be written...
+
+# Discussion
+
+11. Should we include roguelike cursed/uncursed/blessed items?
+	A. Include the system just like in rogue.
+	B. Included some cursed items that when equipped cannot be taken off and may have harmful effects, but most items are already identified when you find them.
+C. Same as B but if a cursed item is “uncursed” not only can you take it off, but it may have superior properties than most equipment. (goes from cursed to blessed basically.)
+D. No cursed items.
+
+Devin: I’m in favor of A, B, or C; I think this is a traditional characteristic of roguelike games, but I might be mistaken.  However, I don’t feel too strongly about this. 
