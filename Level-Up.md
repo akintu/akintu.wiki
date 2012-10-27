@@ -21,3 +21,14 @@ Devin: I hadn’t thought of a combination of a soft cap with infinite leveling.
 	- Fixed: Stats are only gained via gear, unless we implement a soft cap upon which exceeding this soft level cap we switch to either manual or automatic stat gains at levelup.
 
 Devin: I slightly prefer automatic at levelup as it will allow for more class distinguishment than letting players put points wherever they like.  However, I also like tomes additionally both because they are a neat rare item option and because they give some choice to the player as to whether the Fighter wants to exchange the +Cunning tome with the rogue for some item of his or use it himself to gain bonuses that aren’t totally suited to his class but fit a desired playstyle.
+
+3. What method of levelup should we implement?  Options Devin has thought of:
+	- Levelup with decisions: A levelup panel becomes available and the player may choose from some options to enhance their character while other benefits may be automatic.
+	- Levelup with no decisions: A levelup notice becomes available and the player may view the benefits gained from that level.
+	- Nearly silent levelup: A levelup notice becomes available but the statistics are silently updated and no in-depth notification is granted (much like NetHack.)
+
+Kyle: See above.  I like decisions because they get the player invested.  Outside of spells though, I’m not sure I can think of many decisions that would really make sense tied to level.  (I’ve always hated the act of assigning attribute points on levelup though, because maybe I discover later on that my playstyle isn’t as fun as I first thought.  I don’t want to be stuck with previous decisions, but it makes no sense to just reverse character development from previous levels as if they never happened)
+
+Devin: I can think of many ways to make decisions tied to levelups that aren’t just spells and abilities.  Most of those ideas ignore stat point allocation.  I’ll go into this more in a separate question but I think we agree that decisions make for depth and fun.
+
+Colton: Definitely decision-based.  And I don’t care either way for attributes, though I think Kyle makes good points.
