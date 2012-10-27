@@ -12,3 +12,15 @@
 Devin: I personally like A & C, with the potions being less frequently used.  
 
 Colton: I can get on board with this.  A & C are good.  (But I’d be down with other ideas, too)
+
+1. What resource/management system should we use for caster classes?  Options Devin has thought of:
+	- Mana: spells cost different amounts of mana, which may or may not replenish automatically.
+	- # of casts: similar to Dungeons and Dragons, each spell has its own finite number of casts per “day”.
+	- Cooldown only: each spell has its own cooldown counter that must be reloaded before used again.
+	- Wands only: caster classes start with, and are more proficient with, wands which cast their spells for them and have finite charges.  They must discover new wands as they progress to continue casting spells.
+
+Kyle: Roguelike tradition dictates mana cost only, no cooldown.  The main problem with this approach is downtime from waiting for it to regenerate, and annoyance in carrying around a half-ton of mana potions.  I don’t know about all the roguelikes, but in Moria at least, you can simply execute a “Rest until recovered” command to fast-forward until you’re completely recharged.  Obviously, this would have issues in a realtime environment.  Cooldown only is an intriguing approach, and Guild Wars 2 at least mostly follows this school of thought.  I like it, but the biggest drawback to that is that it does kind of incentivize just hitting every button every time it’s available.  My idea is to go straight mana.  Since we have such a clear distinction between in and out of combat (zooming) and the player would presumably either wait for regeneration or drink a pot if they were in the game, why not just cut out the middleman and reset all resources at the end of each fight automatically?  And I mean that question sincerely.  I’m by no means an experienced game designer, I just have an idea, and want to know if others can think of a reason that it doesn’t make sense.  
+
+Colton: I like this idea.  I *hated* having to eat and drink in WoW, much preferred the quick recharge on GW1.  
+
+Devin: I think I will move this (and other questions) that seem settled to a “Settled Questions” section.  I preferred the mana system as well.  I think some spells may need a cooldown as well as a mana and AP cost, but that shouldn’t be the primary limiting factor.
