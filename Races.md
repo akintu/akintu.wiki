@@ -4,11 +4,13 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 
 > Human: 
 > 	+ Tiny HP Bonus, otherwise balanced.
+
 > Dwarf:
 > 	+ Bonus Constitution
 > 	+ Bonus Awareness
 > 	- Penalty to Sorcery
 > 	- Penalty to Magic Resist (in addition to that reduced by the lower Sorcery)
+
 > Elf:
 > 	+ Bonus Sorcery
 > 	+ Bonus Ranged Accuracy
