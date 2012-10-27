@@ -7,21 +7,34 @@ Welcome to the akintu wiki!
 ## General Mechanics
 
 [[Ability Points]]
+
 [[Character Creation]]
+
 [[Death Penalty (Softcore)]]
+
 [[Dual Wielding]]
+
 [[Elemental Resistances]]
+
 [[Level Up]]
+
 [[Races]]
+
 
 ## Class Mechanics
 
 [[Wizard Spells]]
+
 [[Mana System]]
+
 [[Character Classes]]
+
 
 ## Item Mechanics
 
 [[Armor Dodge Mechanics]]
+
 [[Crafting Socketing]]
+
 [[Cursed Items]]
+
