@@ -1,5 +1,7 @@
 # Overview TBA #
 
+Write an overview
+
 # Discussion #
 
 2. Mana Recovery: As we will be using a mana based system for spellcasters, the issue of mana regeneration becomes a question of interest.  Let us go with the assumption that the mana state is reset at the end of combat (whether that means full mana or empty...) These options aren’t really mutually exclusive, so let’s discuss which combinations we like.
