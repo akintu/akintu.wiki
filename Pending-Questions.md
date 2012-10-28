@@ -25,3 +25,5 @@ The following are questions that currently need to be discussed (regarding game 
 - How should monster and character orientation be handled?  Will we be able to find enough sprites to indicate which way a character or monster is facing?  (We can dumb down a couple of existing abilities that require this if it ends up being too much of a hassle.)
 
 - Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
+
+- Should characters be able to switch weapons in combat?  Should they be able to concurrently wield ranged and melee weapons?  What penalty, if any should the players have when switching weapons in combat?  An AP cost?
