@@ -29,3 +29,35 @@ The following are questions that currently need to be discussed (regarding game 
 - Should characters be able to switch weapons in combat?  Should they be able to concurrently wield ranged and melee weapons?  What penalty, if any should the players have when switching weapons in combat?  An AP cost?
 
 - Should Rangers have limited clerical magic?
+
+# Misc
+
+- I will switch to using the term armor penetration instead of damage reduction reduction, as Kyle suggested.  If you find a place where it is unclear what is meant possibly due to the use of the former term, please let me know and I'll fix it and clear up the language.
+
+- I need to clear up the difference between a couple identically named mechanics...  
+
+Strength fuels a derived statistic "Bonus physical damage" which is applied in some fashion to almost all ranged and melee attacks.  A smaller weapon such as a dagger might only give you 25% of that bonus damage, while a greatsword might give you 125%.  That damage is applied as a range of numbers from 1/2 to the full number listed.
+
+Now, the bonus damage rolled at this point needs a name.  It is modified by many abilities such as Mighty Blow (see: [[Fighter]]) which adds 40% to that bonus damage rolled.  Note that this happens multiplicatively.  Let's go through a couple of examples to clarify what this does and does not mean.  For both examples, the character will use a fictional ability called Devin Strike that gives +400% bonus to strength contributed damage, and is equipped with a greatsword and magical bracers that increase all damage by 10%.  We will assume the character always hits his target.
+
+Example: Greatsword deals 20 damage on its base damage roll.  The character has a bonus damage stat of 10.  Greatswords contribute 125% of this bonus damage to hits.  Thus the bonus damage is a roll between 6 and 12.  Lets say an average value of 9 was rolled for this bonus damage.  Devin Strike lends +400% to this  roll, making the bonus damage total a ceil(9 * 5.00) = 45.  The overall damage is now a 65.  The bracers will now come into play and add 10% making the final damage ceil(65 * 1.10) = 72 damage.
+
+Example of how it **doesn't** work: Greatsword deals 20 damage on its base damage roll.  The character has a bonus damage stat of 10.  Greatsword contributes 125% of bonus damage to hits.  Devin Strike (incorrectly) adds 400% to this percentage, leaving the greatsword contributing 525% of the bonus damage stat.  The roll is between 26 and 52.  An average value of 39 happens to be rolled for this bonus damage.  Total damage is now 59.  Bracers then add 10% making the total damage ceil(59 * 1.10) = 65 damage.
+
+Another example, using a dagger with 25% contribution and Devin Strike still...
+
+**Works this way**
+Dagger deals 6 damage.  Bonus damage stat of 16.  Range of bonus damage = 2 to 4.  Rolls average of 3.  +400% = 12.  Total = 18, +10% bracer bonus = 20.  
+
+**Doesn't work the following way**
+Dagger deals 6 damage.  Bonus damage stat of 16.  Range of bonus damage due to Devin Strike = 42 to 84.  Rolls average of 63.  Total = 69.  +10% bracer bonus = 76.   
+
+As you can see, the difference is more dramatic when the %strength contribution is smaller from the weapon.  Here is what I need:
+
+- A name for the bonus damage derived stat (from strength).
+
+- A name for the %contribution of the previous item from weapons.
+
+- A name for the %bonus to the previous item primarily from skills.
+
+- Possibly a name for overall damage contribution, including base weapon damage. (It came from the Bracers in those examples.)
