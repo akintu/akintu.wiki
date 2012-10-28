@@ -100,7 +100,7 @@ class.
 21 Superhero    Magician     Curate(5th)  Senior Rogue Tracker(5th) Defender-3
 22 Knight       Enchanter    Curate(6th)  Chief Rogue  Tracker(6th) Defender-4
 23 Superior Knt Warlock      Curate(7th)  Prime Rogue  Tracker(7th) Defender-5
-24 Gallant Knt Sorcerer     Curate(8th)  Low Thief    Tracker(8th) Defender-6
+24 Gallant Knt  Sorcerer     Curate(8th)  Low Thief    Tracker(8th) Defender-6
 25 Knt Errant   Necromancer  Curate(9th)  Thief(1st)   Tracker(9th) Defender-7
 26 Guardian Knt Mage(1st)    Canon(1st)   Thief(2nd)   Guide(1st)   Defender-8
 27 Baron        Mage(2nd)    Canon(2nd)   Thief(3rd)   Guide(2nd)   Warder(1st)
