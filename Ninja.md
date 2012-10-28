@@ -37,4 +37,22 @@ The styles are set up to encourage a different feel to different ninjas, such th
 - A hybrid style that has some of the benefits of each of the others.  Additionally, is capable of dealing with multiple foes at once better than the other styles.
 
 # Abilities
-To be written...
+Ninja learn an ability every level, except for on levels divisible by 5.  On those levels they must choose from an ability pool specific to their martial style.
+
+## Starting skills:
+
+- Movement: 3 AP
+- Base Attack: 5 AP
+- Ranged Attack: 6 AP
+- Conceal: 11 AP :: (When used out of combat, is treated like stealth for purposes of avoiding encounters.  When used in combat, does not fool monsters but does grant a 35% chance to have physical attacks *miss*, which is rolled before normal accuracy vs. dodge.  Attacks performed while concealed each have a 50% chance of breaking concealment; otherwise it lasts until the end of combat.  Movement costs 6 AP while concealed.)
+
+## Level 2 unlocked options: (Choose One)
+
+### Active Abilities:
+tbd
+
+### Passive Abilities:
+tbd
+
+### Upgraded Abilities: 
+tbd
