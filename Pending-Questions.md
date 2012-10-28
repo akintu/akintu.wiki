@@ -27,3 +27,5 @@ The following are questions that currently need to be discussed (regarding game 
 - Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
 
 - Should characters be able to switch weapons in combat?  Should they be able to concurrently wield ranged and melee weapons?  What penalty, if any should the players have when switching weapons in combat?  An AP cost?
+
+- Should Rangers have limited clerical magic?
