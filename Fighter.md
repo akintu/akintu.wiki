@@ -9,10 +9,10 @@ Every level divisible by 3 allows for two skills to be chosen.
 
 ## Starting skills:
 
-Movement: 4 AP
-Base Attack: 5 AP
-Mighty Blow: 9 AP ::: (Attack Accuracy - 5, Strength bonus damage + 40%)
-Brace: 2 AP ~Ends turn~ ::: (DR + 5%)
+- Movement: 4 AP
+- Base Attack: 5 AP
+- Mighty Blow: 9 AP ::: (Attack Accuracy - 5, Strength bonus damage + 40%)
+- Brace: 2 AP ~Ends turn~ ::: (DR + 5%)
 
 ## Level 2 unlocked options: (Choose One)
 
