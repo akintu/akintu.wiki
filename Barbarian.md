@@ -38,7 +38,7 @@ Barbarians earn an ability every level.
 - Improved Giant Blow: Strength bonus damage further increased by 15% (total = +80%)
 
 ### Upgraded Passives:
-- Blood Glory II: When health is below 31% of Maximum, +23% to all damage dealt.
+- Blood Glory II: When health is below 31% of Maximum, +15% to all damage dealt.
 
 ## Level 4 Options: (Choose one)
 
