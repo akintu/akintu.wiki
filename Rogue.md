@@ -2,6 +2,7 @@
 To be written...
 
 # Starting Statistics
+To be written...
 
 # Abilities
 Every level divisible by 4 allows for two skills to be chosen.
