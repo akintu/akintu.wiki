@@ -1,14 +1,20 @@
 # Overview
 
-Ranged weapons are capable of hitting enemies from more than 1 tile away.  Enemies will only have 10% of their typical chance to dodge an attack against ranged attacks.  (It is rather difficult to dodge an arrow!)  As a consequence, there must be few disadvantages to ranged combat.
+## History
 
-First, ranged weapons have an inherent chance to miss outright.  This is rolled before the accuracy vs. dodge.  The typical value of miss chance is 30%.  Rangers start with a passive ability that reduces this to 15%.  High levels of Dexterity can reduce this penalty.  However, the stronger the weapon used, the harder the inherent chance to miss is to overcome with Dexterity.
+Previously, I had intended to have ranged weapons only affected by 10% of dodge.  However, this led to a complicated system with some issues and curious results (it became optimal for a Ranger to ignore Dexterity altogether!)  As such, as silly as it seems, characters will use the same dodging mechanic to avoid attacks from missile weapons as they will for melee attacks.  
 
-Second, using a ranged weapon against an enemy in melee range of you incurs an additional 20% chance to miss, leaving most classes with a 50% miss chance (and Ranges with 35%.)  Rangers have a passive ability that can reduce or completely remove this melee penalty.  
+If you notice any references to the old system, please let me know and I will correct them.
 
-Third, most ranged attacks deal only piercing damage.  This becomes a problem against a few enemies like big jelly cubes that are very resistant to piercing and slashing damage.  Slings are an alternative in that situation but they deal quite a bit less damage than bows and crossbows.  
+## New System
 
-Fourth, because the bonus damage dealt via bows and slings comes purely from strength but all of the accuracy comes from Dexterity, ranged classes are forced to divide their attribute priorities between hitting the enemy at all and dealing significant damage.  Luckily, because dodge is such a minor factor to overcome with ranged weapons, Dexterity's main role is to just beat the miss rate on the player's weapon.  Thus, at higher levels or against very agile foes, ranged attacks will become significantly **more** accurate.
+Ranged weapons are capable of hitting enemies from more than 1 tile away.
+
+Using a ranged weapon against an enemy in melee range of you incurs a 20% chance to miss unless modified by an ability.  This miss chance is rolled before the normal accuracy vs. dodge rating roll.
+
+Most ranged attacks deal only piercing damage.  This becomes a problem against a few enemies like big jelly cubes that are very resistant to piercing and slashing damage.  Slings are an alternative in that situation but they deal quite a bit less damage than bows and crossbows.  
+
+Because the bonus damage dealt via bows and slings comes purely from strength but all of the accuracy comes from Dexterity, ranged classes are forced to divide their attribute priorities between hitting the enemy at all and dealing significant damage.
 
 # Weapon Types
 
