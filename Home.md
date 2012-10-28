@@ -8,6 +8,8 @@ Welcome to the akintu wiki!
 
 [[Ability Points]]
 
+[[Attributes]]
+
 [[Character Creation]]
 
 [[Death Penalty (Softcore)]]
@@ -19,8 +21,6 @@ Welcome to the akintu wiki!
 [[Level Up]]
 
 [[Races]]
-
-[[Attributes]]
 
 ## Class Mechanics
 
@@ -39,3 +39,4 @@ Welcome to the akintu wiki!
 
 [[Cursed Items]]
 
+[[Weapon Properties]]
