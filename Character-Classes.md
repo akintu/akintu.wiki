@@ -28,3 +28,5 @@ Less typical ideas...
 
 - [Scout](https://github.com/basepi/akintu/wiki/Scout): Has moderate AP, some melee skills, some ranged skills, medium/low HP, capable of placing traps, excellent at detecting traps. 
 (Less HP and ranged skills than ranger, but has even better trap detection, melee skills, and is able to place traps.)
+
+Kyle: Love a lot of these.  Always thought battlemage sounds fun.  Some of the "Less typical" classes, I have a hard time visualizing how they differ from the more traditional counterparts.  I think each class should be unique and distinct from the other classes in some way.  I'll come up with some ideas of my own here in the future.
