@@ -3,15 +3,22 @@ To be written...
 
 # Discussion
 
-10. How should elements/resistances work?
-	Part 1
-A. We should have many elements each with their own resistances: fire, cold, electrical, acid/poison, holy/divine, negative/evil, magical/arcane. (Taken from D&D except no “positive”)
-	B. We should have a few elements/resistances to simplify things: fire, acid/poison, magical/arcane, holy?
-C. We should have as few elements/resistances as possible: acid/poison, magical/arcane
-Part 2 (Not necessarily mutually exclusive.)
-D. Elemental resistance reduces damage by a flat percent such as 15% fire reduction.     Resistance would be capped at a maximum such as 80%.
-E. Elemental resistance reduces damage by a flat number such as -5 from fire damage.
-F. Elemental resistance is a rating that scales downward with level and reduces by a percent such as in MMOs.
-G. Elemental resistance is a rating with diminishing returns that simply decides if all damage of that type is ignored completely.
+1. How should elements/resistances work? Part 1
+ 1. A. We should have many elements each with their own resistances: fire, cold, electrical, acid/poison, holy/divine, negative/evil, magical/arcane. (Taken from D&D except no “positive”)
+ 2. B. We should have a few elements/resistances to simplify things: fire, acid/poison, magical/arcane, holy?
+ 3. C. We should have as few elements/resistances as possible: acid/poison, magical/arcane
+2. Part 2 (Not necessarily mutually exclusive.)
+ 4. D. Elemental resistance reduces damage by a flat percent such as 15% fire reduction.     Resistance would be capped at a maximum such as 80%.
+ 5. E. Elemental resistance reduces damage by a flat number such as -5 from fire damage.
+ 6. F. Elemental resistance is a rating that scales downward with level and reduces by a percent such as in MMOs.
+ 7. G. Elemental resistance is a rating with diminishing returns that simply decides if all damage of that type is ignored completely.
 
 Devin: I like option A.  I also like a combination of D and E but if I had to choose between those two, I would select D as it would be simpler. 
+
+Kyle: Another topic I lack strong feelings about.  I think D sounds the best, and my reasoning is entirely due to its simplicity.  I like having a pretty good diversity of elemental effects, personally.  However, I've always kind of liked Final Fantasy's model of having all the elements come in pairs, like for example:
+* Fire / Ice
+* Lightning / Earth
+* Dark / Light (Evil / Holy)
+I can't really think of an opposite for Arcane, though I like the thought of having four pairs.  The thing I like about this is that if you run across a fire monster, you know the best way to defeat it is by using ice spells, Ice arrows, frost-enchanted weapons, etc.
+
+On the other hand, it's a little cheap that a mage might have an offensive spell for each of those elements to call upon, but the fighter wouldn't have a cache of elemental weapons with each of those effects.  One possible way around that might be to only give the mage fire, ice, and lightning spells.  Only give the cleric dark, light, and ice effects.  Give fighters a spell to grant their weapons an elemental infusion of ice or earth.  (If it enhances their weapons, they'd probably be "interested" enough to learn one or two spells, right?)  Give rogues a burst of lightning every 3rd hit due to them attacking lightning fast, etc.
