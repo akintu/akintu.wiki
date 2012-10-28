@@ -35,6 +35,8 @@ Welcome to the akintu wiki!
 
 [[Armor Dodge Mechanics]]
 
+[[Armor Properties]]
+
 [[Crafting Socketing]]
 
 [[Cursed Items]]
