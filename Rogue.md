@@ -50,7 +50,7 @@ Every level divisible by 4 allows for two skills to be chosen.
 - Agile Position: 5 AP ~ends turn~ ::: +15 Dodge rating for 1 turn.
 	
 ### Passive Abilities:
-- Minimize I: Dodge Rating now applies 20% of its effect vs. ranged attacks (from 10%)
+- Minimize I: +10 Dodge Rating vs. ranged attacks
 - Discerning Eyes I: +5 Trap Awareness, +1 Effective Cunning vs. disarming traps
 
 ### Improved Abilities:
