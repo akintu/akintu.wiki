@@ -13,3 +13,5 @@ Write an overview here.
 Colton: Damage Reduction (in my opinion).  MMO or the top one, either will work.  Numbers could be played with, but I definitely like having armor be constant reduction, dodge be RNG reduction.  
 
 Devin: I have begun laying out abilities and stats according to the first option.  Please let me know if there are any serious concerns regarding this before I write up too many more pages based on this choice.
+
+Kyle: I like the first option too.  As a side note, let's refer to "Damage reduction reduction" (DR redux) as "Armor penetration", a la League of Legends.
