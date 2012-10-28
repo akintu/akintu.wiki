@@ -41,4 +41,6 @@ Welcome to the akintu wiki!
 
 [[Cursed Items]]
 
+[[Ranged Combat]]
+
 [[Weapon Properties]]
