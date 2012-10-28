@@ -30,6 +30,8 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 > 	- Large Penalty to Piety
 > 	- Penalty to Cunning
 
+Kyle: I generally like these so far, though I think that constitution and poison resistance should be entirely separate stats, and sorcery and magic resist too.  I think linking some stats creates confusion and unnecessary complexity.
+
 # Race discussion: #
 
 1. Do we want races? Some options Devin has thought of:
