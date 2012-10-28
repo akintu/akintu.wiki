@@ -20,16 +20,20 @@ Because the bonus damage dealt via bows and slings comes purely from strength bu
 
 ## Bows
 
-Bows come in two varieties, short bows and longbows.  Short bows have a range of 5 tiles (remember, you can move 2 tiles for one movement action) while longbows have a range of 8 tiles.  Longbows require more Strength to use.  Furthermore, only Rangers and Fighters can use longbows.  Fighters must learn a passive ability to be able to use them.
+Bows come in two varieties, short bows and longbows.  Short bows have a range of 5 tiles (remember, you can move 2 tiles for one movement action) while longbows have a range of 8 tiles.  Longbows require more Strength to use.  Furthermore, only [[Ranger]]s and [[Fighter]]s can use longbows.  Fighters must learn a passive ability to be able to use them.
 
 Both varieties of bows use strength to grant bonus damage, making them more suitable for very late game combat than crossbows.
 
 ## Crossbows
 
-Crossbows have a very short range of 4 tiles but require little strength to use.  Rangers, Fighters, Rogues, and Barbarians may use crossbows without learning any passive ability. 
+Crossbows have a very short range of 4 tiles but require little strength to use.  [[Ranger]]s, [[Fighter]]s, [[Rogue]]s, and [[Barbarian]]s may use crossbows without learning any passive ability. 
 
-Crossbows do not deal bonus damage from Strength.  They do not deal bonus damage from attributes at all.  This leaves them as an option for low Strength Rangers and Rogues.  Crossbows tend to deal higher base damage than bows to compensate.
+Crossbows do not deal bonus damage from Strength.  They do not deal bonus damage from attributes at all.  This leaves them as an option for low Strength [[Ranger]]s and [[Rogue]]s.  Crossbows tend to deal higher base damage than bows to compensate.
 
 ## Slings
 
-Slings deal significantly less damage than either bows or crossbows but do benefit from Strength a small amount.  Slings have a range of 4 like crossbows.  They can be used by any class.  The primary reason a Ranger would choose to use a sling occasionally would be to deal bludgeoning damage, which they cannot deal with crossbows or bows.  Wizards may sometimes choose to use slings to deal physical damage against a target that is heavily magic resistant, or when their mana is exhausted.
+Slings deal significantly less damage than either bows or crossbows but do benefit from Strength a small amount.  Slings have a range of 4 like crossbows.  They can be used by any class.  The primary reason a [[Ranger]] would choose to use a sling occasionally would be to deal bludgeoning damage, which they cannot deal with crossbows or bows.  [[Wizard]]s may sometimes choose to use slings to deal physical damage against a target that is heavily magic resistant, or when their mana is exhausted.
+
+## Shuriken
+
+Shuriken deal almost as much damage as bows (and also benefit from strength bonus damage) but have a chance, dependent on the shuriken, of passing through targets to hit ones behind them (in a straight line.)  Only [[ninja]]s may use shurikens.  
