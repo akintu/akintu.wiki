@@ -15,10 +15,10 @@ Colton: I like the idea of low, slow leveling for ability levels -- however, onc
 Devin: I hadn’t thought of a combination of a soft cap with infinite leveling.  I definitely like that idea.  
 
 Kyle: I like low and slow too.  Two things though:
-1. I think there should be a low and fast "Demo mode" so that we can actually show character advancement in a small time frame on demo day.  Maybe make it an option you can toggle per server.
-2. I don't see the point in advancement past the "soft cap" once you've got all your abilities.  At that point, you gain stats, and then the scaling system gives stats to the monsters, so that the net change is 0.  Am I missing something here?
+ 1. I think there should be a low and fast "Demo mode" so that we can actually show character advancement in a small time frame on demo day.  Maybe make it an option you can toggle per server.
+ 2. I don't see the point in advancement past the "soft cap" once you've got all your abilities.  At that point, you gain stats, and then the scaling system gives stats to the monsters, so that the net change is 0.  Am I missing something here?
 
-7. How are stat gains handled? Options are not necessarily mutually exclusive
+How are stat gains handled? Options are not necessarily mutually exclusive
 	- Chosen at levelup: A set number of points are set aside for the player to distribute each levelup.
 	- Automatic at levelup: A preset stat distribution based on class (race?) will be assigned each levelup.  A screen notifying exactly what changed will be set up.
 	- Tomes: Very rare tomes can be found in the dungeons that will permanently give a small boost to a single statistic.
