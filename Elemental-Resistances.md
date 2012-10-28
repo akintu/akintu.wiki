@@ -19,6 +19,7 @@ Kyle: Another topic I lack strong feelings about.  I think D sounds the best, an
 * Fire / Ice
 * Lightning / Earth
 * Dark / Light (Evil / Holy)
+
 I can't really think of an opposite for Arcane, though I like the thought of having four pairs.  The thing I like about this is that if you run across a fire monster, you know the best way to defeat it is by using ice spells, Ice arrows, frost-enchanted weapons, etc.
 
 On the other hand, it's a little cheap that a mage might have an offensive spell for each of those elements to call upon, but the fighter wouldn't have a cache of elemental weapons with each of those effects.  One possible way around that might be to only give the mage fire, ice, and lightning spells.  Only give the cleric dark, light, and ice effects.  Give fighters a spell to grant their weapons an elemental infusion of ice or earth.  (If it enhances their weapons, they'd probably be "interested" enough to learn one or two spells, right?)  Give rogues a burst of lightning every 3rd hit due to them attacking lightning fast, etc.
