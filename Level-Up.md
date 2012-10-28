@@ -18,6 +18,12 @@ Kyle: I like low and slow too.  Two things though:
  1. I think there should be a low and fast "Demo mode" so that we can actually show character advancement in a small time frame on demo day.  Maybe make it an option you can toggle per server.
  2. I don't see the point in advancement past the "soft cap" once you've got all your abilities.  At that point, you gain stats, and then the scaling system gives stats to the monsters, so that the net change is 0.  Am I missing something here?
 
+Devin: I am strongly in favor of a system where there are areas with set levels.  That is, while certain regions in the game are scaled to your level *when you discover them*, others have fixed levels.  Thus, we may create silly-powerful monsters in set pseudo-random dungeons just for players that want to power up to face them.  Or perhaps the content in the 1-20 range is a little too tough for some players who would prefer to overlevel to face those foes.  Thus, I would prefer to see both content that scales right to your level as well as areas (clearly marked) that have fixed level ranges.
+
+Furthermore, if a character has a tendency to gain tons of Strength but little Constitution, it might be interesting to see how your level 1,000 character performs differently than your level 25 character.  Each class will become more polarized via statistics than before.
+
+In the end, I would prefer infinite leveling be a secondary feature.
+
 How are stat gains handled? Options are not necessarily mutually exclusive
 	- Chosen at levelup: A set number of points are set aside for the player to distribute each levelup.
 	- Automatic at levelup: A preset stat distribution based on class (race?) will be assigned each levelup.  A screen notifying exactly what changed will be set up.
