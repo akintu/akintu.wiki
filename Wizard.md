@@ -1,0 +1,93 @@
+# Role
+To be written...
+
+# Starting Statistics
+To be written...
+
+# Wizard Spell Learning
+To be written...
+
+# Abilities
+Wizards choose one ability on every level divisible by four.
+
+## Starting Abilities:
+
+- Basic Attack: 9 AP
+- Movement: 8 AP
+- Meditate: 15 AP ( Recover 20% Mana )
+- Focus: 2 AP ~Ends Turn~ ( Recover 1% Mana, Effective Sorcery next turn +5 )
+
+## Level 4 Options: (Choose One)
+### Passive Abilities:
+- Reservoir I: +15 Maximum Mana
+- Survivor I: +10 Maximum Hit Points
+- Digestion I: +10% Healing/Mana Potion Effect
+- Speed Walking I: Movement AP cost reduced by 1 (Total = 7AP)
+- Sling Proficiency I: +3 Attack Accuracy, -2 AP cost of attacks with slings.
+
+### Improved Abilities:
+- Improved Meditation: +5% Mana recovered, - 1 AP cost (Totals= 14 AP, 25% Mana)
+- Improved Focus: +1% Mana recovered, Sorcery +2 (Totals=2% Mana, +7 Sorcery)
+
+## Level 8 Options: (Choose One)
+
+### Passive Abilities:
+- Walking Meditation I: Recover 2% Mana when moving.
+
+### Improved Passive Abilities:
+- Reservoir II: +30 Maximum Mana (total)
+- Survivor II: +20 Maximum HP (total)
+- Digestion II: +20% Healing/Mana Potion Effect (total)
+- Sling Proficiency II: +3 more attack accuracy, -1 additional AP (total=+6 aa, 7AP)
+
+### Improved Abilities:
+- Grand Focus: +1% Mana recovered, Sorcery +2 (Totals=3% Mana, +9 Sorcery)
+	
+## Level 12 Options: (Choose One)
+	
+### Passive Abilities:
+- Arcane Knowledge: Cannot fail to identify items, +10 Magic Resist Rating
+- Sorcerer’s Flair: 5% Chance to regain 50% mana after finishing a spell that takes more than one turn to execute.
+	
+### Improved Passive Abilities: 
+- Reservoir III: +45 Maximum Mana (total)
+- Survivor III: +30 Maximum HP (total)
+- Digestion III: +30% Healing/Mana Potion Effect (total)
+- Sling Proficiency III: +3 Attack accuracy, -1 additional AP (total = +9 Accuracy, 6 AP)
+- Speed Walking II: Movement AP cost reduced by 1 more (Total = 6 AP)
+- Walking Meditation II: Recover 3% Mana when moving.
+
+### Improved Abilities:
+- Grand Meditation: +5% Mana recovered (Totals = 14 AP, 30% Mana)
+
+## Level 16 Options: (Choose One)
+
+### Improved Passive Abilities:
+- Reservoir IV: +60 Maximum Mana (total)
+- Survivor IV: +40 Maximum HP (total)
+- Digestion IV: +40% Healing/Mana Potion Effect (total)
+- Sling Proficiency IV: +3 Accuracy, -1 AP cost (Total = +12 Accuracy, 5 AP)
+- Walking Meditation III: Recover 4% Mana when moving.
+
+### Improved Abilities:
+- Masterful Focus: +1% Mana recovered, Sorcery +5, +5 Magic Resist (Totals = 4% Mana recovery, +14 Sorcery, +5 Magic Resist Rating)
+	
+## Level 20 Options: (Choose One and One “Capstone” Ability)
+	
+### Improved Passive Abilities:
+- Reservoir V: +80 Maximum Mana (total)
+- Survivor V: +60 Maximum HP (total)
+- Digestion V: +50% Healing/Mana Potion Effect (total), - 1 Potion AP cost
+- Sling Proficiency V: +8 Accuracy, -2 AP cost (Total = +20 Accuracy, 3 AP)
+- Walking Meditation IV: Recover 5% Mana when moving
+- Speed Walking III: -1 AP cost when moving (Total = 5 AP)
+
+### Improved Abilities:
+- Masterful Meditation: +5% Mana recovered, -1 AP cost (Totals = 35% Mana, 13 AP)
+
+### Capstone Abilities:
+- Doublecast: 1AP, Cast the same spell twice at no AP/Mana cost.  (Some spells excluded.) [Cooldown 1 Turn]
+- Counter Magic: 1AP, Next turn, reflect and ignore 40% of all damage from any magical
+sources. [Cooldown 1 Turn]
+- Way of the Magi: {Passive} +20 Maximum Mana, +20 Magic Resist, +20% DR, Ranged
+physical attacks have a 30% chance of being ignored.
