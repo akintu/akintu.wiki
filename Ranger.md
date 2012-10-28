@@ -12,7 +12,7 @@ Every level divisible by 4 allows for two skills to be chosen.
 - Movement: 4 AP
 - Base Attack (Melee): 9 AP
 - Base Attack (Ranged): 5 AP
-- Archery (Passive): Base miss rate is 15% instead of the usual 30% with ranged weapons.
+- Archery (Passive): Grants a bonus +5 to Ranged Accuracy
 
 ## Level 2 unlocked options: (Choose One)
 
