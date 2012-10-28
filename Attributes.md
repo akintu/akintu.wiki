@@ -48,12 +48,12 @@ When you lose all HP, you die.
 Used for casting spells.  
 - Increased by: Sorcery (Moderately), Piety (Moderately)
 
-### Melee Chance to Hit (m-CtH): 
-Rolled against enemy armor to determine success on melee hits.
+### Melee Accuracy (mAcc): 
+Rolled against enemy dodge rating to determine success on melee hits.
 - Increased by: Strength (Moderately), Dexterity (Moderately)
 
-### Ranged Chance to Hit (r-CtH): 
-Rolled against enemy armor to determine success on ranged hits.
+### Ranged Accuracy (rAcc): 
+Rolled against enemy dodge rating to determine success on ranged hits.
 - Increased by: Dexterity (Heavily)
 
 ### Bonus Physical Damage (+Phys): 
@@ -84,8 +84,8 @@ Used to resist the effects of some spells completely or to reduce damage from ot
 Used to ignore the effects of a successful hit with a poisoned weapon (or spell?)
 - Increased by: Constitution (Moderately)
 
-### Evasion (Evade): 
-Rolled against melee attacks at full value and against ranged attacks at one tenth value to determine if an attack can be dodged completely.
+### Dodge Rating (Dodge): 
+Rolled against physical attacks to determine if they are avoided completely.
 - Increased by: Dexterity (Heavily)
 
 ### Trap Evade (TEvade): 
