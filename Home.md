@@ -20,6 +20,7 @@ Welcome to the akintu wiki!
 
 [[Races]]
 
+[[Attributes]]
 
 ## Class Mechanics
 
