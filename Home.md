@@ -1,3 +1,5 @@
+"Saying that Akintu is akin to rogue-likes is like saying that rogue-likes are like rogue" --Kyle
+
 Welcome to the akintu wiki!
 
 [[General Resources]]
