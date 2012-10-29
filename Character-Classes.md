@@ -56,7 +56,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Ranger with Wizard = Tactician
   - Ranger with Thief = Rogue
 
-- Wizard Primary: Converts AP (via AP) to Mana
+- Wizard Primary: Converts AP (via attacks) to Mana
   - Wizard with Fighter = Battle Mage
   - Wizard with Thief = Trickster
   - Wizard with Ranger = Arcane Archer
