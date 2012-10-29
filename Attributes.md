@@ -27,6 +27,7 @@ To be filled in
 - Increases the chance of detecting traps.
 - Moderately increases the chance of evading traps.
 - Decreases the chance of being critically hit by an enemy.
+- Kyle: I'm sad there's no Charisma attribute, as that's a traditional stat for improving purchase and sale prices.  What about adding that in as a very small bonus to cunning?  Conceivably, the more cunning you are, the better you are at "fast-talking", even if the shopkeeper doesn't actually like you more.  
 
 ### Piety:
 - Increases magic resistance.
@@ -104,3 +105,11 @@ Used against physical attacks to shave off a percentage of the damage dealt.  Ma
 Used to perform actions and movement.  
 - Increased by certain uncommon items
 - Is capped with at a bonus amount of +25% (20 -> 25)
+
+Kyle:  I can see that you've put a ton of thought into this, so I hate to say this, but think I need to...  It seems way too complex to me.  For one thing, the complexity and interactions of many different attributes might be hard to balance.  For two, I think the most interesting combat systems are ones you can readily understand (and remember).
+
+So here's a first pass on proposed changes.  It makes the system a little more stereotypical, but I think we can still iterate the system and make it unique, without making it so complex.
+* Merge ranged and melee accuracy
+* Merge +Mag and +Heal, Derive (almost?) entirely from Sorcery stat
+* Merge magic and poison resistance (Not sure about.  In my mind, poison is simply one of the "magical" elements)
+* Distinguish +Sorcery from +Piety.  As it is, they both grant +MP, +Heal, and +MRes.  They feel like very similar stats.  What about making +Sorc the offensive magical stat, and +Piety the defensive magical trait?
