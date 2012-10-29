@@ -39,10 +39,10 @@ Devin: With the unlimited respec option we discussed, the ninja issue is no long
 
 We have a primary class and a secondary class.  The combination is given a distinct name and playstyle.  If characters are respeccable, the secondary class may be switched (perhaps at a gold cost.)
 
-- Fighter Primary: +Might +HP
-  - Fighter with Thief = 
-  - Fighter with Wizard = Spellsword
-  - Fighter with Ranger = 
+- Fighter Primary: +Might +HP & Varies with combination
+  - Fighter with Thief = Weapon Master 
+  - Fighter with Wizard = Spellsword (Enchantments)
+  - Fighter with Ranger = Dragoon (Can jump-attack)
 
 - Thief Primary: Stealth
   - Thief with Fighter = Ninja
@@ -50,7 +50,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Thief with Ranger = Assassin
 
 - Ranger Primary: Setting Traps
-  - Ranger with Fighter = Chaos Warrior
+  - Ranger with Fighter = Chaos
   - Ranger with Wizard = Tactician
   - Ranger with Thief = Rogue
 
