@@ -18,3 +18,6 @@ Dodge and Accuracy follow a piecewise function that is hidden from the player (b
 - If dodge is still greater, it then contributes -0.5% down to 5%.
 - If dodge is still greater, it contributes -2% critical chance from that attack (assuming it hits.)
 
+### Notice
+
+The use of reduction on critical chance applies to player attacks against very dodgy monsters, not monster attacks vs. players because monsters can no longer deal critical hits.
