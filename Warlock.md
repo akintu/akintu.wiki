@@ -4,7 +4,7 @@ To be written...
 # Statistics
 
 ## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Cleric:
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Warlock:
 
 - Strength: 12
 - Dexterity: 7
@@ -26,13 +26,13 @@ Fractions of a point are applied only once they total whole numbers.
 - Piety: +5/2
 - Constitution: +3/2
 
-- HP Gained: Base 5 + 2 Cleric Bonus = 7 HP (not including Constitution bonuses)
+- HP Gained: Base 5 + 2 Warlock Bonus = 7 HP (not including Constitution bonuses)
 
 # Spell Learning
 To be written...
 
 # Abilities
-Clerics learn one skill every other level.
+Warlock learn one skill every other level.
 
 ## Starting skills:
 
