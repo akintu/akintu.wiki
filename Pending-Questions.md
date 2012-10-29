@@ -12,10 +12,10 @@ The following are questions that currently need to be discussed (regarding game 
 
 - **The class system revision, if accepted, would remove the need for this question.** Should the [[Barbarian]] and the [[Fighter]] class be combined?  As it is, the two classes feel like two different specs of the same class instead of two totally different character types.  The abilities could be merged (there was some cross-over anyway.)
 
-- **Moved**How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?
+- **Moved** How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?
   - Colton:  If stealthed outside of combat, AI won't move towards the player unless they can detect them.  Originally I was thinking that we force combat if you get adjacent to an enemy, so we can have choke points.  But we can just generate locked doors with a key on the monster to force combat.  If you get into combat while in stealth, you will be spawned randomly on the battlefield just like normal, except you'll be in stealth.
 
-- How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
+- **Moved** How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
   - Colton:  For simplicity and balance, I think there should be no out-of-combat buffs.  Perhaps we make the buffs a little stronger since they have to use action points to cast them at the beginning of battle?
 
 - Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
