@@ -19,12 +19,12 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 Fractions of a point are applied only once they total whole numbers.
 
-- Strength: +2/3
+- Strength: +4/3
 - Dexterity: +0
 - Cunning: +0
-- Sorcery: +1/3
-- Piety: +5/4
-- Constitution: +3/4
+- Sorcery: +2/3
+- Piety: +5/2
+- Constitution: +3/2
 
 - HP Gained: Base 5 + 2 Cleric Bonus = 7 HP (not including Constitution bonuses)
 
