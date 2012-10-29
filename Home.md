@@ -22,6 +22,8 @@ Welcome to the akintu wiki!
 
 [[Elemental Resistances]]
 
+[[Elements]]
+
 [[Level Up]]
 
 [[Races]]
