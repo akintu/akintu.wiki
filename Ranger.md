@@ -1,8 +1,32 @@
 # Role
 To be written...
 
-# Starting Statistics
-To be written...
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Ranger:
+
+- Strength: 12
+- Dexterity: 17
+- Cunning: 12
+- Sorcery: 4
+- Piety: 7
+- Constitution: 10
+
+- Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +2/3
+- Dexterity: +2
+- Cunning: +1
+- Sorcery: +0
+- Piety: +1
+- Constitution: +4/3
+
+- HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 
 # Abilities
 Every level divisible by 4 allows for two skills to be chosen.
