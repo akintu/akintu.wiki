@@ -1,6 +1,33 @@
 # Overview
 To be written...
 
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Ninja:
+
+- Strength: 12
+- Dexterity: 17
+- Cunning: 14
+- Sorcery: 5
+- Piety: 7
+- Constitution: 7
+
+- Starting HP: Base 50 - 4 * 3 Constitution + 10 Ninja Bonus = 48 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +2/3
+- Dexterity: +1
+- Cunning: +1/3
+- Sorcery: +0
+- Piety: +1/2
+- Constitution: +1/2
+
+- HP Gained: Base 5 + 0 Ninja Bonus = 5 HP (not including Constitution bonuses)
+
 # Attributes
 To be written...
 
