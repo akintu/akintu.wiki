@@ -18,14 +18,14 @@ The following are questions that currently need to be discussed (regarding game 
 - How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
   - Colton:  For simplicity and balance, I think there should be no out-of-combat buffs.  Perhaps we make the buffs a little stronger since they have to use action points to cast them at the beginning of battle?
 
-- How should monster and character orientation be handled?  Will we be able to find enough sprites to indicate which way a character or monster is facing?  (We can dumb down a couple of existing abilities that require this if it ends up being too much of a hassle.)
-  - Colton:  If we don't have enough sprites, we photoshop arrows on top of the sprites to indicate orientation.  Doable, no need to dumb down.
-
 - Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
   - Colton:  We will definitely have locks, I don't know about lock-picking, though.  As far as experience goes, I think it would be cool to have experience completely shared among your party as long as you were within 2 (arbitrary) screens of each other.  Monsters would be scaled up enough that hopefully they wouldn't be able to both be winning battles at the same time, they'd have to cooperate.  But I always hated getting experience differences with your friends while playing co op.
 
 
 # Questions that need to be integrated into an article
+
+- How should monster and character orientation be handled?  Will we be able to find enough sprites to indicate which way a character or monster is facing?  (We can dumb down a couple of existing abilities that require this if it ends up being too much of a hassle.)
+  - Colton:  If we don't have enough sprites, we photoshop arrows on top of the sprites to indicate orientation.  Doable, no need to dumb down.
 
 - Should characters be able to switch weapons in combat?  Should they be able to concurrently wield ranged and melee weapons?  What penalty, if any should the players have when switching weapons in combat?  An AP cost?
   - Colton:  Don't care.  Don't care.  There should be a penalty.  Perhaps a whole turn.  Don't care.
