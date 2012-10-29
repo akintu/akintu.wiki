@@ -1,5 +1,9 @@
 # Overview
-To be written...
+
+Elemental resistances function based almost exclusively off of equipment and spells. (a small number of abilities affect them.)  These resistances provide a flat percentage of reduction from damage of that source.  Resistances are capped at 80% reduction for players, much like physical DR.  Resistances above 80% count as a buffer against rare abilities that lower or ignore a portion of elemental resistance.
+
+Resistance enchantments are very common on shields, but can be found on any piece of equipment (although usually not weapons.)  Resistance enchantments can affect specific elements or one of the elemental categories.  See the [[Elements]] page for more details. 
+
 
 # Discussion
 
