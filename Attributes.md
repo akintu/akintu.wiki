@@ -6,9 +6,9 @@ To be filled in
 ## Primary Statistics:
 
 ### Strength: 
-- Increases physical damage with melee and ranged attacks (Excluding crossbows?)
+- Increases physical damage with melee and ranged attacks (Excluding crossbows)
 - Moderately increases chance to hit with melee attacks.
-- Allows the use of heavier armor
+- Increases the amount of equipment you can carry/equip.
 
 ### Dexterity:
 - Increases chance to hit with ranged attacks.
@@ -37,7 +37,6 @@ To be filled in
 ### Constitution:
 - Increases health points.
 - Increases resistance to poison.
-- Slightly decreases the chance of being critically hit by an enemy.
 
 ## Derived Statistics:
 
@@ -65,14 +64,9 @@ Applied to most physical attacks with a modifier percent based on the weapon use
 Applied to spells dealing damage or other harmful effects with a modifier percent based on the spell chosen.
 - Increased by: Sorcery (Heavily) or Piety (Heavily)
 
-
 ### Critical Hit Chance: 
 Used along with weapon type and enemy critical resistance to determine if an attack deals critical damage.  
 - Increased by: Cunning (Heavily)
-	
-### Critical Hit Avoidance: 
-Used to reduce the chance of enemy critical hits being counted as such.  Crits avoided count as regular hits.
-- Increased by: Cunning (Heavily), Constitution (Slightly)
 
 ### Magical Resistance: 
 Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against Magical Power to determine this.
@@ -97,6 +91,10 @@ Used to determine if secret doors/treasure or traps can be seen on the real-time
 ### Damage Resistance (DR%): 
 Used against physical attacks to shave off a percentage of the damage dealt.  Magical weapons may ignore some or all of this.  Has a hard limit at 80% and cannot be reduced below 0%.
 - Increased only by armor or defensive spells (potions?)
+
+### Armor Penetration:
+Used to negate enemy DR when encountered.  Magical weapons will frequently come with this property.
+- Increased by Cunning (slightly), and magical weapons.
 
 ### Ability Points (AP): 
 Used to perform actions and movement.  
