@@ -31,7 +31,7 @@ Southern Tiger grants some DR and bonus HP to Ninjas, filling in a large weaknes
 
 ### Abilities Unlocked
 
-- Undaunted Strike 8 AP : Melee attack with +3 Accuracy, +10% bonus strength damage, and +10% overall damage against large and huge enemies.
+- Undaunted Strike 8 AP : Melee attack with +3 Accuracy, +10% bonus strength damage, and +10% overall damage and armor penetration against large and huge enemies.
 - Deep Root (Passive) : Immune to knockback, +10 HP
 
 ## Level 15
