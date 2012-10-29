@@ -6,8 +6,6 @@ The following are questions that currently need to be discussed (regarding game 
 
 [[Level up]] -- Moved
 
-[[Cursed Items]] -- Moved
-
 # Questions only listed here at the moment
 
 - **The class system revision, if accepted, would remove the need for this question.** Should the [[Barbarian]] and the [[Fighter]] class be combined?  As it is, the two classes feel like two different specs of the same class instead of two totally different character types.  The abilities could be merged (there was some cross-over anyway.)
