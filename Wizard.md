@@ -1,8 +1,32 @@
 # Role
 To be written...
 
-# Starting Statistics
-To be written...
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Wizard:
+
+- Strength: 5
+- Dexterity: 10
+- Cunning: 7
+- Sorcery: 19
+- Piety: 14
+- Constitution: 7
+
+- Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +0
+- Dexterity: +1/2
+- Cunning: +0
+- Sorcery: +3
+- Piety: +2
+- Constitution: +1/2
+
+- HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 
 # Wizard Spell Learning
 To be written...
