@@ -65,6 +65,17 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Critical: Deal +5 arcane damage.
   - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the relatively sizable critical bonus.
 
+- **Arcane Warding** (Mystical)
+  - Cost: 7 MP & 9 AP
+  - Effect: Self-buff; adds 5 to dodge chance, 5% DR, and 5 magic resistance.
+  - Duration: 3 Turns + 1 per 10 spellpower cap 30.
+  - *Why should I choose this spell?* Arcane Warding provides some small defenses that can help you survive in earlier levels.  However, because it also grants some magic resistance, it may be relevant in higher levels when you are looking for ways to survive against powerful wizards.  
+
+- **Mystic Shield** (Mystical)
+  - Cost: 15 MP & 12 AP
+  - Effect: Self-buff; grants 10 + 5 Bonus HP per 10 spellpower cap 80.
+  - Duration: 5 Turns
+  - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower level spell, at later levels it will not be as big of an issue.  This spell stays relevant by allowing a maximum of 50 bonus HP if your spellpower is high enough.  
 
 # Discussion
 
