@@ -4,7 +4,7 @@ The following are questions that currently need to be discussed (regarding game 
 
 [[Death Penalty (Softcore)]]
 
-[[Level up]]
+[[Level up]] -- Moved
 
 [[Cursed Items]] -- Moved
 
