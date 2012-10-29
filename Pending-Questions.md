@@ -1,11 +1,5 @@
 The following are questions that currently need to be discussed (regarding game rules).
 
-# Questions embedded in existing articles
-
-[[Death Penalty (Softcore)]] -- Moved
-
-[[Level up]] -- Moved
-
 # Questions only listed here at the moment
 
 - **The class system revision, if accepted, would remove the need for this question.** Should the [[Barbarian]] and the [[Fighter]] class be combined?  As it is, the two classes feel like two different specs of the same class instead of two totally different character types.  The abilities could be merged (there was some cross-over anyway.)
@@ -29,14 +23,7 @@ The following are questions that currently need to be discussed (regarding game 
   - Colton:  Don't care.  Don't care.  There should be a penalty.  Perhaps a whole turn.  Don't care.
   - Devin: We are probably going to have primary and secondary weapons available for automatic switching and no switching beyond that.
 
-- Should we have races that are more powerful than others but require them to have more experience to level up?
-  - Colton:  I vote no.  Really difficult to balance.  Racials should be very limited in scope.
-  - Devin: Let's plan on keeping it simple then.
-
-
 # Misc
-
-- I will switch to using the term armor penetration instead of damage reduction reduction, as Kyle suggested.  If you find a place where it is unclear what is meant possibly due to the use of the former term, please let me know and I'll fix it and clear up the language.
 
 - I need to clear up the difference between a couple identically named mechanics...  
 
