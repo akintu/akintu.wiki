@@ -36,6 +36,7 @@ The following are questions that currently need to be discussed (regarding game 
 
 - Should Rangers have limited clerical magic?
   - Colton:  Why?  But don't care.
+  - Devin: In D&D and many similar games, Rangers have limited cleric-style magic.  That is why I asked.
 
 # Misc
 
