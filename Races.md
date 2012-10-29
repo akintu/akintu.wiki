@@ -46,3 +46,10 @@ Colton: Minor impacts in my opinion, and well-documented.  Maybe only just vanit
 Devin: I’m much more in favor of minor stat gains/penalties as they are easier to implement. I have a list of proposed races and stat gains listed below.  You might want to check it out and post suggestions/improvements.  
   
 Kyle: I think vanity effects and whatnot would be a lot easier (i.e., people might care) if this were a 3D game.  With 2D tile based graphics, I doubt they’d be worth much.  I don’t know, perhaps ya’ll’s creativity would prove me wrong.  But I definitely think minor gains are the way to go.
+
+***
+
+Should we have races that are more powerful than others but require them to have more experience to level up?
+
+Colton: I vote no. Really difficult to balance. Racials should be very limited in scope.
+Devin: Let's plan on keeping it simple then.
