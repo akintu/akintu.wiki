@@ -62,12 +62,16 @@ As you can see, the difference is more dramatic when the %strength contribution 
 
 - A name for the bonus damage derived stat (from strength).
   - Colton:  Perhaps just "Might"?  Or you could just call it bonus physical damage.  As opposed to base physical damage.  I are bad at names.
+  - Devin: Let's use Might for this bonus damage stat.
 
 - A name for the %contribution of the previous item from weapons.
   - Colton:  Might utilization (or synonym to utilization)
+  - Devin: I recall that I used the word "Force" for this once.  Let's use that.
 
 - A name for the %bonus to the previous item primarily from skills.
   - Colton:  Might bonus
+  - Devin: I think "Force Bonus" would be the most accurate term.
 
 - Possibly a name for overall damage contribution, including base weapon damage. (It came from the Bracers in those examples.)
   - Colton:  Could write it in average damage per hit, or just write it as "+2-4 Might damage" or something.
+  - Devin: I'll stick with +overall damage for now as it is more accurate.
