@@ -62,9 +62,13 @@ Dagger deals 6 damage.  Bonus damage stat of 16.  Range of bonus damage due to D
 As you can see, the difference is more dramatic when the %strength contribution is smaller from the weapon.  Here is what I need:
 
 - A name for the bonus damage derived stat (from strength).
+  - Colton:  Perhaps just "Might"?  Or you could just call it bonus physical damage.  As opposed to base physical damage.  I are bad at names.
 
 - A name for the %contribution of the previous item from weapons.
+  - Colton:  Might utilization (or synonym to utilization)
 
 - A name for the %bonus to the previous item primarily from skills.
+  - Colton:  Might bonus
 
 - Possibly a name for overall damage contribution, including base weapon damage. (It came from the Bracers in those examples.)
+  - Colton:  Could write it in average damage per hit, or just write it as "+2-4 Might damage" or something.
