@@ -19,12 +19,12 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 Fractions of a point are applied only once they total whole numbers.
 
-- Strength: +1/3
-- Dexterity: +1
-- Cunning: +1
+- Strength: +2/3
+- Dexterity: +2
+- Cunning: +2
 - Sorcery: +0
-- Piety: +1/3
-- Constitution: +1/3
+- Piety: +2/3
+- Constitution: +2/3
 
 - HP Gained: Base 5 + 1 Rogue Bonus = 6 HP (not including Constitution bonuses)
 
