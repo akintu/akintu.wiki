@@ -1,6 +1,10 @@
 # Overview
 To be written...
 
+## Hardcore
+
+Characters will be able to choose, at creation time, whether they want their character to be hardcore or not.  It will be up to the host to decide if they want to include a character that is or is not hardcore to play with them.  We will set a flag indicating such, but we won't enforce who can play with who.
+
 ## Respec
 
 Characters will be able to respecialize their abilities at will if the "respec allowed" option is chosen at character creation.  Otherwise, they will be forced to play with the decisions they made at level up time.  There will be some indicated as to whether another player you play with is using a character that has allowed respecs.
