@@ -44,10 +44,12 @@ Flying Crane grants some benefits to ranged attacks, especially with shuriken.  
 
 ### Abilities Unlocked
 
-tbd
+- Long reach 10 AP : Regular melee attack from 2 tiles away.  (Avoids immediate counter attacks.)
+- Pick Apart 14 AP : Melee: Attack 6 times at 20% overall damage; each successful hit lowers enemy attack power by 5% and dodge rating by 5 for 5 turns. (Does not stack, but may be replaced by stronger debuff.)
 
 ## Level 20
 
 ### Capstone Abilities
 
-tbd
+- Shuriken Sniper 15 AP [2 Turn cooldown] : Deal +100% overall damage with a shuriken attack at a range of 12.
+- Out of Reach (passive) : Every incoming melee attack has a 30% chance of missing and causes you to be knocked back 1 tile if possible.
