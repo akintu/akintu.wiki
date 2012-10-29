@@ -39,6 +39,8 @@ Devin: With the unlimited respec option we discussed, the ninja issue is no long
 
 We have a primary class and a secondary class.  The combination is given a distinct name and playstyle.  If characters are respeccable, the secondary class may be switched (perhaps at a gold cost.)
 
+## Combinations of Classes
+
 - Fighter Primary: +Might +HP & Varies with combination
   - Fighter with Thief = Weapon Master (Automatic Counter-attack)
   - Fighter with Wizard = Spellsword (Enchantments)
@@ -58,4 +60,20 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Wizard with Fighter = Battle Mage
   - Wizard with Thief = Trickster
   - Wizard with Ranger = Arcane Archer
+
+## How abilities are set up
+
+### Core Abilities
+
+Core abilities are unique to each *Primary Class*.  They are always given, and are not selected.  For instance, only the Chaos, Tactician, and Rogue will have the Ranger core abilities.
+
+### Optional Abilities
+
+Optional abilities belong to both the *Primary* and *Secondary* classes you chose.  You select from a pool of these.  Every level you choose a single passive optional ability from either of your classes.  At certain levels you will also gain one active optional ability to choose.  Spellcasters will get far fewer active abilities as they have magical spells that they will get to choose from.
+
+For instance the Tactician has X core abilities earned at level 2, gets to select one passive from either Ranger or Wizard, and gets to select one active from either class.
+
+### Combination Abilities
+
+Combination Abilities are similar to core abilities in that you do not choose them.  However, they are different in that only your particular combination (and ordering) of your Primary and Secondary classes will have your combination abilities.
 
