@@ -1,6 +1,10 @@
 # Overview
 To be written...
 
+## Respec
+
+Characters will be able to respecialize their abilities at will if the "respec allowed" option is chosen at character creation.  Otherwise, they will be forced to play with the decisions they made at level up time.  There will be some indicated as to whether another player you play with is using a character that has allowed respecs.
+
 # Discussion
 
 6.  Character Creation
