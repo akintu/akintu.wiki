@@ -50,12 +50,12 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Thief with Ranger = Assassin
 
 - Ranger Primary: Setting Traps
-  - Ranger with Fighter = 
+  - Ranger with Fighter = Chaos Warrior
   - Ranger with Wizard = Tactician
-  - Ranger with Thief = 
+  - Ranger with Thief = Rogue
 
 - Wizard Primary: Converts AP to Mana
   - Wizard with Fighter = Battle Mage
-  - Wizard with Thief = 
+  - Wizard with Thief = Trickster
   - Wizard with Ranger = Arcane Archer
 
