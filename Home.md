@@ -18,6 +18,8 @@ Welcome to the akintu wiki!
 
 [[Death Penalty (Softcore)]]
 
+[[Dodge]]
+
 [[Dual Wielding]]
 
 [[Elemental Resistances]]
