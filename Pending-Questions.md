@@ -12,7 +12,7 @@ The following are questions that currently need to be discussed (regarding game 
 
 - **The class system revision, if accepted, would remove the need for this question.** Should the [[Barbarian]] and the [[Fighter]] class be combined?  As it is, the two classes feel like two different specs of the same class instead of two totally different character types.  The abilities could be merged (there was some cross-over anyway.)
 
-- How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?
+- **Moved**How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?
   - Colton:  If stealthed outside of combat, AI won't move towards the player unless they can detect them.  Originally I was thinking that we force combat if you get adjacent to an enemy, so we can have choke points.  But we can just generate locked doors with a key on the monster to force combat.  If you get into combat while in stealth, you will be spawned randomly on the battlefield just like normal, except you'll be in stealth.
 
 - How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
