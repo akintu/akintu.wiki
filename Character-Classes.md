@@ -89,24 +89,6 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Fighter with Wizard = Spellsword (Enchantments)
   - Fighter with Ranger = Dragoon (Can jump-attack)
 
-
-- Thief Primary: Stealth
-  - Thief with Fighter = Ninja
-  - Thief with Wizard = Nightblade
-  - Thief with Ranger = Assassin
-
-
-- Ranger Primary: Setting Traps
-  - Ranger with Fighter = Chaos
-  - Ranger with Wizard = Tactician
-  - Ranger with Thief = Rogue
-
-
-- Wizard Primary: Converts AP (via attacks) to Mana
-  - Wizard with Fighter = Battle Mage
-  - Wizard with Thief = Trickster
-  - Wizard with Ranger = Arcane Archer
-
 ## How abilities are set up
 
 ### Core Abilities
