@@ -7,7 +7,7 @@ To be written
 
 - [[Barbarian]]: Moderate movement speed, fewer melee combat skills, very high HP and brute strength, capable of sacrificing defence for offense (much like in D&D)
 
-- [[Rogue]]: Fast movement speed, some melee combat skills, stealth and poison skills, high evasion, medium/low HP, good at detecting traps 
+- [[Rogue]]: Fast movement speed, some melee combat skills, stealth and poison skills, high evasion, medium/low HP, good at detecting traps {Possible name: Woodsman}
 
 - [[Ranger]]: Moderate movement speed, few melee skills, many ranged skills, some poison skills, medium HP, good at detecting traps
 
