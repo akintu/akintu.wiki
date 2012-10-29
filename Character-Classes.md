@@ -32,3 +32,30 @@ Devin: I have added details (and made changes to) the four hybrid-ish classes.  
 Kyle: I like the idea of different martial styles, though I haven't looked over them yet.  However, how is the player supposed to know which style they're going to like best?  Create 5 ninjas and try them all?  What about if you let the ninja change the martial style any time he's out of combat?  Say he's trained in all 5 styles, but they are so different that the ninja can only effectively implement one style at a time.
 
 Devin: With the unlimited respec option we discussed, the ninja issue is no longer a problem.
+
+
+
+# Alternate Idea
+
+We have a primary class and a secondary class.  The combination is given a distinct name and playstyle.  If characters are respeccable, the secondary class may be switched (perhaps at a gold cost.)
+
+- Fighter Primary: +Might +HP
+  - Fighter with Thief = 
+  - Fighter with Wizard = Spellsword
+  - Fighter with Ranger = 
+
+- Thief Primary: Stealth
+  - Thief with Fighter = Ninja
+  - Thief with Wizard = Nightblade
+  - Thief with Ranger = Assassin
+
+- Ranger Primary: Setting Traps
+  - Ranger with Fighter = 
+  - Ranger with Wizard = Arcane Archer
+  - Ranger with Thief = 
+
+- Wizard Primary: Converts AP to Mana
+  - Wizard with Fighter = Battle Mage
+  - Wizard with Thief = 
+  - Wizard with Ranger = Tactician
+
