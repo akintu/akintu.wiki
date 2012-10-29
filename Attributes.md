@@ -26,7 +26,7 @@ To be filled in
 - Increases the chance of detecting traps.
 - Moderately increases the chance of evading traps.
 - Decreases the chance of being critically hit by an enemy.
-- Kyle: I'm sad there's no Charisma attribute, as that's a traditional stat for improving purchase and sale prices.  What about adding that in as a very small bonus to cunning?  Conceivably, the more cunning you are, the better you are at "fast-talking", even if the shopkeeper doesn't actually like you more.  
+- Increases the selling price of items sold to shopkeeper and decreases the cost of items purchased as well.
 
 ### Piety:
 - Increases magic resistance.
