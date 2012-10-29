@@ -19,12 +19,12 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 Fractions of a point are applied only once they total whole numbers.
 
-- Strength: +1
-- Dexterity: +2/3
-- Cunning: +1/3
+- Strength: +2
+- Dexterity: +4/3
+- Cunning: +2/3
 - Sorcery: +0
 - Piety: +0
-- Constitution: +1
+- Constitution: +2
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
