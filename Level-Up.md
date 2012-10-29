@@ -24,6 +24,8 @@ Furthermore, if a character has a tendency to gain tons of Strength but little C
 
 In the end, I would prefer infinite leveling be a secondary feature.
 
+---------
+
 How are stat gains handled? Options are not necessarily mutually exclusive
 	- Chosen at levelup: A set number of points are set aside for the player to distribute each levelup.
 	- Automatic at levelup: A preset stat distribution based on class (race?) will be assigned each levelup.  A screen notifying exactly what changed will be set up.
@@ -32,6 +34,9 @@ How are stat gains handled? Options are not necessarily mutually exclusive
 
 Devin: I slightly prefer automatic at levelup as it will allow for more class distinguishment than letting players put points wherever they like.  However, I also like tomes additionally both because they are a neat rare item option and because they give some choice to the player as to whether the Fighter wants to exchange the +Cunning tome with the rogue for some item of his or use it himself to gain bonuses that aren’t totally suited to his class but fit a desired playstyle.
 
+Colton:  Automatic on levels, plus some on gear.  I don't really care either way on tomes.
+
+--------
 3. What method of levelup should we implement?  Options Devin has thought of:
 	- Levelup with decisions: A levelup panel becomes available and the player may choose from some options to enhance their character while other benefits may be automatic.
 	- Levelup with no decisions: A levelup notice becomes available and the player may view the benefits gained from that level.
