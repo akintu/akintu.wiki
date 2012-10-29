@@ -16,19 +16,26 @@ The following are questions that currently need to be discussed (regarding game 
 
 # Questions only listed here at the moment
 
-- How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?  
+- How should stealth out of combat be handled?  Can rogues sneak by monsters, start combat in stealth, start combat adjacent to enemies?
+  - Colton:  If stealthed outside of combat, AI won't move towards the player unless they can detect them.  Originally I was thinking that we force combat if you get adjacent to an enemy, so we can have choke points.  But we can just generate locked doors with a key on the monster to force combat.  If you get into combat while in stealth, you will be spawned randomly on the battlefield just like normal, except you'll be in stealth.
 
 - How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
+  - Colton:  For simplicity and balance, I think there should be no out-of-combat buffs.  Perhaps we make the buffs a little stronger since they have to use action points to cast them at the beginning of battle?
 
 - Should we have races that are more powerful than others but require them to have more experience to level up?
+  - Colton:  I vote no.  Really difficult to balance.  Racials should be very limited in scope.
 
 - How should monster and character orientation be handled?  Will we be able to find enough sprites to indicate which way a character or monster is facing?  (We can dumb down a couple of existing abilities that require this if it ends up being too much of a hassle.)
+  - Colton:  If we don't have enough sprites, we photoshop arrows on top of the sprites to indicate orientation.  Doable, no need to dumb down.
 
 - Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
+  - Colton:  We will definitely have locks, I don't know about lock-picking, though.  As far as experience goes, I think it would be cool to have experience completely shared among your party as long as you were within 2 (arbitrary) screens of each other.  Monsters would be scaled up enough that hopefully they wouldn't be able to both be winning battles at the same time, they'd have to cooperate.  But I always hated getting experience differences with your friends while playing co op.
 
 - Should characters be able to switch weapons in combat?  Should they be able to concurrently wield ranged and melee weapons?  What penalty, if any should the players have when switching weapons in combat?  An AP cost?
+  - Colton:  Don't care.  Don't care.  There should be a penalty.  Perhaps a whole turn.  Don't care.
 
 - Should Rangers have limited clerical magic?
+  - Colton:  Why?  But don't care.
 
 # Misc
 
