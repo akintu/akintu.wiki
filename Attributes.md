@@ -25,7 +25,7 @@ To be filled in
 - Increases the chance of landing critical hits.
 - Increases the chance of detecting traps.
 - Moderately increases the chance of evading traps.
-- Decreases the chance of being critically hit by an enemy.
+- Replaces Strength in determining Might if used with "cunning" weapons, if higher: (short-bows, daggers etc.)
 - Increases the selling price of items sold to shopkeeper and decreases the cost of items purchased as well.
 
 ### Piety:
