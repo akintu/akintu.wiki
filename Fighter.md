@@ -1,8 +1,32 @@
 # Role
 To be written...
 
-# Starting Statistics
-To be written...
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Fighter:
+
+- Strength: 16
+- Dexterity: 12
+- Cunning: 10
+- Sorcery: 4
+- Piety: 4
+- Constitution: 16
+
+- Starting HP: Base 50 + 4 * 6 Constitution + 40 Fighter Bonus = 114 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +1
+- Dexterity: +2/3
+- Cunning: +1/3
+- Sorcery: +0
+- Piety: +0
+- Constitution: +1
+
+- HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
 # Abilities
 Every level divisible by 3 allows for two skills to be chosen.
