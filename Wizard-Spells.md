@@ -15,9 +15,41 @@ Spells cost AP and mana in combat.  Typically, multiple spells may be cast a tur
   - These spells will last indefinitely but will reduce your maximum AP for each turn it is active.  
   - These are typically powerful buffing spells but they may also be powerful AoE DoT attacks that leave you personally vulnerable but if left unchecked will destroy all foes quickly.
 
+## Schools of Magic
+
+The schools of magic (and who can use them other than Wizard primary classes) are as follows:
+
+- Enchantment (Spellsword)
+  - Known for powerful buffing spells.
+
+- Illusion (Nightblade, Tactician)
+  - Known for clever obfuscation and confusing foes.
+
+- Bane (Nightblade)
+  - Includes debuffs, shadow and poison damage spells.
+
+- Mental (Tactician)
+  - Known for crowd control abilities.
+
+- Primal (Wizard primaries only)
+  - Known for magical attacks dealing fire, cold, electric, and poison damage.
+
+- Mystical (Wizard primaries only)
+  - Known for magic dealing arcane damage and self-buffs for mages.
+
+- Natural (Wizard primaries only)
+  - Known primarily for healing arts but includes some high power divine damage spells as well.
 
 # List of Spells
-To be completed...
+
+## Level 1 Spells (Available at Start)
+
+- **Arcane Dart** (Mystical)
+  - Cost: 3 MP & 5 AP
+  - Effect: Deals 2-4 arcane damage per 10 spellpower cap 30.
+  - Critical: Deal +5 arcane damage.
+  - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the relatively sizable critical bonus.
+
 
 # Discussion
 
