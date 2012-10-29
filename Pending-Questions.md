@@ -18,7 +18,7 @@ The following are questions that currently need to be discussed (regarding game 
 - **Moved** How should buffing spells out of combat be handled?  Can wizards enter combat with all of their most powerful buffs already in place?  Is there an out of combat real time limit for each buff?  Is there a hard cap on how many buffs a player may enter combat with?
   - Colton:  For simplicity and balance, I think there should be no out-of-combat buffs.  Perhaps we make the buffs a little stronger since they have to use action points to cast them at the beginning of battle?
 
-- Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
+- **Moved** Should we have activities such as picking locks, disarming traps, exploring etc. give experience as well as killing monsters?  If so, should the benefit of a rogue disarming a trap grant the experience to the entire party?  Should we have locks at all?
   - Colton:  We will definitely have locks, I don't know about lock-picking, though.  As far as experience goes, I think it would be cool to have experience completely shared among your party as long as you were within 2 (arbitrary) screens of each other.  Monsters would be scaled up enough that hopefully they wouldn't be able to both be winning battles at the same time, they'd have to cooperate.  But I always hated getting experience differences with your friends while playing co op.
 
 
