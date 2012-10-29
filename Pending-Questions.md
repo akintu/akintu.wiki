@@ -2,7 +2,7 @@ The following are questions that currently need to be discussed (regarding game 
 
 # Questions embedded in existing articles
 
-[[Death Penalty (Softcore)]]
+[[Death Penalty (Softcore)]] -- Moved
 
 [[Level up]] -- Moved
 
