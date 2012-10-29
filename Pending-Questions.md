@@ -6,7 +6,7 @@ The following are questions that currently need to be discussed (regarding game 
 
 [[Level up]]
 
-[[Cursed Items]]
+[[Cursed Items]] -- Moved
 
 # Questions only listed here at the moment
 
