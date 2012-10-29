@@ -1,8 +1,32 @@
 # Role
 To be written...
 
-# Starting Statistics
-To be written...
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Cleric:
+
+- Strength: 12
+- Dexterity: 7
+- Cunning: 3
+- Sorcery: 10
+- Piety: 18
+- Constitution: 12
+
+- Starting HP: Base 50 + 4 * 2 Constitution + 30 Cleric Bonus = 88 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +2/3
+- Dexterity: +0
+- Cunning: +0
+- Sorcery: +1/3
+- Piety: +5/4
+- Constitution: +3/4
+
+- HP Gained: Base 5 + 2 Cleric Bonus = 7 HP (not including Constitution bonuses)
 
 # Spell Learning
 To be written...
