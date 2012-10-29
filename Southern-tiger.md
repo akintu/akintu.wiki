@@ -35,4 +35,21 @@ Southern Tiger grants some DR and bonus HP to Ninjas, filling in a large weaknes
 - Deep Root (Passive) : Immune to knockback, +10 HP
 
 ## Level 15
-tbd (onward)
+
+### Passive Bonuses
+
+- +30 HP
+- +5% inherent DR
+- +5 Strength
+
+### Abilities Unlocked
+
+- Iron Fist (Passive): All attacks now have an inherent 10% armor penetration.
+- Tiger's Endurance (Passive): Regenerate 2% of maximum health every turn.
+
+## Level 20
+
+### Capstone Abilities
+
+- One-Inch Strike: 20AP [4 Turn cooldown] :: Melee attack deals +50% overall damage and knocks back target 15 spaces, but cannot critically hit. Has +12 Accuracy.
+- Unbreakable (Passive) :: Once per battle, any attack or effect that would normally kill the ninja, instead restores him to maximum HP.
