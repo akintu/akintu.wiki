@@ -1,5 +1,20 @@
 # Overview
-To be written
+Spells are associated with a school of magic.  Different classes have access to different portions of the total magical options based upon which school of magic as spell belongs to.  Wizard primary classes have access to all spells but may (via passive abilities) choose to specialize in some of them.
+
+Spells have a minimum level at which point they become available for selection.  
+
+## Casting spells
+Spells cost AP and mana in combat.  Typically, multiple spells may be cast a turn and would function much like standard abilities with an added mana cost.  However, there are a few exceptions to this:
+
+### Long charging spells.
+  - These spells must begin on an earlier turn and will finish after a set number of turns.
+  - You may still cast other spells while that long charge spell is building up with the remainder of your AP each turn.  
+  - Your long charge spell is capable of being disrupted by incoming damage and certain abilities during that time, however.
+
+### Preserved Spells
+  - These spells will last indefinitely but will reduce your maximum AP for each turn it is active.  
+  - These are typically powerful buffing spells but they may also be powerful AoE DoT attacks that leave you personally vulnerable but if left unchecked will destroy all foes quickly.
+
 
 # List of Spells
 To be completed...
