@@ -38,9 +38,9 @@ Varieties of these armors could give different bonuses or impediments to movemen
 Gives a small amount of additional Damage Resistance.  Could also have an effect on movement.
 
 ### 2 Ring Slots: 
-Rare, always magical items that give bonuses according to their enchantments.
+Rare, always magical items that give bonuses according to their enchantments.  The effect of Sorcery enhances the bonuses of most rings.
 
 ### Amulet: 
-More Rare than rings, always magical items that give bonuses according to their enchantments but have a tendency to give additional resistance to magic more often than rings do.
+More Rare than rings, always magical items that give bonuses according to their enchantments.  The effect of Sorcery enhances the bonuses of most amulets.
 
 Kyle: I think elemental resistance is a great stat to have available.  However, I think amulets should have a wide range of available enchants.  We could come up with a variety of enchants and effects I think that are unique to amulets, that diversify builds and gameplay styles.
