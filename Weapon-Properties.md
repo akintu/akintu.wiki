@@ -32,3 +32,5 @@ Kyle: I like weapon block / parry.  Base critical chance makes more sense to me 
 On material type however, the given example of silver vs. Werewolves is the only example I could think of where that behavior makes sense to me.  Nobody's more vulnerable to iron than steel due to innate weapon properties, other than which weapon is stronger and faster or hits harder.  I like the idea, I just can't flesh it out in my mind.
 
 Devin: Agreed regarding material type.  Agreed regarding blunt/slashing/piercing.  Weapon block/parry would be easy.  What would you think about base critical chance being character specific but the multiplier mostly weapon specific?
+
+Kyle: Sounds reasonable.
