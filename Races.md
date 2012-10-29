@@ -3,32 +3,32 @@
 Races give small statistic bonuses and small penalties.  While some racial choices lend themselves better toward specific classes, no hard restriction is made regarding race/class combinations.
 
 > Human: 
-> 	+ Tiny HP Bonus, otherwise balanced.
+> 	+ 10 HP Bonus, otherwise balanced.
 
 > Dwarf:
-> 	+ Bonus Constitution
-> 	+ Bonus Awareness
-> 	- Penalty to Sorcery
-> 	- Penalty to Magic Resist (in addition to that reduced by the lower Sorcery)
+> 	+ 2 Bonus Constitution
+> 	+ 2 Bonus Awareness
+> 	- 2 Penalty to Sorcery
+> 	- 5 Penalty to Magic Resist
 
 > Elf:
-> 	+ Bonus Sorcery
-> 	+ Bonus Ranged Accuracy
-> 	- Penalty to Constitution
-> 	- Penalty to Poison Resistance (in addition to that reduced by the lower constitution)
+> 	+ 2 Bonus Sorcery
+> 	+ 2 Bonus Ranged Accuracy
+> 	- 2 Penalty to Constitution
+> 	- 5 Penalty to Poison Resistance (in addition to that reduced by the lower constitution)
 
 > Halfling:
-> 	+ Bonus Dexterity
-> 	+ Bonus Cunning
-> 	- Penalty to Strength
-> 	- Penalty to Magic Resistance
+> 	+ 2 Bonus Dexterity
+> 	+ 2 Bonus Cunning
+> 	- 2 Penalty to Strength
+> 	- 5 Penalty to Magic Resistance
 
 > Orc:
-> 	+ Bonus Strength
-> 	+ Bonus Constitution
-> 	+ Bonus Poison Resistance (in addition to that granted by the bonus constitution)
-> 	- Large Penalty to Piety
-> 	- Penalty to Cunning
+> 	+ 3 Bonus Strength
+> 	+ 2 Bonus Constitution
+> 	+ 5 Bonus Poison Resistance (in addition to that granted by the bonus constitution)
+> 	- 4 Penalty to Piety
+> 	- 2 Penalty to Cunning
 
 Kyle: I generally like these so far, though I think that constitution and poison resistance should be entirely separate stats, and sorcery and magic resist too.  I think linking some stats creates confusion and unnecessary complexity.
 
