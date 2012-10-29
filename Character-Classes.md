@@ -13,7 +13,7 @@ To be written
 
 - [Wizard](https://github.com/basepi/akintu/wiki/Wizard): Slow movement speed, no melee/ranged skills, knowledge of potions (healing or otherwise), casts powerful magic spells, very resistant to magic, low HP
 
-- [Cleric](https://github.com/basepi/akintu/wiki/Cleric): Slow movement speed, few melee skills, knowledge of healing arts (including healing potions), casts primarily defensive spells, some magic resistance, medium/low HP but may wear heavy armor.
+- [Warlock](https://github.com/basepi/akintu/wiki/Cleric): Slow movement speed, few melee skills, knowledge of healing arts (including healing potions), casts primarily indirect spells, some magic resistance, medium/low HP but may wear heavy armor.
 
 Less typical ideas...
 
