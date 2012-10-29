@@ -19,12 +19,12 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 Fractions of a point are applied only once they total whole numbers.
 
-- Strength: +2/3
-- Dexterity: +1
-- Cunning: +1/3
+- Strength: +4/3
+- Dexterity: +2
+- Cunning: +2/3
 - Sorcery: +0
-- Piety: +1/2
-- Constitution: +1/2
+- Piety: +1
+- Constitution: +1
 
 - HP Gained: Base 5 + 0 Ninja Bonus = 5 HP (not including Constitution bonuses)
 
