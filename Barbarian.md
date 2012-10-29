@@ -19,12 +19,12 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 Fractions of a point are applied only once they total whole numbers.
 
-- Strength: +5/4
-- Dexterity: +1/2
+- Strength: +5/2
+- Dexterity: +1
 - Cunning: +0
 - Sorcery: +0
 - Piety: +0
-- Constitution: +5/4
+- Constitution: +5/2
 
 - HP Gained: Base 5 + 5 Barbarian Bonus = 10 HP (not including Constitution bonuses)
 
