@@ -41,6 +41,49 @@ We have a primary class and a secondary class.  The combination is given a disti
 
 ## Combinations of Classes
 
+<table>
+ <tr>
+  <th>Primary Class</th>
+  <th>Core mechanic</th>
+  <td>Fighter</td>
+  <td>Ranger</td>
+  <td>Thief</td>
+  <td>Wizard</td>
+ </th>
+ <tr>
+  <td>Fighter</td>
+  <td>Varies</td>
+  <td>--</td>
+  <td>Dragoon</td>
+  <td>Weaponsmaster</td>
+  <td>Spellsword</td>
+ </tr>
+ <tr>
+  <td>Ranger</td>
+  <td>Traps</td>
+  <td>Chaos</td>
+  <td>--</td>
+  <td>Rogue</td>
+  <td>Tactician</td>
+ </tr>
+ <tr>
+  <td>Thief</td>
+  <td>Stealth</td>
+  <td>Ninja</td>
+  <td>Assassin</td>
+  <td>--</td>
+  <td>Nightblade</td>
+ </tr>
+ <tr>
+  <td>Wizard</td>
+  <td>Regens mana</td>
+  <td>Battlemage</td>
+  <td>Arcane Archer</td>
+  <td>Trickster</td>
+  <td>--</td>
+ </tr>
+</table>
+
 - Fighter Primary: +Might +HP & Varies with combination
   - Fighter with Thief = Weapon Master (Automatic Counter-attack)
   - Fighter with Wizard = Spellsword (Enchantments)
