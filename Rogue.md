@@ -1,8 +1,32 @@
 # Role
 To be written...
 
-# Starting Statistics
-To be written...
+# Statistics
+
+## Starting Statistics
+All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Rogue:
+
+- Strength: 10
+- Dexterity: 16
+- Cunning: 16
+- Sorcery: 5
+- Piety: 7
+- Constitution: 8
+
+- Starting HP: Base 50 - 4 * 2 Constitution + 20 Rogue Bonus = 62 HP
+
+## Levelup Stats
+
+Fractions of a point are applied only once they total whole numbers.
+
+- Strength: +1/3
+- Dexterity: +1
+- Cunning: +1
+- Sorcery: +0
+- Piety: +1/3
+- Constitution: +1/3
+
+- HP Gained: Base 5 + 1 Rogue Bonus = 6 HP (not including Constitution bonuses)
 
 # Abilities
 Every level divisible by 4 allows for two skills to be chosen.
