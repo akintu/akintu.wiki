@@ -10,8 +10,6 @@ The following are questions that currently need to be discussed (regarding game 
 
 [[Dual Wielding]]
 
-[[Elemental Resistances]]
-
 [[Cursed Items]]
 
 # Questions only listed here at the moment
