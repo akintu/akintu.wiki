@@ -7,4 +7,4 @@ Dexterity is important to physical-based characters as it influences accuracy of
 - Increases melee [[Accuracy]] by 1/2 point per point of Dex.
 - Increases ranged [[Accuracy]] by 1 point per point of Dex.
 - Increases [[Dodge]] by 1 point per point of Dex.
-- Increases [[Trap Evasion]] by 1 point per point of Dex.
+- Increases [[Trap Evade]] by 1 point per point of Dex.
