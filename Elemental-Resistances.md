@@ -4,6 +4,8 @@ Elemental resistances function based almost exclusively off of equipment and spe
 
 Resistance enchantments are very common on shields, but can be found on any piece of equipment (although usually not weapons.)  Resistance enchantments can affect specific elements or one of the elemental categories.  See the [[Elements]] page for more details. 
 
+Note that Poison Tolerance (see: [[Attributes]]) is not Poison Resistance.  Poison Resistance reduces poison damage by a set percentage.  Poison Tolerance is used to ignore the effects of many poison attacks entirely.  It is used more often against non-magical poison than magical poisons, which usually ignore tolerance.
+
 
 # Discussion
 
