@@ -5,5 +5,5 @@ Piety is primarily of use to spellcasters but plays an important defensive role 
 ## Mechanics
 
 - Increases [[magic resistance]] by 1 point per Piety above 10.
-- Increases maximum [[mana]] by 4 points per Piety.
+- Increases maximum [[mana]] by 4 points per Piety above 10.
 - Allows for the free identification of unidentified equipment according to the particular piece of equipment.
