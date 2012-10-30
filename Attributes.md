@@ -40,63 +40,63 @@ To be filled in
 
 ## Derived Statistics:
 
-### Health Points (HP): 
+### [[Hit Points]] (HP): 
 When you lose all HP, you die.  
-- Increased by: Constitution (Heavily)
+- Increased by: [[Constitution]] (Heavily)
 
-### Mana Points (MP): 
+### [[Mana]] Points (MP): 
 Used for casting spells.  
-- Increased by: Piety (Heavily)
+- Increased by: [[Piety]] (Heavily)
 
-### Melee Accuracy: 
+### Melee [[Accuracy]]: 
 Rolled against enemy dodge rating to determine success on melee hits.
-- Increased by: Strength (Moderately), Dexterity (Moderately)
+- Increased by: [[Strength]] (Moderately), [[Dexterity]] (Moderately)
 
-### Ranged Accuracy: 
-Rolled against enemy dodge rating to determine success on ranged hits.
-- Increased by: Dexterity (Heavily)
+### Ranged [[Accuracy]]: 
+Rolled against enemy [[dodge]] rating to determine success on ranged hits.
+- Increased by: [[Dexterity]] (Heavily)
 
-### Might: 
+### [[Might]]: 
 Applied to most physical attacks with a modifier percent based on the weapon used and special ability used, if any.
-- Increased by: Strength (Heavily)
+- Increased by: [[Strength]] (Heavily)
 
-### Bonus Magical Power: 
-Applied to spells dealing damage or other harmful effects with a modifier percent based on the spell chosen.
-- Increased by: Sorcery (Heavily) or Piety (Heavily)
+### [[Spellpower]]: 
+Used to overcome [[magic resistance]] as well as strengthen the effect of your spells.
+- Increased by: [[Sorcery]] (Heavily)
 
-### Critical Hit Chance: 
-Used along with weapon type and enemy critical resistance to determine if an attack deals critical damage.  
-- Increased by: Cunning (Heavily)
+### [[Critical Hit]] Chance: 
+Used to determine if an attack deals critical damage.  
+- Increased by: [[Cunning]] (Heavily)
 
-### Magical Resistance: 
-Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against Magical Power to determine this.
-- Increased by: Piety (Heavily)
+### [[Magical Resistance]]: 
+Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against [[Spellpower]] to determine this.
+- Increased by: [[Piety]] (Heavily)
 
-### Poison Tolerance: 
+### [[Poison Tolerance]]: 
 Used to ignore the effects of a successful hit with a poisoned weapon and spells.
-- Increased by: Constitution (Moderately)
+- Increased by: [[Constitution]] (Moderately)
 
-### Dodge Rating: 
+### [[Dodge]] Rating: 
 Rolled against physical attacks to determine if they are avoided completely.
-- Increased by: Dexterity (Heavily)
+- Increased by: [[Dexterity]] (Heavily)
 
-### Trap Evade: 
+### [[Trap Evade]]: 
 Rolled against traps that are sprung to see if the effects can be dodged.
-- Increased by: Dexterity (Moderately), Cunning (Moderately)
+- Increased by: [[Dexterity]] (Moderately), [[Cunning]] (Moderately)
 
-### Awareness: 
+### [[Awareness]]: 
 Used to determine if secret doors/treasure or traps can be seen on the real-time map.  Each secret door, secret treasure, or trap is rolled against once per player nearby.  If that roll is failed, the door/treasure cannot be found.  If it was a trap, it will only be discovered if it is sprung.
-- Increased by: Cunning (Heavily)
+- Increased by: [[Cunning]] (Heavily)
 
-### Damage Resistance (DR%): 
-Used against physical attacks to shave off a percentage of the damage dealt.  Magical weapons may ignore some or all of this.  Has a hard limit at 80% and cannot be reduced below 0%.
+### [[Damage Resistance]] (DR%): 
+Used against physical attacks to shave off a percentage of the damage dealt.  Magical weapons may ignore some or all of this via [[armor penetration]].  [[Cunning]] will also grant [[armor penetration]] reducing the effect of your DR.  Has a hard limit at 80% and cannot be reduced below 0%.
 - Increased only by armor or defensive spells (potions?)
 
-### Armor Penetration:
+### [[Armor Penetration]]:
 Used to negate enemy DR when encountered.  Magical weapons will frequently come with this property.
-- Increased by Cunning (slightly), and magical weapons.
+- Increased by [[Cunning]] (slightly), and magical weapons.
 
-### Ability Points (AP): 
+### [[Ability Points]] (AP): 
 Used to perform actions and movement.  
 - Increased by certain uncommon items
 - Is capped with at a bonus amount of +25% (20 -> 25)
