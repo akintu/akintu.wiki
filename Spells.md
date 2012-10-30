@@ -187,6 +187,14 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Duration: 6 Turns + 1 per 50 spellpower cap 50.
   - *Why should I choose this spell?* Temperature Control gives a moderate boost to common sources of elemental damage.  Because it lasts a long time and has decent range, you can apply it from a safe distance and not have to worry about staying nearby your fighters to reapply it.
 
+- **Stutter** (Mental)
+  - Cost: 14 MP & 9 AP
+  - Effect: Debuff; Target has a 10% chance to fail when casting a spell and has -5 spellpower.
+  - Range: 6 Tiles
+  - Duration: 5 Turns
+  - *Why should I choose this spell?* This is a good anti-caster spell; in fact, it has no use against non-spellcasting monsters.  While the percentage chance to fail is nice, the penalty to spellpower makes it easier to resist the 90% of the spells that make it through.  Because this is a debuff, it benefits the entire party instead of one person that you might suspect will be the target of a magical attack.  Notice that this spell has no partial resistance -- this is good as many monsters that cast spells will have some magical resistance.
+
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
