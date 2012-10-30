@@ -29,9 +29,8 @@ To be filled in
 - Increases the selling price of items sold to shopkeeper and decreases the cost of items purchased as well.
 - Increases the effectiveness of some Thief-primary abilities. 
 
-### Piety:
+### [[Piety]]:
 - Increases magic resistance.
-- Increases the power of magical spells (Cleric-type)
 - Increases available mana.
 - Allows for the identification of rare equipment.
 
