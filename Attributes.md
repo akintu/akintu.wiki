@@ -10,7 +10,7 @@ To be filled in
 - Moderately increases chance to hit with melee attacks.
 - Increases the amount of equipment you can carry/equip.
 
-### Dexterity:
+### [[Dexterity]]:
 - Increases chance to hit with ranged attacks.
 - Increases chance to evade attacks.
 - Moderately increases chance to evade traps.
