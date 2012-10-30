@@ -22,16 +22,6 @@ The following elements are listed in pairs.  Elements that are paired together t
 
 Arcane damage tends to be weaker than other sources of damage, and is almost exclusively dealt via spells.  However, there are few creatures with a specific Arcane resistance.
 
-## Elemental Categories
-
-Some enchantments will provide a resistance against a group of elemental damages according to their category.  The categories are defined as follows:
-
-### Primal
-- Fire, Cold, Electric, Poison
-
-### Spiritual
-- Divine, Shadow, Arcane
-
 # Who deals elemental damage?
 
 ## Wizards
