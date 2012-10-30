@@ -21,17 +21,3 @@ The following elements are listed in pairs.  Elements that are paired together t
 - Arcane (Not paired with any other)
 
 Arcane damage tends to be weaker than other sources of damage, and is almost exclusively dealt via spells.  However, there are few creatures with a specific Arcane resistance.
-
-# Who deals elemental damage?
-
-## Wizards
-Elemental damage primarily is the realm of [[wizard]] and wizard-like classes. Most damaging spells deal elemental damage.  Enemies very resistant to physical attacks will be more challenging to face without a [[wizard]].
-
-## Clerics
-The majority of clerical magic is not offensive in nature.  However, there are some of their spells that deal elemental damage.  The primary elements they have access to are divine and shadow.  The [[cleric]]'s smite ability also is a source of divine damage.
-
-## Rogues
-[[Rogue]]s, [[Ninja]]s, and [[Ranger]]s can coat their weapons in poisons; some poisons deal poison elemental damage.  While not a massive source of elemental damage, it can help against foes vulnerable to that element.
-
-## Fighters
-[[Fighter]]s and [[Barbarian]]s have no inherent ability to deal elemental damage.  However, fire oils, while somewhat uncommon, can be found or purchased and applied to weapons to deal fire damage.  Also, on rare occasions, such a combatant can come across frost oils for a source of cold damage.  These are expensive and tough to come across and should only be used when really needed.  All classes except for [[wizard]]s can use these oils on their weapons, but parties may wish to leave the oils in the possession of the classes that cannot deal elemental damage at all without them.
