@@ -34,7 +34,7 @@ Welcome to the akintu wiki!
 
 [[Character Classes]]
 
-[[Mana System]]
+[[Mana]]
 
 [[Spells]]
 
