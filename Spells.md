@@ -108,6 +108,13 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Range: 12 Tiles
   - *Why should I choose this spell?* Suggest: Laziness allows you to encourage some enemies to fight your more durable allies instead of coming after the heavy hitters in the back.  While it isn't reliable if cast once, it has no cooldown and a low MP/AP cost.  It has tremendous range so you can ensure your enemy targets someone else from a safe distance.  This spell gains benefit if you are fighting enemies that include stronger and weaker units.  You can easily CC the weaker units with this suggestion and worry about actually running away from the higher level foe.
 
+- **Cloud Vision** (Bane)
+  - Cost: 12 MP & 10 AP
+  - Effect: Debuff; Causes the enemy to have a -4 to their accuracy.  Ineffective against enemies with no eyes.  
+  - Duration: 5 Turns (Does not stack)
+  - Partial: 1/2 accuracy penalty
+  - Range: 6 Tiles
+  - *Why should I choose this spell?*  Cloud Vision has a 100% chance of inflicting its status on enemies.  As long as they aren't very magic resistant you will have a moderate debuff for lower levels.  It does come with a steep mana/AP cost for what it does but the fact that it cannot fail gives you a useful tool against boss-like creatures that are immune to most status effects.
 
 # Discussion
 
