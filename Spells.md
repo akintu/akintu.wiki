@@ -116,6 +116,13 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Cloud Vision has a 100% chance of inflicting its status on enemies.  As long as they aren't very magic resistant you will have a moderate debuff for lower levels.  It does come with a steep mana/AP cost for what it does but the fact that it cannot fail gives you a useful tool against boss-like creatures that are immune to most status effects.
 
+- **Zone of Silence** (Illusion)
+  - Cost: 20 MP & 6 AP
+  - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Monsters will have a lower than normal chance of detecting stealthed characters in that region.  Additionally, characters wishing to enter stealth in the area may do so with the AP cost reduced by 5.
+  - Range: 3 Tiles to center of 3x3 region.
+  - Duration: 3 Turns + 1 per 40 spellpower cap 40.
+  - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
