@@ -32,12 +32,11 @@ Welcome to the akintu wiki!
 
 ## Class Mechanics
 
-[[Wizard Spells]]
+[[Character Classes]]
 
 [[Mana System]]
 
-[[Character Classes]]
-
+[[Spells]]
 
 ## Item Mechanics
 
