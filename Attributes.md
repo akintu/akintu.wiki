@@ -36,7 +36,7 @@ To be filled in
 
 ### Constitution:
 - Increases health points.
-- Increases resistance to poison.
+- Increases poison tolerance.
 
 ## Derived Statistics:
 
