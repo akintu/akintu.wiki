@@ -34,7 +34,7 @@ To be filled in
 - Increases available mana.
 - Allows for the identification of rare equipment.
 
-### Constitution:
+### [[Constitution]]:
 - Increases health points.
 - Increases poison tolerance.
 
