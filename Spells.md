@@ -99,6 +99,14 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
 
+- **Suggest: Laziness** (Mental)
+  - Cost: 5 MP & 5 AP
+  - Effect: Debuff/CC; Has a 50% chance to make the target favor attacking nearby allies instead of seeking out more distant ones.  Percent chance increases by 5% per each level you are above the foe and decreases by 10% for each level your foe is above you.  Mindless foes are immune.
+  - Solo Effect: If you are alone in combat, this spell will cause the enemy to move at 75% speed for the next turn.  It follows the same chance to function but starts at 65% instead of 50%.
+  - Duration: 1 Turn
+  - Partial: No effect.
+  - Range: 12 Tiles
+  - *Why should I choose this spell?* Suggest: Laziness allows you to encourage some enemies to fight your more durable allies instead of coming after the heavy hitters in the back.  While it isn't reliable if cast once, it has no cooldown and a low MP/AP cost.  It has tremendous range so you can ensure your enemy targets someone else from a safe distance.  This spell gains benefit if you are fighting enemies that include stronger and weaker units.  You can easily CC the weaker units with this suggestion and worry about actually running away from the higher level foe.
 
 
 # Discussion
