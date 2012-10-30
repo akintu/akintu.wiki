@@ -143,6 +143,35 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP, AP, and lasts fewer turns than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
 
+## Level 2 Spells
+
+- **Arcane Cross** (Mystic)
+  - Cost: 1 MP & 15 AP
+  - Effect: AoE; Deals 2-6 + 2 per 10 spellpower cap 40 arcane damage to everyone in a cross shape.
+  - Range: 8
+  - *Why should I choose this spell?*  Arcane Cross has a tiny mana cost and excellent range.  It can harm up to five targets if they are lines up correctly (not allies).  While it costs a massive amount of AP and deals little damage, it is perfect as an opening move when enemies are too far away for your closer spells to reach them -- and it leaves you with basically full mana for when they enter that range.
+
+- **Hovering Shield** (Mystic)
+  - Cost: 8 MP & 6 AP
+  - Effect: Self-buff; Gives the caster a +12 + 1 per 10 spellpower cap 50 bonus to dodge against ranged attacks.  
+  - Duration: 5 Turns
+  - *Why should I choose this spell?*  Hovering Shield helps wizard classes defend against ranged attacks, against which they are naturally very vulnerable.  It gives a large amount of dodge that scales slightly as you level up.  It costs little by the way of MP and AP and lasts a moderately long time.  
+
+- **Stone Guard** (Natural)
+  - Cost: 20 MP & 9 AP
+  - Effect: Buff; Gives the target +10% DR and +10 Poison Tolerance.  Does not stack with other "stone" DR buffs.
+  - Duration: 4 Turns + 1 per 20 spellpower cap 40.
+  - Range: 4 Tiles
+  - *Why should I choose this spell?* Stone Guard gives a large boost to DR, especially for a level 2 spell.  It is very useful against enemies that have a natural poison on their attacks.  While the mana cost is great, it can save you mana in the long run by preventing poison damage in the first place.
+
+- **Infection** (Natural)
+  - Cost: 7 MP & 6 AP
+  - Effect: DoT; Deals 6-8 + 3 Poison Damage per 10 spellpower cap 70 each turn against the target foe.
+  - Duration: 3 Turns + 1 per 50 spellpower cap 50.
+  - Range: 1 Tile (melee)
+  - Poison Rating: 35
+  - *Why should I choose this spell?* Infection deals very high, well-scaling damage spread over the course of 3 or 4 turns.  It costs relatively little MP and AP for the amount of damage it will deal throughout its course.  Its two biggest drawbacks are its melee range which is dangerous for most casters, and the fact that it can be resisted through both magic resistance and poison resistance.  However, it should be noted that it has a very high poison rating for this level making it extremely unlikely that will occur.
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
@@ -157,4 +186,3 @@ Josh: I have to agree about the permanent learning.
 Devin: I agree with levelup spells overall.  However, it might be neat to have a small number of spells only found in spellbooks.  However, that would involve implementing spellbook learning for only a rare chance of finding spells that way... it might not be worth the time invested coding.
 
 Colton: Definitely should be mostly player-chosen on leveling up, and permanent.  I’ve never cared much for spellbooks, but am not against them either, but they should be utility spells, not the main spells.
-
