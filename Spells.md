@@ -53,7 +53,7 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Known for magic dealing arcane damage and self-buffs for mages.
 
 - Natural (Wizard primaries only)
-  - Known primarily for healing arts but includes some high power divine damage spells as well.
+  - Known primarily for healing arts but includes some high power divine damage spells as well as some poison spells.
 
 # List of Spells
 
