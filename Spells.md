@@ -172,6 +172,21 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Poison Rating: 35
   - *Why should I choose this spell?* Infection deals very high, well-scaling damage spread over the course of 3 or 4 turns.  It costs relatively little MP and AP for the amount of damage it will deal throughout its course.  Its two biggest drawbacks are its melee range which is dangerous for most casters, and the fact that it can be resisted through both magic resistance and poison resistance.  However, it should be noted that it has a very high poison rating for this level making it extremely unlikely that will occur.
 
+- **Shock** (Primal)
+  - Cost: 13 MP & 7 AP
+  - Effect: Damage; Deals 15-22 + 2 per 10 spellpower cap 30 electric damage to the target.
+  - Partial: 1/2 Damage
+  - Cooldown: 1x/Turn
+  - Range: 2 Tiles
+  - *Why should I choose this spell?* Shock deals a large amount of electric damage all at once.  It does have several issues though.  It has very poor range, it can be partially resisted, and it can only be cast once a turn.  All the same, it does have its uses for a non-melee wizard.  If an enemy closes the distance with you, on your turn you might Shock them for a large amount of damage before retreating.
+
+- **Temperature Control** (Primal)
+  - Cost: 8 MP & 10 AP
+  - Effect: Buff; Grant +15% Fire and Cold Resistance to the target.
+  - Range: 6 Tiles
+  - Duration: 6 Turns + 1 per 50 spellpower cap 50.
+  - *Why should I choose this spell?* Temperature Control gives a moderate boost to common sources of elemental damage.  Because it lasts a long time and has decent range, you can apply it from a safe distance and not have to worry about staying nearby your fighters to reapply it.
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
