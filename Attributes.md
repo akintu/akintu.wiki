@@ -5,7 +5,7 @@ To be filled in
 
 ## Primary Statistics:
 
-### Strength: 
+### [[Strength]]: 
 - Increases physical damage with melee and ranged attacks (Excluding crossbows)
 - Moderately increases chance to hit with melee attacks.
 - Increases the amount of equipment you can carry/equip.
