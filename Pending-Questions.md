@@ -1,9 +1,5 @@
 The following are questions that currently need to be discussed (regarding game rules).
 
-# Questions only listed here at the moment
-
-- **The class system revision, if accepted, would remove the need for this question.** Should the [[Barbarian]] and the [[Fighter]] class be combined?  As it is, the two classes feel like two different specs of the same class instead of two totally different character types.  The abilities could be merged (there was some cross-over anyway.)
-
 # Questions that need to be integrated into an article
 
 - How should monster and character orientation be handled?  Will we be able to find enough sprites to indicate which way a character or monster is facing?  (We can dumb down a couple of existing abilities that require this if it ends up being too much of a hassle.)
