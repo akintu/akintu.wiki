@@ -123,6 +123,26 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Duration: 3 Turns + 1 per 40 spellpower cap 40.
   - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
 
+- **Blurry** (Illusion)
+  - Cost: 6 MP & 3 AP
+  - Effect: Self-buff; Cause your image, sound, and smells produced to all become slightly distorted leading monsters to find you harder to target precisely.  Dodge +5 + 1 per 10 Sorcery cap 30.
+  - Duration: 1 Turn (does not stack)
+  - *Why should I choose this spell?*  Blurry grants a modest bonus to your dodge but does so with very little AP cost.  This allows you to prepare for an anticipated attack the coming turn without taking away from your other activities.  That doesn't mean that Blurry should be used constantly -- because it only lasts the coming turn, it should be used when you think it is likely that a monster will target you with a physical attack.
+
+- **Lesser Weapon Enhance** (Enchantment)
+  - Cost: 12 MP & 5 AP
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy + 1 per 10 spellpower cap 30, +5% critical damage + 2% per 10 spellpower cap 30.
+  - Duration: 3 Turns + 1 per 10 spellpower cap 30.
+  - Range: 3 Tiles
+  - *Why should I choose this spell?*  Lesser Weapon Enhance grants a little bonus accuracy which will help against very agile opponents, especially if you or your targeted ally has a rather inaccurate attack.  This works well in conjunction with special attacks that have an accuracy penalty.  It will also work well with attacks that have a high critical hit chance.  While the effect is modest, casting this spell does not take up a large amount of AP.  If buffing your allies is a priority, you could boost your entire team in a single turn if they are close enough.  
+
+- **Lesser Flaming Weapon** (Enchantment)
+  - Cost: 15 MP & 8 AP
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 20 spellpower cap 20 bonus fire damage.  
+  - Duration: 2 Turns + 1 per 10 spellpower cap 30.
+  - Range: 3 Tiles
+  - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP, AP, and lasts fewer turns than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
