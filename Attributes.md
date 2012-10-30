@@ -17,7 +17,7 @@ To be filled in
 - Moderately increases chance to hit with melee attacks.
 
 ### [[Sorcery]]:
-- Increases the power of all magical spells (Wizard-type)
+- Increases the power of all magical spells
 - Allows for the creation, identification, and curse removal of magical potions.
 - Enhances the effects of magical rings and amulets equipped.
 	
