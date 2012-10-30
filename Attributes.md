@@ -21,12 +21,13 @@ To be filled in
 - Allows for the creation, identification, and curse removal of magical potions.
 - Enhances the effects of magical rings and amulets equipped.
 	
-### Cunning:
+### [[Cunning]]:
 - Increases the chance of landing critical hits.
 - Increases the chance of detecting traps.
 - Moderately increases the chance of evading traps.
 - Grants a small amount of inherent armor penetration.
 - Increases the selling price of items sold to shopkeeper and decreases the cost of items purchased as well.
+- Increases the effectiveness of some Thief-primary abilities. 
 
 ### Piety:
 - Increases magic resistance.
