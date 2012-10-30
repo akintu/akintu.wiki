@@ -47,7 +47,7 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Known for crowd control abilities.
 
 - Primal (Wizard primaries only)
-  - Known for magical attacks dealing fire, cold, electric, and poison damage.
+  - Known for magical attacks dealing fire, cold, and electric damage.
 
 - Mystical (Wizard primaries only)
   - Known for magic dealing arcane damage and self-buffs for mages.
