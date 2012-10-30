@@ -38,6 +38,8 @@ Slings deal significantly less damage than either bows or crossbows but do benef
 
 Shuriken deal almost as much damage as bows (and also benefit from strength bonus damage) but have a chance, dependent on the shuriken, of passing through targets to hit ones behind them (in a straight line.)  Only [[ninja]]s may use shurikens without an accuracy penalty.  The accuracy penalty for shurikens is very high.
 
+# Discussion
+
 Kyle: I see no reason that a mage, or a fighter, or a ranger couldn't use shuriken.  I myself could conceivably pick up a shuriken and stick it into the head of someone on the other side of the room.  However, they probably require a lot of training to consistently hit your target.  So maybe give them a relatively low base accuracy (30%?) and have it scale rapidly with ranged hit chance.  (With a lot of +Dex, cap at 60% or so?) Give ninjas a passive boost to shuriken accuracy since that could be a primary weapon for them (+35%?) for a total of 95% accuracy if they're geared for it.  With something like this, mages could have a reasonable choice between slings (if they have more +Str than +Dec) or shuriken (if they have more +Dex than +Str) as a backup damage source.
 
 I feel kind of the same way about Fighters having to have a special ability to use longbows, but have no particular suggestions on that front at this time.
