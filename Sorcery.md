@@ -4,7 +4,7 @@ Sorcery is most important for Wizard-primary classes as it gives their spells th
 
 ## Mechanics:
 
-- Spellpower increased by 1 point per point Sorcery
+- [[Spellpower]] increased by 1 point per point Sorcery
 - Positive magical effect of most rings and amulets increased by 5% per point Sorcery above 10.  Sorcery below 10 does not reduce their effects.
 - Allows for [[Brew Potions]] to be used if high enough and suitable reagents are available.
 - Allows for the identification of unidentified (possibly cursed) potions according to the specific kind of potion found.
