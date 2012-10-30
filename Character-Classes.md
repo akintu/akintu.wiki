@@ -105,3 +105,23 @@ For instance the Tactician has X core abilities earned at level 2, gets to selec
 
 Combination Abilities are similar to core abilities in that you do not choose them.  However, they are different in that only your particular combination (and ordering) of your Primary and Secondary classes will have your combination abilities.
 
+## Effect of secondary classes on attributes
+
+Each class chosen as a secondary affects the attributes of the character in a specific way.  
+
+### Fighter secondary
+- +3 Strength
+- +3 Constitution
+
+### Thief secondary
+- +3 Cunning
+- +3 Dexterity
+
+### Ranger secondary
+- +3 Dexterity
+- +2 Strength
+- +1 Cunning
+
+### Wizard secondary
+- +4 Sorcery
+- +2 Piety
