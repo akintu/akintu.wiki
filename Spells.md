@@ -63,6 +63,7 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Cost: 3 MP & 5 AP
   - Effect: Deals 2-4 arcane damage per 10 spellpower cap 30.
   - Critical: Deal +5 arcane damage.
+  - Range: 8 Tiles
   - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the relatively sizable critical bonus.
 
 - **Arcane Warding** (Mystical)
@@ -76,6 +77,29 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Effect: Self-buff; grants 10 + 5 Bonus HP per 10 spellpower cap 80.
   - Duration: 5 Turns
   - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower level spell, at later levels it will not be as big of an issue.  This spell stays relevant by allowing a maximum of 50 bonus HP if your spellpower is high enough.  
+
+- **Flicker of Life** (Natural)
+  - Cost: 15 MP & 9 AP
+  - Effect: Healing; restores 10-20 + 2 per 5 spellpower cap 25.
+  - Range: 5 Tiles
+  - *Why should I choose this spell?* Flicker of Life is the first healing spell available.  It has a moderate range, but better than some higher level healing spells.  Investing in Flicker of Life will save you and your group a large amount of gold you otherwise would have spent on healing potions.
+
+- **Singe** (Primal)
+  - Cost: 6 MP & 7 AP
+  - Effect: Damage; deal 2-9 fire damage + 3 per 5 spellpower cap 35.
+  - Partial: Deals 1/2 damage.
+  - Critical: +3 Fire damage
+  - Range: 8 Tiles
+  - *Why should I choose this spell?* Singe deals a moderate amount of damage for a low mana and AP cost.  It scales well into a sorcery cap of 35 and has the same nice range of Arcane Dart.  Be warned that this spell will be far less effective against fire resistant enemies or those with magical resistance.  If you attempt to use Singe against an enemy with both resistances, you will find it far less effective.
+
+- **Chill** (Primal)
+  - Cost: 10 MP & 6 AP
+  - Effect: Damage, debuff; deal 1-12 cold damage + 1 per 5 spellpower cap 35.  Has a 60% chance to reduce the dodge of the target by 5.
+  - Duration: Debuff lasts 2 Turns (does not stack.)
+  - Range: 6 Tiles
+  - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
+
+
 
 # Discussion
 
