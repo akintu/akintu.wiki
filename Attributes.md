@@ -16,9 +16,9 @@ To be filled in
 - Moderately increases chance to evade traps.
 - Moderately increases chance to hit with melee attacks.
 
-### Sorcery:
+### [[Sorcery]]:
 - Increases the power of all magical spells (Wizard-type)
-- Allows for the creation & identification of magical potions.
+- Allows for the creation, identification, and curse removal of magical potions.
 - Enhances the effects of magical rings and amulets equipped.
 	
 ### Cunning:
