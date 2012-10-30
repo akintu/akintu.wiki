@@ -6,7 +6,7 @@ Cunning is a very important statistic to all characters that rely on physical da
 
 - +0.5% chance of landing a [[Critical Hit]] for every point above 10 Cunning.
 - +1 [[Awareness]]
-- +3/4 of a point of [[Trap Evade]]
+- +1 point of [[Trap Evade]]
 - +0.25% [[armor penetration]] for every point about 10 Cunning.
 - Increases the selling price of your items by 0.5% for every point above 10 Cunning up to a maximum of +25%.
 - Decreases the cost of buying items from shopkeepers by 0.5% for every point above 10 Cunning up to a maximum of -25%.
