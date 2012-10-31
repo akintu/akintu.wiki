@@ -16,6 +16,8 @@ Welcome to the akintu wiki!
 
 [[Character Creation]]
 
+[[Curses]]
+
 [[Death Penalty (Softcore)]]
 
 [[Dodge]]
