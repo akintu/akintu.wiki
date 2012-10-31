@@ -1,0 +1,2 @@
+- Improved Poisonous ranged and melee attacks
+- Improved and unique poison-based traps
