@@ -41,7 +41,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Stealth</td>
   <td>Ninja</td>
   <td>Assassin</td>
-  <td>*Undecided*</td>
+  <td>Shadow</td>
   <td>Nightblade</td>
  </tr>
  <tr>
