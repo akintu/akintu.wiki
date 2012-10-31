@@ -1,0 +1,2 @@
+- High Critical Chance
+- Can "Backstab" with ranged attacks.
