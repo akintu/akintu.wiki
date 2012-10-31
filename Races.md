@@ -15,7 +15,7 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 > 	+ 2 Bonus Sorcery
 > 	+ 2 Bonus Ranged Accuracy
 > 	- 2 Penalty to Constitution
-> 	- 5 Penalty to Poison Resistance (in addition to that reduced by the lower constitution)
+> 	- 5 Penalty to Poison Tolerance (in addition to that reduced by the lower constitution)
 
 > Halfling:
 > 	+ 2 Bonus Dexterity
@@ -26,7 +26,7 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 > Orc:
 > 	+ 3 Bonus Strength
 > 	+ 2 Bonus Constitution
-> 	+ 5 Bonus Poison Resistance (in addition to that granted by the bonus constitution)
+> 	+ 5 Bonus Poison Tolerance (in addition to that granted by the bonus constitution)
 > 	- 4 Penalty to Piety
 > 	- 2 Penalty to Cunning
 
