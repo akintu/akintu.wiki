@@ -1,1 +1,2 @@
 - Melee Debuffs and Melee CC in addition to the magic provided by being [[Wizard]]-primary.
+- Restores MP via successful debuff abilities, successful attacks, and dodging attacks.
