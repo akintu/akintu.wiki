@@ -1,0 +1,1 @@
+- Can cast Enchantment magic.  Gains a passive bonus to spells from this school.
