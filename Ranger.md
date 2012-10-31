@@ -4,7 +4,7 @@ To be written...
 # Statistics
 
 ## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Ranger:
+All starting statistics are modified by which race and secondary class is chosen.  However here are the unadjusted stats for the Ranger:
 
 - Strength: 12
 - Dexterity: 17
@@ -17,19 +17,29 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 ## Levelup Stats
 
-Fractions of a point are applied only once they total whole numbers.
+Fractions of a point are applied only once they total whole numbers.  Levelup stats are determined by the sum of your levelup stats from your primary and secondary classes.  HP is only determined by your primary class.
 
-- Strength: +2/3
-- Dexterity: +2
-- Cunning: +1
+- Strength: +1/3
+- Dexterity: +1
+- Cunning: +1/2
 - Sorcery: +0
-- Piety: +1
-- Constitution: +4/3
+- Piety: +1/2
+- Constitution: +2/3
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 
 # Abilities
-Every level divisible by 4 allows for two skills to be chosen.
+
+## Core Abilities
+TBD
+
+## Optional Active Abilities
+TBD
+
+## Optional Passive Abilities
+TBD
+
+# Old system; but do not delete below here
 
 ## Starting skills:
 
