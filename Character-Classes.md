@@ -63,7 +63,7 @@ We have a primary class and a secondary class.  The combination is given a disti
 ## Links to Classes
 
 - Fighter Primary: [[Barbarian]], [[Weapon Master]], [[Spellsword]], [[Dragoon]]
-- Thief Primary: **Undecided**, [[Nightblade]], [[Ninja]], [[Assassin]]
+- Thief Primary: [[Shadow]], [[Nightblade]], [[Ninja]], [[Assassin]]
 - Ranger Primary: [[Sniper]], [[Chaos]], [[Tactician]], [[Rogue]]
 - Wizard Primary: [[Sorcerer]], [[Trickster]], [[Arcane Archer]], [[Battle Mage]]
 
