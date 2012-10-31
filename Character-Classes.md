@@ -23,7 +23,7 @@ We have a primary class and a secondary class.  The combination is given a disti
  <tr>
   <td>Fighter</td>
   <td>Varies</td>
-  <td>--</td>
+  <td>Barbarian</td>
   <td>Dragoon</td>
   <td>Weaponsmaster</td>
   <td>Spellsword</td>
@@ -32,7 +32,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Ranger</td>
   <td>Traps</td>
   <td>Chaos</td>
-  <td>--</td>
+  <td>Sniper</td>
   <td>Rogue</td>
   <td>Tactician</td>
  </tr>
@@ -41,7 +41,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Stealth</td>
   <td>Ninja</td>
   <td>Assassin</td>
-  <td>--</td>
+  <td>*Undecided*</td>
   <td>Nightblade</td>
  </tr>
  <tr>
@@ -50,7 +50,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Battlemage</td>
   <td>Arcane Archer</td>
   <td>Trickster</td>
-  <td>--</td>
+  <td>Sorcerer</td>
  </tr>
 </table>
 
@@ -58,6 +58,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Fighter with Thief = Weapon Master (Automatic Counter-attack)
   - Fighter with Wizard = Spellsword (Enchantments)
   - Fighter with Ranger = Dragoon (Can jump-attack)
+  - Fighter with Fighter = Barbarian (Can *rage* and use attacks to harm self to deal more damage.)
 
 ## How abilities are set up
 
