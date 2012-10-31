@@ -1,0 +1,3 @@
+- Uses Magical Traps (unique to him)
+- Uses Buffing Tiles
+- Casts Illusion and Mental magic for CC.
