@@ -1,0 +1,1 @@
+Poison tolerance is rolled against the "Poison rating" of any particular poison by comparing a roll of 75% ~ 100% of both statistics.  If poison rating is higher than poison tolerance, it has full effect.  Otherwise it fails to do anything.
