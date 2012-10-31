@@ -4,12 +4,7 @@ Spells are associated with a school of magic.  Different classes have access to 
 Spells have a minimum level at which point they become available for selection.  
 
 ## Casting spells
-Spells cost AP and mana in combat.  Typically, multiple spells may be cast a turn and would function much like standard abilities with an added mana cost.  However, there are a few exceptions to this:
-
-### Long charging spells.
-  - These spells must begin on an earlier turn and will finish after a set number of turns.
-  - You may still cast other spells while that long charge spell is building up with the remainder of your AP each turn.  
-  - Your long charge spell is capable of being disrupted by incoming damage and certain abilities during that time, however.
+Spells cost AP and mana in combat.  Typically, multiple spells may be cast a turn and would function much like standard abilities with an added mana cost.  However, there is an exception to this:
 
 ### Preserved Spells
   - These spells will last indefinitely but will reduce your maximum AP for each turn it is active.  
