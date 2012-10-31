@@ -1,0 +1,3 @@
+- Has the hardest to detect stealth
+- Has a reduced AP cost to his stealth
+- Has a reduced cooldown for his stealth
