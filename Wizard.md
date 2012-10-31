@@ -26,7 +26,7 @@ Fractions of a point are applied only once they total whole numbers.
 - Piety: +1
 - Constitution: +1/4
 
-- HP Gained: Base 5 + 1 Wizard Bonus = 6 HP (not including Constitution bonuses)
+- HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 
 # Wizard Spell Learning
 To be written...
