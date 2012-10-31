@@ -1,0 +1,1 @@
+- Uses Illusion and Bane Magic
