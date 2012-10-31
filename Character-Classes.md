@@ -32,7 +32,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Ranger</td>
   <td>Traps</td>
   <td>Chaos</td>
-  <td>Sniper</td>
+  <td>Marksman</td>
   <td>Venom</td>
   <td>Tactician</td>
  </tr>
