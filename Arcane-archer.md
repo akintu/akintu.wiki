@@ -1,0 +1,2 @@
+- Fires magical arrows.
+- Recovers MP via any ranged attack, successful or otherwise.
