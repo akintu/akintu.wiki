@@ -1,0 +1,1 @@
+- Melee Debuffs and Melee CC in addition to the magic provided by being [[Wizard]]-primary.
