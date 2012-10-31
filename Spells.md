@@ -32,27 +32,27 @@ Usually, the only thing that matters is that your spellpower is not 1/3 or less 
 
 ## Schools of Magic
 
-The schools of magic (and who can use them other than Wizard primary classes) are as follows:
+The schools of magic (and who can use them) are as follows:
 
-- Enchantment (Spellsword)
+- Enchantment (Spellsword only)
   - Known for powerful buffing spells.
 
-- Illusion (Nightblade, Tactician)
-  - Known for clever obfuscation and confusing foes.
-
-- Bane (Nightblade)
+- Bane (Nightblade only)
   - Includes debuffs, shadow and poison damage spells.
 
-- Mental (Tactician)
+- Mental (Tactician only)
   - Known for crowd control abilities.
 
-- Primal (Wizard primaries only)
+- Mystical (Anyone)
+  - Known for magic dealing arcane damage and self-buffs.
+
+- Illusion (Anyone)
+  - Known for clever obfuscation and confusing foes.
+
+- Primal (Anyone)
   - Known for magical attacks dealing fire, cold, and electric damage.
 
-- Mystical (Wizard primaries only)
-  - Known for magic dealing arcane damage and self-buffs for mages.
-
-- Natural (Wizard primaries only)
+- Natural (Anyone)
   - Known primarily for healing arts but includes some high power divine damage spells as well as some poison spells.
 
 # List of Spells
@@ -61,7 +61,7 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
 
 - **Arcane Dart** (Mystical)
   - Cost: 3 MP & 5 AP
-  - Effect: Deals 2-4 arcane damage per 10 spellpower cap 30.
+  - Effect: Deals 2-4 + 1-2 arcane damage per 10 spellpower.
   - Critical: Deal +5 arcane damage.
   - Range: 8 Tiles
   - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the relatively sizable critical bonus.
@@ -74,27 +74,27 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
 
 - **Mystic Shield** (Mystical)
   - Cost: 15 MP & 12 AP
-  - Effect: Self-buff; grants 10 + 5 Bonus HP per 10 spellpower cap 80.
+  - Effect: Self-buff; grants 10 + 5 Bonus HP per 10 spellpower.
   - Duration: 5 Turns
-  - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower level spell, at later levels it will not be as big of an issue.  This spell stays relevant by allowing a maximum of 50 bonus HP if your spellpower is high enough.  
+  - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower level spell, at later levels it will not be as big of an issue.
 
 - **Flicker of Life** (Natural)
   - Cost: 15 MP & 9 AP
-  - Effect: Healing; restores 10-20 + 2 per 5 spellpower cap 25.
+  - Effect: Healing; restores 10-20 + 2 per 5 spellpower.
   - Range: 5 Tiles
   - *Why should I choose this spell?* Flicker of Life is the first healing spell available.  It has a moderate range, but better than some higher level healing spells.  Investing in Flicker of Life will save you and your group a large amount of gold you otherwise would have spent on healing potions.
 
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
-  - Effect: Damage; deal 2-9 fire damage + 3 per 5 spellpower cap 35.
+  - Effect: Damage; deal 2-9 fire damage + 3 per 5 spellpower.
   - Partial: Deals 1/2 damage.
   - Critical: +3 Fire damage
   - Range: 8 Tiles
-  - *Why should I choose this spell?* Singe deals a moderate amount of damage for a low mana and AP cost.  It scales well into a sorcery cap of 35 and has the same nice range of Arcane Dart.  Be warned that this spell will be far less effective against fire resistant enemies or those with magical resistance.  If you attempt to use Singe against an enemy with both resistances, you will find it far less effective.
+  - *Why should I choose this spell?* Singe deals a moderate amount of damage for a low mana and AP cost.  Be warned that this spell will be far less effective against fire resistant enemies or those with magical resistance.  If you attempt to use Singe against an enemy with both resistances, you will find it far less effective.
 
 - **Chill** (Primal)
   - Cost: 10 MP & 6 AP
-  - Effect: Damage, debuff; deal 1-12 cold damage + 1 per 5 spellpower cap 35.  Has a 60% chance to reduce the dodge of the target by 5.
+  - Effect: Damage, debuff; deal 1-12 cold damage + 1 per 5 spellpower.  Has a 60% chance to reduce the dodge of the target by 5.
   - Duration: Debuff lasts 2 Turns (does not stack.)
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
@@ -125,20 +125,20 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
 
 - **Blurry** (Illusion)
   - Cost: 6 MP & 3 AP
-  - Effect: Self-buff; Cause your image, sound, and smells produced to all become slightly distorted leading monsters to find you harder to target precisely.  Dodge +5 + 1 per 10 Sorcery cap 30.
+  - Effect: Self-buff; Cause your image, sound, and smells produced to all become slightly distorted leading monsters to find you harder to target precisely.  Dodge +5 + 1 per 10 Sorcery.
   - Duration: 1 Turn (does not stack)
   - *Why should I choose this spell?*  Blurry grants a modest bonus to your dodge but does so with very little AP cost.  This allows you to prepare for an anticipated attack the coming turn without taking away from your other activities.  That doesn't mean that Blurry should be used constantly -- because it only lasts the coming turn, it should be used when you think it is likely that a monster will target you with a physical attack.
 
 - **Lesser Weapon Enhance** (Enchantment)
   - Cost: 12 MP & 5 AP
-  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy + 1 per 10 spellpower cap 30, +5% critical damage + 2% per 10 spellpower cap 30.
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy + 1 per 10 spellpower, +5% critical damage + 2% per 10 spellpower.
   - Duration: 3 Turns + 1 per 10 spellpower cap 30.
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance grants a little bonus accuracy which will help against very agile opponents, especially if you or your targeted ally has a rather inaccurate attack.  This works well in conjunction with special attacks that have an accuracy penalty.  It will also work well with attacks that have a high critical hit chance.  While the effect is modest, casting this spell does not take up a large amount of AP.  If buffing your allies is a priority, you could boost your entire team in a single turn if they are close enough.  
 
 - **Lesser Flaming Weapon** (Enchantment)
   - Cost: 15 MP & 8 AP
-  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 20 spellpower cap 20 bonus fire damage.  
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 20 spellpower bonus fire damage.  
   - Duration: 2 Turns + 1 per 10 spellpower cap 30.
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP, AP, and lasts fewer turns than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
@@ -147,13 +147,13 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
 
 - **Arcane Cross** (Mystic)
   - Cost: 1 MP & 15 AP
-  - Effect: AoE; Deals 2-6 + 2 per 10 spellpower cap 40 arcane damage to everyone in a cross shape.
+  - Effect: AoE; Deals 2-6 + 2 per 12 spellpower arcane damage to everyone in a cross shape.
   - Range: 8
   - *Why should I choose this spell?*  Arcane Cross has a tiny mana cost and excellent range.  It can harm up to five targets if they are lines up correctly (not allies).  While it costs a massive amount of AP and deals little damage, it is perfect as an opening move when enemies are too far away for your closer spells to reach them -- and it leaves you with basically full mana for when they enter that range.
 
 - **Hovering Shield** (Mystic)
   - Cost: 8 MP & 6 AP
-  - Effect: Self-buff; Gives the caster a +12 + 1 per 10 spellpower cap 50 bonus to dodge against ranged attacks.  
+  - Effect: Self-buff; Gives the caster a +12 + 1 per 10 spellpower bonus to dodge against ranged attacks.  
   - Duration: 5 Turns
   - *Why should I choose this spell?*  Hovering Shield helps wizard classes defend against ranged attacks, against which they are naturally very vulnerable.  It gives a large amount of dodge that scales slightly as you level up.  It costs little by the way of MP and AP and lasts a moderately long time.  
 
@@ -166,15 +166,15 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
 
 - **Infection** (Natural)
   - Cost: 7 MP & 6 AP
-  - Effect: DoT; Deals 6-8 + 3 Poison Damage per 10 spellpower cap 70 each turn against the target foe.
-  - Duration: 3 Turns + 1 per 50 spellpower cap 50.
+  - Effect: DoT; Deals 6-8 + 2 Poison Damage per 10 spellpower each turn against the target foe.
+  - Duration: 3 Turns + 1 per 50 spellpower.
   - Range: 1 Tile (melee)
   - Poison Rating: 35
   - *Why should I choose this spell?* Infection deals very high, well-scaling damage spread over the course of 3 or 4 turns.  It costs relatively little MP and AP for the amount of damage it will deal throughout its course.  Its two biggest drawbacks are its melee range which is dangerous for most casters, and the fact that it can be resisted through both magic resistance and poison resistance.  However, it should be noted that it has a very high poison rating for this level making it extremely unlikely that will occur.
 
 - **Shock** (Primal)
   - Cost: 13 MP & 7 AP
-  - Effect: Damage; Deals 15-22 + 2 per 10 spellpower cap 30 electric damage to the target.
+  - Effect: Damage; Deals 15-22 + 2 per 10 spellpower electric damage to the target.
   - Partial: 1/2 Damage
   - Cooldown: 1x/Turn
   - Range: 2 Tiles
