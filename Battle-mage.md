@@ -1,0 +1,2 @@
+- Specializes in close-range spells.
+- Recovers mana via successful attacks and on receiving damage.
