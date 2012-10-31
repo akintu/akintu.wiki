@@ -1,5 +1,7 @@
 # Overview
-Overview to be written...
+The level cap for this game is level 20.  Each character starts the game at level 1.  Leveling up is a relatively slow process; achieving level 20 should take a substantial amount of time.  However, earlier levels are easier to reach that later ones.  Reaching level 5 shouldn't take an enormous amount of time.  
+
+While we will have a non-linear scaling, it will not be so tedious as to make level 20 nearly impossible to reach.
 
 # Discussion
 
