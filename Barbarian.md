@@ -1,35 +1,9 @@
 # Role
 To be written...
 
-# Statistics
+# This page is old but do not delete.
 
-## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Barbarian:
-
-- Strength: 18
-- Dexterity: 12
-- Cunning: 8
-- Sorcery: 3
-- Piety: 3
-- Constitution: 18
-
-- Starting HP: Base 50 + 4 * 8 Constitution + 60 Barbarian Bonus = 142 HP
-
-## Levelup Stats
-
-Fractions of a point are applied only once they total whole numbers.
-
-- Strength: +5/2
-- Dexterity: +1
-- Cunning: +0
-- Sorcery: +0
-- Piety: +0
-- Constitution: +5/2
-
-- HP Gained: Base 5 + 5 Barbarian Bonus = 10 HP (not including Constitution bonuses)
-
-# Abilities
-Barbarians earn an ability every level.
+# Combination Abilities
 
 ## Starting skills:
 
