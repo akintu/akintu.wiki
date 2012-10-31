@@ -4,7 +4,7 @@ To be written...
 # Statistics
 
 ## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Fighter:
+All starting statistics are modified by which race and secondary class is chosen.  These are the base stats for the Fighter primary class.
 
 - Strength: 16
 - Dexterity: 12
@@ -17,26 +17,31 @@ All starting statistics are modified by which race is chosen.  However here are 
 
 ## Levelup Stats
 
+Half of the bonus comes from your primary class, and half from your secondary class.
 Fractions of a point are applied only once they total whole numbers.
+Hit points are determined purely by your primary class.
 
-- Strength: +2
-- Dexterity: +4/3
-- Cunning: +2/3
+- Strength: +1
+- Dexterity: +2/3
+- Cunning: +1/3
 - Sorcery: +0
 - Piety: +0
-- Constitution: +2
+- Constitution: +1
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
 # Abilities
-Every level divisible by 3 allows for two skills to be chosen.
+Fighters choose one passive ability each level like all classes.  Fighters learn no spells.  Fighters choose one active optional ability every even level.
 
 ## Starting skills:
 
 - Movement: 4 AP
 - Base Attack: 5 AP
-- Mighty Blow: 9 AP ::: (Attack Accuracy - 5, Strength bonus damage + 40%)
+- Mighty Blow: 9 AP ::: (Attack Accuracy - 5, Force modifier + 40%)
 - Brace: 2 AP ~Ends turn~ ::: (DR + 5%)
+
+# This section downward is old and unrelated to our new class system.
+Please do not delete it as I need to draw ideas from it for the new class system.
 
 ## Level 2 unlocked options: (Choose One)
 
