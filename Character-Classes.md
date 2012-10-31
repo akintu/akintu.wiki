@@ -60,6 +60,13 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Fighter with Ranger = Dragoon (Can jump-attack)
   - Fighter with Fighter = Barbarian (Can *rage* and use attacks to harm self to deal more damage.)
 
+## Links to Classes
+
+- Fighter Primary: [[Barbarian]], [[Weapon Master]], [[Spellsword]], [[Dragoon]]
+- Thief Primary: **Undecided**, [[Nightblade]], [[Ninja]], [[Assassin]]
+- Ranger Primary: [[Sniper]], [[Chaos]], [[Tactician]], [[Rogue]]
+- Wizard Primary: [[Sorcerer]], [[Trickster]], [[Arcane Archer]], [[Battle Mage]]
+
 ## How abilities are set up
 
 ### Core Abilities
