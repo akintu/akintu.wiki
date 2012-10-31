@@ -12,26 +12,26 @@ Each class has its own Armor Tolerance.
 
 - Barbarian (Fighter/Fighter)
 - Dragoon (Fighter/Ranger)
-- Weapon Master (Fighter/Thief)
 - Spellsword (Fighter/Wizard)
+- Weapon Master (Fighter/Thief)
 
 ### Medium Armor Tolerance
 
-- Chaos (Ranger/Fighter)
 - Battle Mage (Wizard/Fighter)
+- Chaos (Ranger/Fighter)
 - Sniper (Ranger/Ranger)
 
 ### Light Armor Tolerance
 
-- Nightblade (Thief/Wizard)
 - Assassin (Thief/Ranger)
+- Nightblade (Thief/Wizard)
 - Pickpocket (Thief/Thief)
 - Rogue (Ranger/Thief)
 - Tactician (Ranger/Wizard)
 
 ### No Armor Tolerance
 
-- Ninja (Thief/Fighter)
-- Trickster (Wizard/Thief)
 - Arcane Archer (Wizard/Ranger)
+- Ninja (Thief/Fighter)
 - Sorcerer (Wizard/Wizard)
+- Trickster (Wizard/Thief)
