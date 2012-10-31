@@ -4,7 +4,7 @@ To be written...
 # Statistics
 
 ## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Wizard:
+All starting statistics are modified by which race and secondary class is chosen.  However here are the unadjusted stats for the Wizard:
 
 - Strength: 5
 - Dexterity: 10
@@ -20,19 +20,26 @@ All starting statistics are modified by which race is chosen.  However here are 
 Fractions of a point are applied only once they total whole numbers.
 
 - Strength: +0
-- Dexterity: +1/2
+- Dexterity: +1/4
 - Cunning: +0
-- Sorcery: +3
-- Piety: +2
-- Constitution: +1/2
+- Sorcery: +3/2
+- Piety: +1
+- Constitution: +1/4
 
-- HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
+- HP Gained: Base 5 + 1 Wizard Bonus = 6 HP (not including Constitution bonuses)
 
 # Wizard Spell Learning
 To be written...
 
 # Abilities
-Wizards choose one ability on every level divisible by four.
+
+## Core Abilities
+
+## Optional Active Abilities
+
+## Optional Passive Abilities
+
+# Below is old; but do not delete
 
 ## Starting Abilities:
 
