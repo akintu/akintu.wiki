@@ -1,3 +1,7 @@
+# Overview
+
+
+# Discussion
 Seed based customization:
 
 Instead of having a single seed for the entire content generation, I envision more control.  You might like the overall layout but want to have the items change.  In reality, the map seed would be the mother seed with the others mostly dependent on it.  You could keep the others the same, but on a new map it would change them enough that it would feel unique.
