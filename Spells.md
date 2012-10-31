@@ -202,6 +202,21 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Partial: No effect
   - *Why should I choose this spell?* Suggest Cowardice forces the monster to run away before attempting to attack.   If the monster has no melee attacks, this can frequently result in the monster wasting its turn out of range of attacking anyone.  Note, however, that it will fail if partially resisted and cannot affect large or huge monsters.
 
+- **Pit** (Illusion)
+  - Cost: 8 MP & 5 AP
+  - Effect: Tactical; Cause all enemies to believe a bottomless pit exists on a currently unoccupied tile.  Monsters will take less direct paths when trying to move around that location and will not consider it when choosing a point to attack from.  Some monsters may not be affected.  If a player ends his/her turn on that tile, the effect is dispelled.
+  - Cooldown: 1 Turn
+  - Range: 5 
+  - Duration: 4 Turns
+  - *Why should I choose this spell?* Pit can create or even close off choke points to prevent monster advancement or perhaps monster retreating.  It can also be used to slightly slow down a monster that must now spend part of its movement walking around the pit.  Because the duration is longer than the cooldown, a small blockade could be maintained with two adjacent pits.
+
+- **Smoke Screen** (Illusion)
+  - Cost: 18 MP & 6 AP
+  - Effect: AoE Tactical Buff; A 1x4 row of tiles will become covered in smoke, causing players and monsters that end their turns in those tiles to have a +10 to dodge chance.
+  - Cooldown: 1 Turn
+  - Range: 4 
+  - Duration: 2 + 1 Turn per 15 Spellpower cap 45
+  - *Why should I choose this spell?* Smoke Screen can buff an entire party if you maintain a 1x4 formation.  It can be used to help a retreating party member take respite from a monster or protect a couple of your ranged allies protect themselves from enemy missiles.  Beware that monsters ending their turns in the smoke will gain the same benefit.
 
 # Discussion
 
