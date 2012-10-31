@@ -31,7 +31,15 @@ Hit points are determined purely by your primary class.
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
 # Abilities
-Fighters choose one passive ability each level like all classes.  Fighters learn no spells.  Fighters choose one active optional ability every even level.
+
+## Core Abilities
+
+## Optional Active Abilities
+
+## Optional Passive Abilities
+
+# This section downward is old and unrelated to our new class system.
+Please do not delete it as I need to draw ideas from it for the new class system.
 
 ## Starting skills:
 
@@ -39,9 +47,6 @@ Fighters choose one passive ability each level like all classes.  Fighters learn
 - Base Attack: 5 AP
 - Mighty Blow: 9 AP ::: (Attack Accuracy - 5, Force modifier + 40%)
 - Brace: 2 AP ~Ends turn~ ::: (DR + 5%)
-
-# This section downward is old and unrelated to our new class system.
-Please do not delete it as I need to draw ideas from it for the new class system.
 
 ## Level 2 unlocked options: (Choose One)
 
