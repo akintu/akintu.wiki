@@ -1,0 +1,1 @@
+Armor penetration reduces the effective [[Damage Resistance]] for a particular attack.  It does not debuff the armor for subsequent attacks.  DR cannot be reduced below 0%, even if Armor penetration is greater than DR.  DR above 80% serves as a buffer against Armor Penetration.  Thus 95% DR vs. 10% Armor penetration still has the maximum 80% DR effect.
