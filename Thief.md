@@ -4,7 +4,7 @@ To be written...
 # Statistics
 
 ## Starting Statistics
-All starting statistics are modified by which race is chosen.  However here are the unadjusted stats for the Rogue:
+All starting statistics are modified by which race and secondary class is chosen.  However here are the unadjusted stats for the Thief:
 
 - Strength: 10
 - Dexterity: 16
@@ -13,23 +13,30 @@ All starting statistics are modified by which race is chosen.  However here are 
 - Piety: 7
 - Constitution: 8
 
-- Starting HP: Base 50 - 4 * 2 Constitution + 20 Rogue Bonus = 62 HP
+- Starting HP: Base 50 - 4 * 2 Constitution + 20 Thief Bonus = 62 HP
 
 ## Levelup Stats
 
-Fractions of a point are applied only once they total whole numbers.
+Fractions of a point are applied only once they total whole numbers.  Levelup stats are determined by the sum of your primary and secondary classes' levelup stats.
 
-- Strength: +2/3
-- Dexterity: +2
-- Cunning: +2
+- Strength: +1/3
+- Dexterity: +1
+- Cunning: +1
 - Sorcery: +0
-- Piety: +2/3
-- Constitution: +2/3
+- Piety: +1/3
+- Constitution: +1/3
 
 - HP Gained: Base 5 + 1 Rogue Bonus = 6 HP (not including Constitution bonuses)
 
 # Abilities
-Every level divisible by 4 allows for two skills to be chosen.
+
+## Core Abilities
+
+## Optional Active Abilities
+
+## Optional Passive Abilities
+
+# This is old; but do not delete
 
 ## Starting skills:
 
