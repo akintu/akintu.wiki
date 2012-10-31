@@ -6,6 +6,8 @@ AP can be increased by up to 5 points to a total of 25AP each turn.  This is pri
 
 Some debuffs may reduce your maximum AP for a turn.  Also, some self buffs may require a reserved portion of your AP each turn to stay active. 
 
+Armor beyond your [[Armor Tolerance]] will reduce your maximum AP.
+
 # Discussion
 
 4. How fixed are ability points? Options Devin has thought of:
