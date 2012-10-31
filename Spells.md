@@ -194,6 +194,14 @@ The schools of magic (and who can use them other than Wizard primary classes) ar
   - Duration: 5 Turns
   - *Why should I choose this spell?* This is a good anti-caster spell; in fact, it has no use against non-spellcasting monsters.  While the percentage chance to fail is nice, the penalty to spellpower makes it easier to resist the 90% of the spells that make it through.  Because this is a debuff, it benefits the entire party instead of one person that you might suspect will be the target of a magical attack.  Notice that this spell has no partial resistance -- this is good as many monsters that cast spells will have some magical resistance.
 
+- **Suggest: Cowardice** (Mental)
+  - Cost: 9 MP & 10 AP
+  - Effect: CC; Target will attempt to flee from players.  If the monster ends its turn within attack range of a player it will still attack.  Does not affect mindless monsters, monsters of large or huge size and has a 80% chance to affect monsters of same level to the caster.  Chance increases by 5% per level above the target, and -10% per level below the target.
+  - Range: 5
+  - Duration: 1 Turn
+  - Partial: No effect
+  - *Why should I choose this spell?* Suggest Cowardice forces the monster to run away before attempting to attack.   If the monster has no melee attacks, this can frequently result in the monster wasting its turn out of range of attacking anyone.  Note, however, that it will fail if partially resisted and cannot affect large or huge monsters.
+
 
 # Discussion
 
