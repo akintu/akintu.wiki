@@ -15,10 +15,14 @@ To be listed as Curse of XXX.  (Where XXX is not a keyword for adult stuff, but 
 - Sin: Lowers Piety (3 ~ 15 pts.)
 - Vulnerability: Lowers Elemental Resistances (5 ~ 40%)
 - Corrosion: Lowers Damage Resistance (5 ~ 40%)
-- Sloth: Lowers max ability points (2 ~ 10)
+- Sloth: Lowers max ability points (2 ~ 10 pts.)
 - Darkness: Lowers Accuracy (2 ~ 10 pts.), Shadow resistance (5 ~ 40%), and Magic resistance (2 ~ 10 pts.)
 - Hatred: Lowers Dodge (2 ~ 10 pts.), maximum Mana (5 ~ 40%), and Poison tolerance (2 ~ 10 pts.)
 - Chaos: Lowers all primary attributes except Constitution (1 ~ 5 pts.), and maximum HP (5 ~ 25%)
+
+### Note
+
+No constitution losses are allowed as that might lower a players maximum HP below 0, which in most RPGs results in instant death.  Multiple max HP loss curses should be multiplicative and not additive.  Thus a full strength frailty and chaos curse will result in 100% * 0.5 * 0.75 = 37.5% HP, not 25% HP.  Of course, that combination would be very rare and out of combat would only last at most one minute.
 
 ## Curse Duration
 
