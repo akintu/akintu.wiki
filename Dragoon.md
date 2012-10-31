@@ -1,0 +1,2 @@
+- Jump attack
+- Polearm specialist
