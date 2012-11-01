@@ -69,7 +69,7 @@ Used to determine if an attack deals critical damage.
 - Increased by: [[Cunning]] (Heavily)
 
 ### [Magical Resistance](https://github.com/basepi/akintu/wiki/Magical-resistance-&-Spellpower): 
-Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against [[Spellpower]] to determine this.
+Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against [Spellpower](https://github.com/basepi/akintu/wiki/Magical-resistance-&-Spellpower) to determine this.
 - Increased by: [[Piety]] (Heavily)
 
 ### [[Poison Tolerance]]: 
