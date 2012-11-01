@@ -31,6 +31,10 @@ Nightblades start the game with the Cloud Vision spell.
 ## Abilities
 Nightblades learn one optional active ability every 3rd level, as well as their choice of capstone ability at level 20.  They may choose their optional abilities from either the Thief or Wizard base classes. This is in addition to the passive ability they will choose or upgrade each level.
 
+- Movement cost: 4 AP (6 in stealth)
+- Melee Attack cost: 5 AP
+- Ranged attack cost: 7 AP
+
 ## Combination Abilities
 
 ### Level 1
