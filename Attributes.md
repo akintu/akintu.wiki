@@ -60,8 +60,8 @@ Rolled against enemy [[dodge]] rating to determine success on ranged hits.
 Applied to most physical attacks with a modifier percent based on the weapon used and special ability used, if any.
 - Increased by: [[Strength]] (Heavily)
 
-### [[Spellpower]]: 
-Used to overcome [[magic resistance]] as well as strengthen the effect of your spells.
+### [Spellpower](https://github.com/basepi/akintu/wiki/Magical-resistance-&-Spellpower): 
+Used to overcome [magic resistance](https://github.com/basepi/akintu/wiki/Magical-resistance-&-Spellpower) as well as strengthen the effect of your spells.
 - Increased by: [[Sorcery]] (Heavily)
 
 ### [[Critical Hit]] Chance: 
