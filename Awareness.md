@@ -1,6 +1,6 @@
 # Overview
 
-Awareness is used to discover hidden objects and to detect players (or monsters?) in stealth.  For each hidden item within a range of X overworld tiles of the player, an awareness roll is made by the player to detect the hidden object.  Hidden objects detected by one player but not others may be "marked" so that the other players can see them.  Each player that nears a hidden object gets to make only one roll ever to detect that object.  
+Awareness is used to discover hidden objects and to detect players (or monsters?) in stealth.  For each hidden item within a range of X (eyesight) overworld tiles of the player, an awareness roll is made by the player to detect the hidden object.  Hidden objects detected by one player but not others may be "marked" so that the other players can see them.  Each player within eyesight of the tile containing the hidden object rolls with every move they make to discover it.
 
 Increasing [[Cunning]] is the primary way to improve awareness, although some magical gear, potions, and spells may improve Awareness directly.  Also, Dwarves start with a moderate bonus to Awareness.
 
@@ -14,7 +14,7 @@ Hidden doors and passages may lead to areas in dungeons that may otherwise be di
 
 While main "boss" treasure chests will not ever be hidden, occasionally a smaller treasure chest will exist on the map.  You will not discover this treasure simply by walking over it -- you must detect it first (or have it marked by a player that *did* detect it) in order to open it.
 
-### [[Traps]]
+### [[Trap]]s
 
 All traps in the game are hidden and will require Awareness or magical spells to detect.
 
@@ -22,17 +22,17 @@ All traps in the game are hidden and will require Awareness or magical spells to
 
 Hidden objects have five difficulty levels.  Lower level areas will tend to have easier to detect objects than higher level areas.  Higher awareness will help detect harder to find objects more frequently.
 
-The awareness score of each player is rolled between 75% and 100% of its full value.  This is compared against 75% and 100% of the hidden objects value.  If the awareness does not match or exceed the difficulty, the object remains hidden.  The player is not made aware that any roll was made.
+The awareness score of each player is rolled between 50% and 100% of its full value.  This is compared against 50% and 100% of the hidden objects value.  If the awareness does not match or exceed the difficulty, the object remains hidden.  The player is not made aware that any roll was made.
 
 ### Hidden difficulty
 
-- Trivial: 10 Difficulty Rating (7 to 10 rolled)
-- Easy: 24 Difficulty Rating (16 to 24 rolled)
-- Medium: 40 Difficulty Rating (30 to 40 rolled)
-- Hard: 60 Difficulty Rating (45 to 60 rolled)
-- Impossible: 100 Difficulty Rating (75 to 100 rolled)
+- Trivial: 12 Difficulty Rating (6 to 12 rolled)
+- Easy: 30 Difficulty Rating (15 to 30 rolled)
+- Medium: 50 Difficulty Rating (25 to 50 rolled)
+- Hard: 80 Difficulty Rating (40 to 80 rolled)
+- Impossible: 120 Difficulty Rating (60 to 120 rolled)
 
-In order to *always* detect impossible difficulty objects, you would need 134 Awareness -- a nearly impossible level to reach.  The minimum needed to detect impossible objects is 75 -- a very difficult but attainable level of awareness to reach for some classes (at level 20.)
+In order to *always* detect impossible difficulty objects, you would need 240 Awareness -- an impossible level to reach.  The minimum needed to detect impossible objects is 60 -- a very difficult but attainable level of awareness to reach for many classes (at level 20.)
 
 # Discussion
 
@@ -44,4 +44,4 @@ Devin: Should we include any number of monsters that are capable of stealthing (
 ***
 
 Devin: From how many tiles away should a player be able to have a chance of detecting a hidden object?
-  
+Conclusion: Eyesight
