@@ -1,0 +1,3 @@
+# Overview
+
+Critical Hits are performed by physical attacks, whether ranged or melee but only by player characters.  Each character has a built in chance to critical based on their [[Cunning]] and any modifiers given by abilities and magical equipment.  Critical hit chance can also be influenced by very high accuracy.  (See the [[Dodge]] entry for more details.) Critical Hits deal a multiple of the overall damage dealt after all factors other than monster defences (such as [DR](https://github.com/basepi/akintu/wiki/Damage-Resistance)) are taken into consideration.  The critical multiplier is specific to individual weapons but may be modified by abilities or other magical equipment.
