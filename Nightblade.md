@@ -2,6 +2,10 @@
 
 The Nightblade is the combination of a Thief primary class and a Wizard secondary class.  The Nightblade specializes in stealth attacks in melee and casting [[spells]] from the Bane school of magic.  His role tends to be in dealing damage as well as debuffing, both done from melee or a small distance.  He is the best character class for dealing shadow elemental damage.  
 
+## Theme
+
+The theme of the Nightblade is a person that dedicated themselves to battling darkness so much, that they were willing to transform their own soul into a partially corrupted being -- still capable of free will, but also able to channel and resist dark energies.
+
 # Attributes
 
 ## Starting Stats
@@ -37,7 +41,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 ### Level 2
 
-- Single blow: (Passive)
+- Single blade: (Passive)
   - Flavor Text: Nightblades only need one knife to kill their mark.
   - Effect: +3 Melee accuracy, +5% critical chance when using only one one-handed weapon and no shield.
 
@@ -52,9 +56,29 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Cost: 6 AP
   - Effect: Perform a double movement in stealth.
 
- 
+### Level 5
 
+- Single Blade 2: (Passive)
+  - Flavor Text: Nightblades only need one knife to kill their mark.
+  - Effect (total): +6 Melee accuracy, +10% critical chance when using only one one-handed weapon and no shield.
 
+- Dark Intent:  (Active)
+  - Flavor Text: A Nightblade can almost kill you with a thought.
+  - Cost: 1 AP
+  - Effect: The main-hand weapon of the Nightblade gains +3 shadow damage per hit, +1 per every 2 levels above 4.
+  - Duration: That turn only
+
+### Level 7
+
+- Single Blade 3: (Passive)
+  - Flavor Text: Nightblades only need one knife to kill their mark.
+  - Effect (total): +7 Melee accuracy, +10% critical chance, +30% to weapon Force when using only one one-handed weapon and no shield.
+
+- Seeping Darkness: (Active)
+  - Flavor Text: It takes strict discipline for Nightblades to contain vast quantities of negative energies without being torn apart.  Their foes do not share that discipline.
+  - Cost: 10 AP
+  - Effect: Standard Melee attack that deals 50% overall damage and 25% overall damage converted to shadow damage dealt each turn after the first.  Monsters immune to bleeding are also immune to this ability.
+  - Duration: 7 turns (Does not stack)
 
 
 
