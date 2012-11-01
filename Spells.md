@@ -1,5 +1,5 @@
 # Overview
-Spells are associated with a school of magic.  Different classes have access to different portions of the total magical options based upon which school of magic as spell belongs to.  Wizard primary classes have access to all spells but may (via passive abilities) choose to specialize in some of them.
+Spells are associated with a school of magic.  Different classes have access to different portions of the total magical options based upon which school of magic as spell belongs to.  Wizard primary classes have access to fewer spells than specialists but will have more mana, and more spellpower with which to cast them.
 
 Spells have a minimum level at which point they become available for selection.  
 
