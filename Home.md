@@ -20,12 +20,6 @@ Welcome to the akintu wiki!
 
 [[Death Penalty (Softcore)]]
 
-[[Dodge]]
-
-[[Dual Wielding]]
-
-[[Elemental Resistances]]
-
 [[Elements]]
 
 [[Level Up]]
@@ -40,9 +34,17 @@ Welcome to the akintu wiki!
 
 [[Spells]]
 
-## Item Mechanics
+## Combat Mechanics
 
-[[Armor Dodge Mechanics]]
+[[Dodge]]
+
+[[Dual Wielding]]
+
+[[Elemental Resistances]]
+
+[[Magic Resistance & Spellpower]]
+
+## Item Mechanics
 
 [[Armor Properties]]
 
