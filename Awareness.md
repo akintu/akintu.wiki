@@ -10,11 +10,11 @@ Increasing [[Cunning]] is the primary way to improve awareness, although some ma
 
 Hidden doors and passages may lead to areas in dungeons that may otherwise be difficult or impossible to reach.  They may provide a way around an environmental situation that requires a set of abilities you do not possess or a way to avoid fighting a difficult group of monsters.
 
-- Hidden treasure chests
+### Hidden treasure chests
 
 While main "boss" treasure chests will not ever be hidden, occasionally a smaller treasure chest will exist on the map.  You will not discover this treasure simply by walking over it -- you must detect it first (or have it marked by a player that *did* detect it) in order to open it.
 
-- [[Traps]]
+### [[Traps]]
 
 All traps in the game are hidden and will require Awareness or magical spells to detect.
 
