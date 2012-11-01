@@ -36,34 +36,34 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 ### Level 1
 
 - Low-light advantage: (Passive)
-  - Flavor Text: Nightblades are trained in the darkness where no sun nor moonlight can reach them.  
+  - Flavor Text: *Nightblades are trained in the darkness where no sun nor moonlight can reach them.* 
   - Effect: +2 Melee accuracy indoors, -2 Melee attack accuracy in wilderness areas.  +1 Awareness.
 
 ### Level 2
 
 - Single blade: (Passive)
-  - Flavor Text: Nightblades only need one knife to kill their mark.
+  - Flavor Text: *Nightblades only need one knife to kill their mark.*
   - Effect: +3 Melee accuracy, +5% critical chance when using only one one-handed weapon and no shield.
 
 ### Level 4
 
 - Up close and personal: (Passive)
-  - Flavor Text: Sometimes it is satisfying to watch your foes crumble within arms' reach.
+  - Flavor Text: *Sometimes it is satisfying to watch your foes crumble within arms' reach.*
   - Effect: Bane spells cast in melee have +4 spellpower.
 
 - Shadowstep: (Active)
-  - Flavor Text: The Nightblade has discovered the shortest distance between any two points isn't always a straight line.
+  - Flavor Text: *The Nightblade has discovered the shortest distance between any two points isn't always a straight line.*
   - Cost: 6 AP
   - Effect: Perform a double movement in stealth.
 
 ### Level 5
 
 - Single Blade 2: (Passive)
-  - Flavor Text: Nightblades only need one knife to kill their mark.
+  - Flavor Text: *Nightblades only need one knife to kill their mark.*
   - Effect (total): +6 Melee accuracy, +10% critical chance when using only one one-handed weapon and no shield.
 
 - Dark Intent:  (Active)
-  - Flavor Text: A Nightblade can almost kill you with a thought.
+  - Flavor Text: *A Nightblade can almost kill you with a thought.*
   - Cost: 1 AP
   - Effect: The main-hand weapon of the Nightblade gains +3 shadow damage per hit, +1 per every 2 levels above 4.
   - Duration: That turn only
@@ -71,11 +71,11 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 ### Level 7
 
 - Single Blade 3: (Passive)
-  - Flavor Text: Nightblades only need one knife to kill their mark.
+  - Flavor Text: *Nightblades only need one knife to kill their mark.*
   - Effect (total): +7 Melee accuracy, +10% critical chance, +30% to weapon Force when using only one one-handed weapon and no shield.
 
 - Seeping Darkness: (Active)
-  - Flavor Text: It takes strict discipline for Nightblades to contain vast quantities of negative energies without being torn apart.  Their foes do not share that discipline.
+  - Flavor Text: *It takes strict discipline for Nightblades to contain vast quantities of negative energies without being torn apart.  Their foes do not share that discipline.*
   - Cost: 10 AP
   - Effect: Standard Melee attack that deals 50% overall damage and 25% overall damage converted to shadow damage dealt each turn after the first.  Monsters immune to bleeding are also immune to this ability.
   - Duration: 7 turns (Does not stack)
