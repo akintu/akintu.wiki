@@ -64,6 +64,8 @@ The schools of magic (and who can use them) are as follows:
 
 - **Arcane Cross** (Mystic)
 - **Hovering Shield** (Mystic)
+- **Haunt** (Bane)
+- **Fright** (Bane)
 - **Stone Guard** (Natural)
 - **Infection** (Natural)
 - **Shock** (Primal)
