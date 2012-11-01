@@ -42,7 +42,7 @@ Welcome to the akintu wiki!
 
 [[Elemental Resistances]]
 
-[[Magic Resistance & Spellpower]]
+[[Magical Resistance & Spellpower]]
 
 ## Item Mechanics
 
