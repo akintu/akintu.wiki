@@ -68,7 +68,7 @@ Used to overcome [[magic resistance]] as well as strengthen the effect of your s
 Used to determine if an attack deals critical damage.  
 - Increased by: [[Cunning]] (Heavily)
 
-### [[Magical Resistance]]: 
+### [Magical Resistance](https://github.com/basepi/akintu/wiki/Attributes/Magical_Resistance_&_Spellpower): 
 Used to resist the effects of some spells completely or to reduce damage from others.  Is compared against [[Spellpower]] to determine this.
 - Increased by: [[Piety]] (Heavily)
 
