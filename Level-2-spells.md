@@ -1,4 +1,3 @@
-
 - **Arcane Cross** (Mystic)
   - Cost: 1 MP & 15 AP
   - Effect: AoE; Deals 2-6 + 2 per 12 spellpower arcane damage to everyone in a cross shape.
@@ -10,6 +9,22 @@
   - Effect: Self-buff; Gives the caster a +12 + 1 per 10 spellpower bonus to dodge against ranged attacks.  
   - Duration: 5 Turns
   - *Why should I choose this spell?*  Hovering Shield helps wizard classes defend against ranged attacks, against which they are naturally very vulnerable.  It gives a large amount of dodge that scales slightly as you level up.  It costs little by the way of MP and AP and lasts a moderately long time.  
+
+- **Haunt** (Bane)
+  - Cost: 20 MP & 11 AP
+  - Effect: Damage & DoT; Deal 13-20 +1 per 10 spellpower shadow damage immediately.  The target also takes 2-8 shadow damage for the next few turns.
+  - Duration: 3 Turns + 1 per 50 spellpower cap 50
+  - Partial: DoT is ignored.
+  - Range: 5
+  - *Why should I choose this spell?*  Haunt deals a large amount of damage up front and a moderate amount over time.  The total damage could be as high as 44 at 0 spellpower.  Haunt does carry the drawback of a high mana cost and a significant AP cost.  Furthermore, the Damage over time can be ignored via a partial resist.
+
+- **Fright** (Bane)
+  - Cost: 6 MP & 3 AP
+  - Effect: Debuff; If the enemy has any shadow resistance, it is reduced by 10%.  If the enemy has no shadow resistance, they take an additional 10% damage from all shadow damage.  Additionally, attack power is reduced by 5%. 
+  - Duration: 4 Turns
+  - Cooldown: 1x per turn
+  - Range: 6
+  - *Why should I choose this spell?*  Fright is a fast casting spell that can set up an opponent for following spells that deal shadow damage.  Additionally, it slightly weakens an opponent's attack power from a good distance, making it a spell you might end up casting nearly every turn on a different foe.
 
 - **Stone Guard** (Natural)
   - Cost: 20 MP & 9 AP
