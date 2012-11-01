@@ -46,6 +46,10 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 ### Level 1 (Starting Abilities)
 
+- Drink Potion
+  - Cost: 7 AP
+  - Effect: Consume a potion from your inventory.
+
 - Magic Guard
   - Cost: 3 AP, ~Ends Turn~
   - Effect: Self-buff; Prepare for incoming magic attacks.  +3 Magic resist, +10% Arcane Resistance.
@@ -93,7 +97,7 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 ### Level 2
 - Apply Salve:
-  - Cost: (Potion drinking cost) AP
+  - Cost: 7 AP
   - Effect: Healing; Apply a healing potion from your inventory onto an adjacent ally.
   - Cooldown: 1x per turn
 
