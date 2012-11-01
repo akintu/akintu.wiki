@@ -45,7 +45,8 @@ The schools of magic (and who can use them) are as follows:
 
 # List of Spells
 
-## Level 1 Spells (Available at Start)
+## [[Level 1 Spells]] (Available at Start)
+**TODO: Please make a list of the spells here without details or individual links.**
 
 - **Arcane Dart** (Mystical)
   - Cost: 3 MP & 5 AP
