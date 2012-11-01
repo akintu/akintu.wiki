@@ -33,7 +33,12 @@ Fractions of a point are applied only once they total whole numbers.
 - MP Gained (secondary): 5 MP (not including Piety bonuses)
 
 # Wizard Spell Learning
-To be written...
+
+All classes capable of casting spells may choose any spells from the Mystical, Primal, Natural, and Illusion schools of magic. Each Wizard-secondary class has access to an exclusive school of magic.  However, as they are not primarily Wizards, they will have less mana and spellpower to use them with.
+
+Wizard Primaries choose four spells on character creation and select two spells every level afterward.  However, Wizard-primaries only select active abilities every 4th level.
+
+Wizard Secondaries have a spell (or two) chosen for them on character creation and select a second (or third) spell.  Afterward they learn one spell each level and they can select from their school of magic or any of the other available schools.  Wizard-secondaries only select active abilities every 3rd level.
 
 # Abilities
 
