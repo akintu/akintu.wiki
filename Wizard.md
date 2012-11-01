@@ -91,6 +91,12 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 ## Optional Active Abilities
 
+### Level 2
+- Apply Salve:
+  - Cost: (Potion drinking cost) AP
+  - Effect: Healing; Apply a healing potion from your inventory onto an adjacent ally.
+  - Cooldown: 1x per turn
+
 ## Optional Passive Abilities
 
 # Below is old; but do not delete
