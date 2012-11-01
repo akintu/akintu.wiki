@@ -7,7 +7,7 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 
 > Dwarf:
 > 	+ 2 Bonus Constitution
-> 	+ 2 Bonus Awareness
+> 	+ 5 Bonus Awareness
 > 	- 2 Penalty to Sorcery
 > 	- 5 Penalty to Magic Resist
 
