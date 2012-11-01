@@ -126,6 +126,8 @@ Only used by monsters.  Some abilities are affected by the size of the target mo
 Only used by monsters.  A small number of monsters (mostly boss monsters) will have a chance that your critical hit will be counted as a normal hit.  Undead monsters are often completely immune to critical hits.
 
 
+***
+
 Kyle:  I can see that you've put a ton of thought into this, so I hate to say this, but think I need to...  It seems way too complex to me.  For one thing, the complexity and interactions of many different attributes might be hard to balance.  For two, I think the most interesting combat systems are ones you can readily understand (and remember).
 
 So here's a first pass on proposed changes.  It makes the system a little more stereotypical, but I think we can still iterate the system and make it unique, without making it so complex.
