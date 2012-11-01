@@ -44,6 +44,51 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 ## Core Abilities
 
+### Level 1 (Starting Abilities)
+
+- Magic Guard
+  - Cost: 3 AP, ~Ends Turn~
+  - Effect: Self-buff; Prepare for incoming magic attacks.  +3 Magic resist, +10% Arcane Resistance.
+  - Duration: Next turn only
+
+### Level 4
+
+- Gather
+  - Cost: 8 AP
+  - Effect: Self-buff; Gather magical energy in the environment.  +5 Spellpower
+  - Duration: Remainder of this turn
+
+### Level 8
+
+- No native abilities learned
+
+### Level 12
+
+- Meditate
+  - Cost: 15 AP
+  - Effect: Regen Mana; Recover 20% Maximum MP, +5 Spellpower, +5 Magic Resist
+  - Duration: 1 Turn (spellpower and magic resist buff only.)
+  - Cooldown: 2 Turns
+
+### Level 16
+
+- No native abilities gained
+
+### Level 20 (Capstone)
+
+- Doublecast: 
+  - Cost: 1AP 
+  - Effect: Offensive; Cast your next spell twice at no AP/Mana cost.  Level 15 spells and lower.
+  - Cooldown: 1 Turn
+
+- Counter Magic: 
+  - Cost: 1AP
+  - Effect: Self-buff; Next turn, reflect and ignore 40% of all damage from any spells.  DoT not affected.
+  - Cooldown: 1 Turn
+
+- Way of the Magi: {Passive} 
+  - +20 Maximum Mana, +20 Magic Resist, +20% DR, Ranged physical attacks have a 30% chance of being ignored.
+
 ## Optional Active Abilities
 
 ## Optional Passive Abilities
