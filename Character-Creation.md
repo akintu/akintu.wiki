@@ -1,6 +1,6 @@
 # Overview
 
-Characters will select a [[Race]], a primary class, and a secondary class (see: [[Character Classes]]) when deciding to start a new character.  They will select Hardcore and Ironman options if they wish to enable those. Ironman is checked by default.  If they select Hardcore or a "doubled-up" character class, they will be given an appropriate warning.  
+Characters will select a [Race](https://github.com/basepi/akintu/wiki/Races), a primary class, and a secondary class (see: [[Character Classes]]) when deciding to start a new character.  They will select Hardcore and Ironman options if they wish to enable those. Ironman is checked by default.  If they select Hardcore or a "doubled-up" character class, they will be given an appropriate warning.  
 
 Wizard-primary characters will then be led to a spell selection screen, where they will pick from their available spells.  Other classes starting with spells have their chosen for them (for the first level only.)  Players are started with pre-determined gear and gold appropriate to their class.  Classes with heavy armor will start with almost no money; conversely, characters with no armor will start with the most money.  
 
