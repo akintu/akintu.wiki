@@ -22,7 +22,7 @@ Characters with high [[Sorcery]] may brew potions outside of combat.  The types 
   - Gives a temporary bonus to [[Accuracy]] (melee and ranged.)
   - Requires 1 **Reg.C** and 1 **Reg.B**
 
-## Sorcery = 35
+### Sorcery = 35
 - Lesser Healing Potion
   - Restores a larger amount of health.
   - Requires 5 **Reg.C**
