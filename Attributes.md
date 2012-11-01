@@ -101,6 +101,31 @@ Used to perform actions and movement.
 - Increased by certain uncommon items
 - Is capped with at a bonus amount of +25% (20 -> 25)
 
+## Other Statistics
+
+### Critical Multiplier:
+Used upon dealing a critical hit.  Determines the amount of bonus critical damage by multiplying the damage you would have dealt (from all sources) by a set amount.
+- Determined by the weapon type you are using
+- Magical weapons may increase this amount further
+- Some abilities and spells adjust your critical multiplier
+
+### Force:
+Used to determine the amount your [[might]] will contribute to your damage on a physical hit.
+- Larger weapons tend to have greater force.
+- Some abilities and spells modify the force of your attack.
+
+### [[Armor Tolerance]]:
+A fixed stat to your character class combination that determines what armor types you can wear without an AP penalty.
+- Fighter-based classes can generally wear heavier armor.
+- Cannot be changed.
+
+### Size:
+Only used by monsters.  Some abilities are affected by the size of the target monster.
+
+### Critical Resistance:
+Only used by monsters.  A small number of monsters (mostly boss monsters) will have a chance that your critical hit will be counted as a normal hit.  Undead monsters are often completely immune to critical hits.
+
+
 Kyle:  I can see that you've put a ton of thought into this, so I hate to say this, but think I need to...  It seems way too complex to me.  For one thing, the complexity and interactions of many different attributes might be hard to balance.  For two, I think the most interesting combat systems are ones you can readily understand (and remember).
 
 So here's a first pass on proposed changes.  It makes the system a little more stereotypical, but I think we can still iterate the system and make it unique, without making it so complex.
