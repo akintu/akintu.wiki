@@ -11,8 +11,19 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 ## Starting Stats
 To be calculated by adding [[Wizard]] starting stats with [[Thief]] secondary bonuses.
 
+Starting MP(Secondary): Base 30 + 4 * 4 Piety = 46 MP
+
 ## Levelup Stats
 To be calculated by adding [[Wizard]] and [[Thief]] levelup stats together.
+
+Strength: +0
+Dexterity: +1/4
+Cunning: +0
+Sorcery: +3/2
+Piety: +1
+Constitution: +1/4
+
+MP Gained (secondary): 5 MP (not including Piety bonuses)
 
 # Starting Equipment
 **TODO: Fill in details once we have items**
@@ -83,6 +94,5 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Cost: 10 AP
   - Effect: Standard Melee attack that deals 50% overall damage and 25% overall damage converted to shadow damage dealt each turn after the first.  Monsters immune to bleeding are also immune to this ability.
   - Duration: 7 turns (Does not stack)
-
 
 
