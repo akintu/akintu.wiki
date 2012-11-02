@@ -56,6 +56,8 @@ Welcome to the akintu wiki!
 
 [[Cursed Items]]
 
+[[Melee Weapon Mechanics]]
+
 [[Ranged Combat]]
 
 [[Weapon Properties]]
