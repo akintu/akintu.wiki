@@ -18,6 +18,10 @@ While main "boss" treasure chests will not ever be hidden, occasionally a smalle
 
 All traps in the game are hidden and will require Awareness or magical spells to detect.
 
+### Hidden monsters
+
+Monsters that can stealth or turn invisible are treated the same on the overworld as a normal hidden object except that it can engage in combat with you whether you detect it or not.  Also you roll to detect the monster every time *it* moves, not when you do.  Inside battle, you make the same awareness roll vs. their difficulty rating but only once per turn.
+
 ## Mechanics
 
 Hidden objects have five difficulty levels.  Lower level areas will tend to have easier to detect objects than higher level areas.  Higher awareness will help detect harder to find objects more frequently.
