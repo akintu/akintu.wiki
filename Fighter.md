@@ -15,6 +15,13 @@ All starting statistics are modified by which race and secondary class is chosen
 
 - Starting HP: Base 50 + 4 * 6 Constitution + 40 Fighter Bonus = 114 HP
 
+## Starting as a secondary
+
+Characters with a Fighter secondary class gain the following:
+
+- +3 Strength
+- +3 Constitution
+
 ## Levelup Stats
 
 Half of the bonus comes from your primary class, and half from your secondary class.
