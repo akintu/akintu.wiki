@@ -1,6 +1,6 @@
 # Overview
 
-The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  However, he has painfully weak defenses because he has no armor tolerance, no innate magical defense (from [[Piety]]) and his version of stealth, *conceal*, does not hide him from enemies in combat.  The ninja is also the fastest character in the game.
+The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  However, he has painfully weak defenses because he has no armor tolerance, little innate magical defense (from [[Piety]]) and his version of stealth, *conceal*, does not hide him from enemies in combat.  The ninja is also the fastest character in the game.
 
 ## Theme
 
