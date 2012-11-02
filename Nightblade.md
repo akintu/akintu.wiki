@@ -12,12 +12,12 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 - Strength: 10
 - Dexterity: 16
 - Cunning: 16
-- Sorcery: 5
-- Piety: 7
+- Sorcery: 9
+- Piety: 9
 - Constitution: 8
 
 - Starting HP: Base 50 - 4 * 2 Constitution + 20 Thief Bonus = 62 HP
-- Starting MP(Secondary): Base 30 + 4 * 4 Piety = 46 MP
+- Starting MP: Base 30 - 1 * 4 Piety = 26 MP
 
 ## Levelup Stats
 
