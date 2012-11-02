@@ -36,6 +36,8 @@ Welcome to the akintu wiki!
 
 [[Spells]]
 
+[[Stealth Mechanics]]
+
 ## Combat Mechanics
 
 [[Dodge]]
