@@ -9,3 +9,7 @@ colton.myers@gmail.com
 Kyle Rich  
 801-215-9539  
 yutakafrog@gmail.com
+
+Devin Ekins  
+801-631-3384  
+iamtheolive@gmail.com
