@@ -1,1 +1,7 @@
-Joshua Belcher - 801 864-5943
+Joshua Belcher  
+801-864-5943  
+jabelch@gmail.com
+
+Colton Myers  
+801-999-8328  
+colton.myers@gmail.com
