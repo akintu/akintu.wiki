@@ -15,6 +15,13 @@ All starting statistics are modified by which race and secondary class is chosen
 
 - Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
 
+## Starting as a secondary
+Characters with Ranger as a secondary class start with the following bonuses:
+
+- +3 Dexterity
+- +2 Strength
+- +1 Cunning
+
 ## Levelup Stats
 
 Fractions of a point are applied only once they total whole numbers.  Levelup stats are determined by the sum of your levelup stats from your primary and secondary classes.  HP is only determined by your primary class.
