@@ -28,7 +28,8 @@ To be filled in
 - Moderately increases the chance of evading traps.
 - Grants a small amount of inherent armor penetration.
 - Increases the selling price of items sold to shopkeeper and decreases the cost of items purchased as well.
-- Increases the effectiveness of some Thief-primary abilities. 
+- Increases the effectiveness of some Thief-primary abilities.
+- Increases your Sneak rating. 
 
 ### [[Piety]]:
 - Increases magic resistance.
@@ -96,6 +97,10 @@ Used against physical attacks to shave off a percentage of the damage dealt.  Ma
 ### [[Armor Penetration]]:
 Used to negate enemy DR when encountered.  Magical weapons will frequently come with this property.
 - Increased by [[Cunning]] (slightly), and magical weapons.
+
+### [[Sneak]]:
+Used when stealthing or magically invisible (and possibly silent) to avoid detection by monsters.
+- Increased by [[Cunning]], and dark or magical equipment.
 
 ### [[Ability Points]] (AP): 
 Used to perform actions and movement.  
