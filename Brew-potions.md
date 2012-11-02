@@ -1,5 +1,8 @@
 # Overview
 
+# Tier 3.5
+This page has been set aside as a Tier 3.5 issue.  That means unless we make money off of, and decide to develop beyond the semester, it isn't gonna happen!
+
 Characters with high [[Sorcery]] may brew potions outside of combat.  The types of potions you can brew depends on both your [[Sorcery]] attribute as well as what reagents you have available.  Some potions require a raw amount of gold to be used in their creation.
 
 ## Potion List and Requirements
