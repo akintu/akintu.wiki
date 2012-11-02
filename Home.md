@@ -2,6 +2,8 @@
 
 Welcome to the akintu wiki!
 
+[[Contact Info]]
+
 [[General Resources]]
 
 [[Pending Questions]]
