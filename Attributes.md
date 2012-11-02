@@ -18,7 +18,8 @@ To be filled in
 
 ### [[Sorcery]]:
 - Increases the power of all magical spells
-- Allows for the creation, identification, and curse removal of magical potions.
+- Allows for the identification and curse removal of magical potions.
+- Enhances the effects of imbibed potions.
 - Enhances the effects of magical rings and amulets equipped.
 	
 ### [[Cunning]]:
