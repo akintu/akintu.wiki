@@ -1,10 +1,85 @@
 # Overview
-To be written...
+
+The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  However, he has painfully weak defenses because he has no armor tolerance, no innate magical defense (from [[Piety]]) and his version of stealth, *conceal*, does not hide him from enemies in combat.  The ninja is also the fastest character in the game.
+
+## Theme
+
+The theme of the Ninja is of someone that has studied martial arts since an early age.  Through rigorous training and continuous study he has mastered his body as well as the ability to adjust his fighting style to take advantage of the weakness in his opponents.
+
+# Attributes
+
+## Starting Stats
+- Strength: 13
+- Dexterity: 16
+- Cunning: 16
+- Sorcery: 6
+- Piety: 6
+- Constitution: 11
+
+- Starting HP: Base 50 + 4 * 1 Constitution + 20 Thief Bonus = 74 HP
+- Armor Tolerance: None
+
+## Levelup Stats
+
+- Strength: +1/3
+- Dexterity: +5/4
+- Cunning: +1
+- Sorcery: +0
+- Piety: +1/3
+- Constitution: +1/2
+
+- HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
+
+# Starting Equipment
+**TODO: Fill in details once we have items**
+2x Slightly magical Daggers
+1x Ninja Hood (tiny bonus to DR?)
+1x Set of Shuriken
+?x Basic Hero gear
+120x [[Gold]] pieces
+
+## Martial Styles
+The Ninja will gain attribute bonuses and abilities according to which martial style he is using during each battle.  He can only switch between them outside of combat.  The Ninja has a unique situation because he must choose which style to power up with every levelup.  His capstone ability will depend upon which style he mastered the most.  If two or more styles were trained equally, he can choose from amongst them for his capstone ability.
+
+## Abilities
+Ninja learn one optional active ability every 2nd level, as well as their choice of capstone ability at level 20.  They may choose their optional abilities from either the Thief or Fighter base classes. This is in addition to the passive ability they will choose or upgrade each level.  Also, they will choose to upgrade one of their martial styles each level.
+
+- Movement cost: 3 AP (6 in concealment)
+- Melee Attack cost: 5 AP
+- Ranged attack cost: 5 AP
+
+## Combination Abilities
+
+### Level 1
+
+- Shuriken Training (Passive)
+  - Flavor Text: The Ninja have mastered the art of the shuriken and can use them without penalty.
+  - Effect: Ninja may use shuriken without suffering the 60% accuracy penalty.
+
+- Southern Tiger (Style)
+  - Flavor Text: The Southern Tiger style uses low stances and physical might to deal with enemies head-on.
+  - Effect: +5 Might, +10% DR, +20 max HP, enables abilities.
+  - Selected out of battle
+
+- Flying Crane (Style)
+  - Flavor Text: The Flying Crane uses deception, ranged attacks, and trapping motions to conquer its foes.
+  - Effect: +5 Ranged Accuracy, +2 Damage with shuriken, +2 Cunning, enables abilities.
+  - Selected out of battle
+
+- Way of the Serpent (Style)
+  - Flavor Text: The Serpent uses precision strikes to pressure points and chi to disable and destroy its rivals.
+  - Effect: +4 Melee accuracy, +3 Piety, enables abilities
+
+- Swift Panther (Style)
+  - Flavor Text: The Panther hits hard, fast, and does not relent until its target is eliminated.
+  - Effect: +2 Might, +5 Dodge, +3 Dexterity, enables abilities
+
+- Dragon Master (Style)
+  - Flavor Text: The Dragon circles its foes with hidden strikes until they are consumed.
+  - Effect: +1 Str/Dex/Pie/Sorc/Cun/Con, enables abilities 
+
 
 # This page is old but do not delete
-
-# Combination Abilities
-
 # Martial Styles
 
 ## Faux History
