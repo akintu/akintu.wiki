@@ -184,3 +184,59 @@ Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  
 - Gold Value: 150 gold
 
 # Work in progress...
+
+## Clubs
+
+Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Armor Penetration enchantments.  Additionally, many enemies that tend to be strong to most physical attacks are able to be harmed by bludgeoning weapons much more than the other damage types.
+
+### Mace
+
+- Weapon Class: One-Handed 
+- Damage: 1-6
+- Damage Gradient: 1-1 (2 pts)
+- Damage Type: Bludg.
+- Force: 80%
+- Critical Multiplier: 125%
+- Bonus Tendencies: Armor Penetration (700%)
+- Bonus Modifier: +0
+- Gold Value: 50 gold
+
+### Flail
+
+- Weapon Class: One-Handed (Exclusive) 
+- Damage: 5-7
+- Damage Gradient: 2-2 (3 pts)
+- Damage Type: Bludg.
+- Force: 100%
+- Critical Multiplier: 125%
+- Bonus Tendencies: Armor Penetration (500%), Ranger (100%), Wizard (50%), Elemental Damage (50%)
+- Bonus Modifier: -2
+- Gold Value: 120 gold
+
+### Morning Star
+
+- Weapon Class: One-Handed
+- Damage: 4-7
+- Damage Gradient: 1-2 (3 pts)
+- Damage Type: Bludg. & Piercing
+- Force: 80%
+- Critical Multiplier: 125%
+- Bonus Tendencies: Armor Penetration (700%), Wizard (100%)
+- Bonus Modifier: -5
+- Gold Value: 110 gold
+
+### Warhammer
+
+- Weapon Class: Two-Handed
+- Damage: 5-11
+- Damage Gradient: +2-2 (1 pt) 
+- Damage Type: Bludg.
+- Force: 175%
+- Critical Multiplier: 150%
+- Bonus Tendencies: Armor Penetration (700%), Fighter Bonuses (+300%)
+- Bonus Modifier: -3
+- Gold Value: 280 Gold
+
+
+# Work in Progres...
+
