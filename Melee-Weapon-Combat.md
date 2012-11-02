@@ -14,10 +14,17 @@ The name of the weapon class (individual names will vary randomly?)
 The ways in which the weapon may be equipped: *One-Handed* allows for one weapon in each hand or a shield or nothing in the other hand.  *One-Handed Exclusive* allows for that weapon in one hand and either a shield or nothing in the other hand.  *Two-Handed* allows for only that weapon in both hands.
 - **Damage**:
 The range of values this weapon can deal in base damage
-- **Damage Gradient**:
-The amount of increase per grouping of points applied toward base damage for this weapon.  The number inside the parenthesis indicates the IP required to achieve that difference.
 - **Damage Type**:
 The physical damage type of the weapon: Slashing, Bludgeoning, or Piercing
+- **[[Force]]**:
+Determines the amount of Might used in determining damage.
+- **Critical Multiplier**:
+Determines the bonus damage dealt by critical hits (See: [[Critical hit]])
+
+## Internal Stats
+
+- **Damage Gradient**:
+The amount of increase per grouping of points applied toward base damage for this weapon.  The number inside the parenthesis indicates the IP required to achieve that difference.
 - **[[Bonus Tendency]]**:
 The probability weights toward a specific subset of item attributes
 - **Bonus Modifier**:
@@ -38,8 +45,11 @@ Weapon Class: One-Handed
 Damage: 2-7
 Damage Gradient: +1-1 (2 pts)
 Damage Type: [[Slashing]]
+Force: 75%
+Critical Multiplier: 200%
 Bonus Tendencies: Thief Bonus Stats (+150% Chance), Fighter Bonus Stats (+50% Chance)
 Bonus Modifier: +1
+Gold Value: 50 Gold
 
 ### Longswords
 
@@ -47,7 +57,130 @@ Weapon Class: One-Handed (Exclusive)
 Damage: 3-9
 Damage Gradient: +1-2 (2 pts)
 Damage Type: [[Slashing]]
-Bonus Tendencies: Fighter Bonus Stats (+100% Chance), Elemental Bonus Stats (+25% Chance)
+Force: 100%
+Critical Multiplier: 175%
+Bonus Tendencies: Fighter Bonus Stats (+100% Chance), Elemental Damage (+25% Chance)
 Bonus Modifier: +0
+Gold Value: 90 Gold
 
-# Work in progres...
+### Greatswords
+
+Weapon Class: Two-Handed
+Damage: 4-14
+Damage Gradient: +1-2 (1 pt)
+Damage Type: [[Slashing]]
+Force: 125%
+Critical Multiplier: 200%
+Bonus Tendencies: Fighter Bonus Stats (+150% Chance), Max HP(+25%)
+Bonus Modifier: +0
+Gold Value: 220 Gold
+
+## Axes
+
+Axes have high critical multipliers, high force values, but low minimum damage.  They all deal slashing damage.
+
+### Hatchet
+
+Weapon Class: One-Handed
+Damage: 1-8
+Damage Gradient: +0-2 (2 pts)
+Damage Type: Slashing
+Force: 90%
+Critical Multiplier: 250%
+Bonus Tendencies: Fighter Bonuses (+75%), Ranger Bonuses (+75%)
+Bonus Modifier: -1
+Gold Value: 45 Gold
+
+### Battle Axe
+
+Weapon Class: One-Handed (Exclusive)
+Damage: 1-12
+Damage Gradient: +0-3 (2 pts)
+Damage Type: Slashing
+Force: 120%
+Critical Multiplier: 250%
+Bonus Tendencies: Fighter Bonuses (+150%), Critical Bonuses (+50%)
+Bonus Modifier: -1
+Gold Value: 140 Gold
+
+### Great Axe
+
+Weapon Class: Two-Handed
+Damage: 1-18
+Damage Gradient: +0-3 (1 pt) 
+Damage Type: Slashing
+Force: 150%
+Critical Multiplier: 250%
+Bonus Tendencies: Fighter Bonuses (+200%), Ranger Bonuses (+25%)
+Bonus Modifier: -3
+Gold Value: 300 Gold
+
+## Knives
+
+Knives deal either piercing or slashing damage.  They have low base damage and low Force, but compensate with a high critical multiplier and a high bonus modifier.  Knives tend to be cheaper than other weapons.
+
+### Dagger
+
+Weapon Class: One-Handed
+Damage: 1-5
+Damage Gradient: +1-1 (3 pts)
+Damage Type: Piercing
+Force: 25%
+Critical Multiplier: 300%
+Bonus Tendencies: Thief Bonuses (+200%), Wizard Bonuses (+100%), Elemental Damage (+50%)
+Bonus Modifier: +5
+Gold Value: 30 Gold
+
+### Stiletto
+
+Weapon Class: One-Handed
+Damage: 2-6
+Damage Gradient: +1-1 (3 pts)
+Damage Type: Piercing
+Force: 25%
+Critical Multiplier: 300%
+Bonus Tendencies: Thief Bonuses (+100%), Defensive Bonuses (+100%), Armor Penetration (+100%)
+Bonus Modifier: +3
+Gold Value: 45 Gold
+
+### Katana
+
+Weapon Class: One-Handed (Exclusive)
+Damage: 2-8
+Damage Gradient: +1-2 (2 pts)
+Damage Type: Slashing
+Force: 50%
+Critical Multiplier: 325%
+Bonus Tendencies: Thief Bonuses (+400%)
+Bonus Modifier: -2
+Gold Value: 500 Gold
+
+## Polearms
+
+Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  They deal low critical damage but have high base damage.
+
+### Halberd
+
+Weapon Class: Two-Handed
+Damage: 5-22
+Damage Gradient: +1-4 (2 pts)
+Damage Type: Slashing/Piercing
+Force: 120%
+Critical Multiplier: 125%
+Bonus Tendencies: Fighter Bonuses (+150%), Ranger Bonuses (+50%), AP (+50%)
+Bonus Modifier: -3
+Gold Value: 250 gold
+
+### Spear
+
+Weapon Class: Two-Handed 
+Damage: 3-20
+Damage Gradient: +1-4 (2 pts)
+Damage Type: Piercing
+Force: 120%
+Critical Multiplier: 150%
+Bonus Tendencies: Fighter Bonuses (+100%), Ranger Bonuses (+100%), Armor Penetration (+100%)
+Bonus Modifier: -1
+Gold Value: 150 gold
+
+# Work in progress...
