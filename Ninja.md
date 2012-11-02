@@ -52,6 +52,11 @@ Ninja learn one optional active ability every 2nd level, as well as their choice
 
 ### Level 1
 
+- Conceal (Active)
+  - Cost: 11 AP
+  - Effect: Replaces Stealth; Conceal grants a 35% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 50% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.
+  - Cooldown: No cooldown (unlike Stealth.)
+
 - Shuriken Training (Passive)
   - Flavor Text: The Ninja have mastered the art of the shuriken and can use them without penalty.
   - Effect: Ninja may use shuriken without suffering the 60% accuracy penalty.
