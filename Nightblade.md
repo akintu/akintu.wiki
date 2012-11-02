@@ -18,6 +18,7 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 
 - Starting HP: Base 50 - 4 * 2 Constitution + 20 Thief Bonus = 62 HP
 - Starting MP: Base 30 - 1 * 4 Piety = 26 MP
+- Armor Tolerance: Light Armor
 
 ## Levelup Stats
 
@@ -28,7 +29,7 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 - Piety: +4/3
 - Constitution: +1/2
 
-- HP Gained: Base 5 + 1 Rogue Bonus = 6 HP (not including Constitution bonuses)
+- HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
 - MP Gained (secondary): 5 MP (not including Piety bonuses)
 
 # Starting Equipment
