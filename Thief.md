@@ -32,11 +32,26 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 - Piety: +1/3
 - Constitution: +1/3
 
-- HP Gained: Base 5 + 1 Rogue Bonus = 6 HP (not including Constitution bonuses)
+- HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
 
 # Abilities
 
 ## Core Abilities
+
+### Level 1
+
+- **Stealth** (Active)
+  - Flavor Text: *From the master jewel thief to the common burglar, all thieves know how to avoid being seen.*
+  - Cost: 7 AP
+  - Effect: Avoid detection by enemies on the world map and in combat.  Attacking from in stealth will bring you out of stealth.  Movement cost is raised to 6 AP while in Stealth.  Particularly aware enemies may detect you despite your stealth.  If an enemy can detect you and attacks you physically, they have a 15% chance to miss you outright.  However, you gain no similar defensive bonus against spells.  Replaced by "Shadow Stealth" and "Conceal".  (See: [[Stealth Mechanics]])
+  - Cooldown: 2 Turns
+
+- **Swipe Potion** (Active)
+  - Flavor Text: *Steal from the rich and give to the... thirsty.*
+  - Cost: 3 AP
+  - Effect: If the target is carrying a potion of any kind, attempt to steal it and add it to your inventory.  Typically only works on humanoids.  Does not immediately consume potion.  Chance of success = (Player Cunning - Target Cunning) * 9%.
+  - Distance: Melee
+  - Cooldown: 1 Turn
 
 ## Optional Active Abilities
 
