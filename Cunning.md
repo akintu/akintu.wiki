@@ -11,3 +11,4 @@ Cunning is a very important statistic to all characters that rely on physical da
 - Increases the selling price of your items by 0.5% for every point above 10 Cunning up to a maximum of +25%.
 - Decreases the cost of buying items from shopkeepers by 0.5% for every point above 10 Cunning up to a maximum of -25%.
 - Increases the effectiveness of Thief-primary skills as listed with each skill.
+- Increases [[Sneak]] by 1 per point beyond 10 Cunning.
