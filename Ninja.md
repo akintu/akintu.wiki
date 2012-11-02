@@ -20,6 +20,12 @@ The theme of the Ninja is of someone that has studied martial arts since an earl
 - Armor Tolerance: None
 
 ## Levelup Stats
+- Strength: +1/3
+- Dexterity: +1
+- Cunning: +1
+- Sorcery: +0
+- Piety: +1/3
+- Constitution: +1/3
 
 - Strength: +1/3
 - Dexterity: +5/4
