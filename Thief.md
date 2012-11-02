@@ -15,6 +15,12 @@ All starting statistics are modified by which race and secondary class is chosen
 
 - Starting HP: Base 50 - 4 * 2 Constitution + 20 Thief Bonus = 62 HP
 
+## Starting as a secondary
+Characters with a Thief secondary class start with the following bonuses:
+
+- +3 Cunning
+- +3 Dexterity
+
 ## Levelup Stats
 
 Fractions of a point are applied only once they total whole numbers.  Levelup stats are determined by the sum of your primary and secondary classes' levelup stats.
