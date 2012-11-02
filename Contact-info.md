@@ -5,3 +5,7 @@ jabelch@gmail.com
 Colton Myers  
 801-999-8328  
 colton.myers@gmail.com
+
+Kyle Rich  
+801-215-9539  
+yutakafrog@gmail.com
