@@ -1,1 +1,0 @@
-- Can lay down traps ON monsters, causing an instant effect.
