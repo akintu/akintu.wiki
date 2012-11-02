@@ -63,4 +63,4 @@ Shadows learn *Shadow Walk* which is an enhanced version of stealth that is hard
 
 # Monster Stealth
 
-To be written...
+Monsters that can stealth or turn invisible are treated the same on the overworld as a normal hidden object except that it can engage in combat with you whether you detect it or not. Also you roll to detect the monster every time it moves, not when you do. Inside battle, you make the same awareness roll vs. their difficulty rating but only once per turn. (See: [[Awareness]] for exact details)
