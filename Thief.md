@@ -55,7 +55,72 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 ## Optional Active Abilities
 
+### Level 2
+
+- **Feint**
+  - Cost: 5 AP
+  - Effect: Melee Debuff; Lowers enemy dodge rating by 15. Success chance = Your cunning - Their cunning * 8% (Max 72%); some enemies may be immune.
+  - Duration: 2 Turns (does not stack)
+  - Flavor Text: *Some of the time they fall for it every time.*
+
+- **Disarm Trap**
+  - Cost: 17 AP
+  - Effect: Utility; Success = ((Cunning - 10) * 2 - Trap difficulty) * 20% (Max 90%).  Must be able to detect trap.  May be used out of combat.
+  - Flavor Text: *Cut the red wire...wait, no! The green wire!*
+
+- **Hit and Run**
+  - Cost: 5 AP 
+  - Effect: Melee Attack; Basic melee attack followed by moving two spaces away from the target if possible.  Avoids immediate counterattacks.
+  - Cooldown: 1x per turn
+  - Flavor Text: *Better not to be in swinging range when you make them angry.*
+
 ## Optional Passive Abilities
+
+### Level 2 Unlocked
+
+- **Evasive** Increases dodge rating.
+  - Rank I: +4 Dodge
+  - Rank II: +8 Dodge
+  - Rank III: +12 Dodge
+  - Rank IV: +16 Dodge
+  - Rank V: +22 Dodge
+
+- **Stealthy Daggers** Grants bonus accuracy with knife weapons and even more if doing so from stealth.
+  - Rank I: +1 Accuracy with knives, +2 if attacking from stealth with knives.
+  - Rank II: +2 Accuracy with knives, +4 if attacking from stealth with knives.
+  - Rank III: +3 Accuracy with knives, +6 if attacking from stealth with knives.
+  - Rank IV: +4 Accuracy with knives, +8 if attacking from stealth with knives.
+  - Rank V: +5 Accuracy with knives, +12 if attacking from stealth with knives.
+
+- **Dueling**: Bonus to dodge, accuracy, and critical chance if wielding one weapon and no shield.
+  - Rank I: +1 Dodge, +1 Accuracy, +2% Critical chance
+  - Rank II: +2 Dodge, +2 Accuracy, +4% Critical chance
+  - Rank III: +3 Dodge, +3 Accuracy, +6% Critical chance
+  - Rank IV: +4 Dodge, +4 Accuracy, +8% Critical chance
+  - Rank V: +5 Dodge, +5 Accuracy, +10% Critical chance
+
+- **Two-weapon Fighting**: Bonus to critical magnitude if wielding two weapons at once.
+  - Rank I: +10% Critical magnitude
+  - Rank II: +15% Critical magnitude
+  - Rank III: +20% Critical magnitude
+  - Rank IV: +25% Critical magnitude
+  - Rank V: +35% Critical magnitude
+ 
+### Level 3 Unlocked
+
+- **Clever**: Bonus magic resistance vs. mental spells and a smaller amount against all spells.
+  - Rank I: +2 Magic resist vs. mental spells, +1 additional magic resist against all spells.
+  - Rank II: +4 Magic resist vs. mental spells, +1 additional magic resist against all spells.
+  - Rank III: +6 Magic resist vs. mental spells, +2 additional magic resist against all spells.
+  - Rank IV: +8 Magic resist vs. mental spells, +2 additional magic resist against all spells.
+  - Rank V: +10 Magic resist vs. mental spells, +3 additional magic resist against all spells.
+
+- **Lucky**: Increases trap avoidance and a tiny bit of critical hit chance.
+  - Rank I: +5 Trap Avoid, +0.5% critical hit chance
+  - Rank II: +7 Trap Avoid, +1% critical hit chance
+  - Rank III: +9 Trap Avoid, +1.5% critical hit chance
+  - Rank IV: +11 Trap Avoid, +2% critical hit chance
+  - Rank V: +15 Trap Avoid, +2.5% critical hit chance
 
 # This is old; but do not delete
 
