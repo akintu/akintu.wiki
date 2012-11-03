@@ -22,6 +22,8 @@ Determines the bonus damage dealt by critical hits (See: [[Critical hit]])
 Determines from how many tiles away the weapon can strike (ranged weapons only.)
 - **Accuracy Penalty**:
 Indicates any reduction in accuracy by equipping this weapon without a special passive ability. (some weapons only.)
+- **Base Pierce-Through Chance**:
+The %chance of a non-magical shuriken to hit the next enemy in a line behind the target. (Shuriken only.)
 
 ## Internal Stats
 
