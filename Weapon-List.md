@@ -20,6 +20,8 @@ Determines the amount of Might used in determining damage.
 Determines the bonus damage dealt by critical hits (See: [[Critical hit]])
 - **Range**:
 Determines from how many tiles away the weapon can strike (ranged weapons only.)
+- **Accuracy Penalty**:
+Indicates any reduction in accuracy by equipping this weapon without a special passive ability. (some weapons only.)
 
 ## Internal Stats
 
@@ -32,7 +34,7 @@ A flat bonus to IP given whenever a magical version of the weapon is found
 - **[[Gold]] Value**:
 The base gold value this item would cost if a player with 0 cunning were to try to purchase it.  Sale value is lower.
 
-# Weapon Types
+# Melee Weapon Types
 In order to make weapons of various types appealing, each weapon subcategory has its own attribute tendency.  It is used to determine the kinds of bonus statistics found on magical versions of the weapons.  Additionally, to make weapons that deal less base damage more appealing, some powerful weapons have a modifier to the [[item points]] used to automatically create them.  Thus, if you found a treasure chest containing a random 15 point item but the item was a Great-Axe with a -3 IP modifier, it would be reduced by 3 points to have only 12 points to distribute (to compensate for its powerful base statistics.)  
 
 ## Swords
@@ -264,3 +266,24 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 - Bonus Modifier: +3
 - Gold Value: 40 gold
 
+# Ranged Weapon Types
+
+## Bows
+
+Bows come in two varieties, short bows and longbows.  Short bows have a range of 5 tiles while longbows have a range of 8 tiles.  Longbows tend to be more expensive and have a built-in accuracy penalty.  Ranger-based classes have access to a passive ability at level 1 that removes this penalty.
+
+Both varieties of bows use strength to grant bonus damage, making them more suitable for very late game combat than crossbows.
+
+## Crossbows
+
+Crossbows have a very short range of 4 tiles but deal significant base damage.
+
+Crossbows do not deal bonus damage from Strength.  They do not deal bonus damage from attributes at all.  This leaves them as an option for low Strength classes.
+
+## Slings
+
+Slings deal significantly less damage than either bows or crossbows but do benefit from Strength a small amount.  Slings have a range of 4 like crossbows.  The primary reason a Ranger-based class would choose to use a sling occasionally would be to deal bludgeoning damage, which they cannot deal with crossbows or bows.  Wizard primary classes may sometimes choose to use slings to deal physical damage against a target that is heavily magic resistant, or when their mana is exhausted.  Slings are very inexpensive and are easier to find in dungeons earlier on that other ranged weapons.
+
+## Shuriken
+
+Shuriken deal almost as much damage as bows (and also benefit from strength bonus damage) but have a chance, dependent on the shuriken, of passing through targets to hit ones behind them (in a straight line.)  Only [[ninja]]s may use shurikens without an accuracy penalty.  The accuracy penalty for shurikens is very high.
