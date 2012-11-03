@@ -56,6 +56,7 @@ Swords are by far the most common kind of melee weapon.  They all deal slashing 
 - Bonus Tendencies: Thief Bonus Stats (+150% Chance), Fighter Bonus Stats (+50% Chance)
 - Bonus Modifier: +1
 - Gold Value: 50 Gold
+- Weight: 2 lbs.
 
 ### Longswords
 
@@ -68,6 +69,7 @@ Swords are by far the most common kind of melee weapon.  They all deal slashing 
 - Bonus Tendencies: Fighter Bonus Stats (+100% Chance), Elemental Damage (+25% Chance)
 - Bonus Modifier: +0
 - Gold Value: 90 Gold
+- Weight: 3 lbs.
 
 ### Greatswords
 
@@ -80,6 +82,7 @@ Swords are by far the most common kind of melee weapon.  They all deal slashing 
 - Bonus Tendencies: Fighter Bonus Stats (+150% Chance), Max HP(+25%)
 - Bonus Modifier: +0
 - Gold Value: 220 Gold
+- Weight: 8 lbs.
 
 ## Axes
 
@@ -96,6 +99,7 @@ Axes have high critical multipliers, high force values, but low minimum damage. 
 - Bonus Tendencies: Fighter Bonuses (+75%), Ranger Bonuses (+75%)
 - Bonus Modifier: -1
 - Gold Value: 45 Gold
+- Weight: 2 lbs.
 
 ### Battle Axe
 
@@ -108,6 +112,7 @@ Axes have high critical multipliers, high force values, but low minimum damage. 
 - Bonus Tendencies: Fighter Bonuses (+150%), Critical Bonuses (+50%)
 - Bonus Modifier: -1
 - Gold Value: 140 Gold
+- Weight: 5 lbs.
 
 ### Great Axe
 
@@ -120,6 +125,7 @@ Axes have high critical multipliers, high force values, but low minimum damage. 
 - Bonus Tendencies: Fighter Bonuses (+200%), Ranger Bonuses (+25%)
 - Bonus Modifier: -3
 - Gold Value: 300 Gold
+- Weight: 12 lbs.
 
 ## Knives
 
@@ -136,6 +142,7 @@ Knives deal either piercing or slashing damage.  They have low base damage and l
 - Bonus Tendencies: Thief Bonuses (+200%), Wizard Bonuses (+100%), Elemental Damage (+50%)
 - Bonus Modifier: +5
 - Gold Value: 30 Gold
+- Weight: 1 lb.
 
 ### Stiletto
 
@@ -148,6 +155,7 @@ Knives deal either piercing or slashing damage.  They have low base damage and l
 - Bonus Tendencies: Thief Bonuses (+100%), Defensive Bonuses (+100%), Armor Penetration (+100%)
 - Bonus Modifier: +3
 - Gold Value: 45 Gold
+- Weight: 1 lb.
 
 ### Katana
 
@@ -161,6 +169,7 @@ Knives deal either piercing or slashing damage.  They have low base damage and l
 - Bonus Modifier: -2
 - Gold Value: 500 Gold
 - Accuracy Penalty: -10%
+- Weight: 3 lbs.
 
 ## Polearms
 
@@ -177,6 +186,7 @@ Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  
 - Bonus Tendencies: Fighter Bonuses (+150%), Ranger Bonuses (+50%), AP (+50%)
 - Bonus Modifier: -3
 - Gold Value: 250 gold
+- Weight: 12 lbs.
 
 ### Spear
 
@@ -189,6 +199,7 @@ Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  
 - Bonus Tendencies: Fighter Bonuses (+100%), Ranger Bonuses (+100%), Armor Penetration (+100%)
 - Bonus Modifier: -1
 - Gold Value: 150 gold
+- Spear: 6 lbs.
 
 ## Clubs
 
@@ -205,6 +216,7 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 - Bonus Tendencies: Armor Penetration (700%)
 - Bonus Modifier: +0
 - Gold Value: 50 gold
+- Weight: 4 lbs.
 
 ### Flail
 
@@ -217,6 +229,7 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 - Bonus Tendencies: Armor Penetration (500%), Ranger (100%), Wizard (50%), Elemental Damage (50%)
 - Bonus Modifier: -2
 - Gold Value: 120 gold
+- Flail: 5 lbs.
 
 ### Morning Star
 
@@ -229,6 +242,7 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 - Bonus Tendencies: Armor Penetration (700%), Wizard (100%)
 - Bonus Modifier: -5
 - Gold Value: 110 gold
+- Morning Star: 6 lbs.
 
 ### Warhammer
 
@@ -241,7 +255,7 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 - Bonus Tendencies: Armor Penetration (700%), Fighter Bonuses (+300%)
 - Bonus Modifier: -3
 - Gold Value: 280 Gold
-
+- Weight: 11 lbs.
 
 ## Wizard Weapons
 
@@ -258,6 +272,7 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 - Bonus Tendencies: Wizard Bonuses (500%), Elemental Casting Bonuses (300%), On-Hit Bonuses (200%)
 - Bonus Modifier: +2
 - Gold Value: 40 gold
+- Weight: 5 lbs.
 
 ### Scepter
 
@@ -270,6 +285,7 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 - Bonus Tendencies: Wizard Bonuses (500%), Max MP Bonuses (300%), Elemental Casting Bonuses (200%), Elemental Damage (200%)
 - Bonus Modifier: +3
 - Gold Value: 40 gold
+- Weight: 4 lbs.
 
 # Ranged Weapon Types
 
@@ -286,6 +302,7 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 - Bonus Modifier: +1
 - Gold Value: 65 gold
 - Range: 5
+- Weight: 2 lbs.
 
 ### Longbow
 - Weapon Class: Two-Handed
@@ -299,6 +316,7 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 - Gold Value: 95 gold
 - Range: 8
 - Accuracy Penalty: -25%
+- Weight: 5 lbs.
 
 ## Crossbows
 
@@ -315,6 +333,7 @@ Crossbows have a very short range of 4 tiles but deal significant base damage.  
 - Bonus Modifier: +0
 - Gold Value: 100 gold
 - Range: 4
+- Weight: 8 lbs.
 
 ## Slings
 
@@ -331,6 +350,7 @@ Slings deal significantly less damage than either bows or crossbows but do benef
 - Bonus Modifier: +8
 - Gold Value: 20 gold
 - Range: 4
+- Weight: 1 lb.
 
 ## Shuriken
 
@@ -350,3 +370,4 @@ Shuriken deal almost as much damage as bows (and also benefit from strength bonu
 - Range: 5
 - Accuracy Penalty: -70%
 - Base Pierce-Through Chance: 15% (reduced by 1/3 for each target pierced.)
+- Weight: 5 lbs.
