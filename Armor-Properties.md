@@ -107,4 +107,67 @@ Gold Value: 500 gold
 - Stealth Mod: -85
 - Gold Value: 6,600
 
-## 
+## Light Plate
+
+The second heaviest armor within the heaviest armor class.  Has the less damage resistance than the full plate but allows for a bit more mobility and costs less.  Is no more common than full plate, however.
+
+- **Rarity: 8 of 10**
+
+### Breastplate
+- DR: 17%
+- DR Gradient: +4% (3 pts.) 
+- Dodge Mod: +0
+- Weight: 25 lbs
+- Bonus Tendencies: Fighter (500%), DR (400%), Elemental Resist (200%)
+- Bonus Mod: -4
+- Stealth Mod: -30
+- Gold Value: 1,800 gold
+
+### Helm
+- DR: 4%
+- DR Gradient: +1% (5 pts.)
+- Dodge Mod: +0
+- Weight: 4 lbs
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Accuracy (100%), DR (50%)
+- Bonus Mod: -2
+- Stealth Mod: -2
+Gold Value: 350 gold
+
+### Plate Greaves
+- DR: 8%
+- DR Gradient: +2% (3 pts.)
+- Dodge Mod: -10
+- Weight: 11 lbs.
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), AP (50%)
+- Bonus Mod: -3
+- Stealth Mod: -10
+Gold Value: 900 gold
+
+### Plate Boots
+- DR: 4%
+- DR Gradient: +1% (5 pts.)
+- Dodge Mod: -1
+- Weight: 6 lbs.
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: -2
+- Stealth Mod: -10
+Gold Value: 400 gold
+
+### Plate Gauntlents
+- DR: 4%
+- DR Gradient: +1% (5 pts.)
+- Dodge Mod: +0
+- Weight: 5 lbs.
+- Bonus Tendencies: Fighter (500%), Might (100%)
+- Bonus Mod: -1
+- Stealth Mod: -1
+Gold Value: 300 gold
+
+### (Summary: Light Plate)
+- DR: 37%
+- Dodge Mod: -11
+- Weight: 51 lbs.
+- Stealth Mod: -53
+- Gold Value: 3,750
+
+# To be continued...
