@@ -76,3 +76,9 @@
   - Duration: 4 Turns (Does not stack -- critical versions always replace normal versions of the debuff.)
   - *Why should I choose this spell?*  Periphery can serve to make a monster significantly less effective in combat, particularly when facing someone with already good accuracy and dodge rating by enhancing those advantages.  Periphery can benefit from critical spellcasting which will induce a stronger effect.  It also has excellent range, making it a good spell for a melee-adverse wizard.
 
+- **Lesser Spellhunger weapon** (Enchantment)
+  - Cost: 28 MP & 12 AP
+  - Effect: Buff; Enchant a weapon with a hunger for magical energies.  It will then deal a bonus 8-10 electric damage per hit and will drain half that amount of mana from the victim.  
+  - Range: 3 Tiles
+  - Duration: 2 + 1 per 20 spellpower
+  - *Why should I choose this spell?*  Spellhunger weapons deal massive lightning bonus damage and drain mana from their targets if they have any.  This makes it an excellent anti-caster buff, although the damage alone is enough to make this spell worthwhile.  The downside is that the high level of damage doesn't scale, the duration is shorter than other enchantments, and the MP cost is very high.  However, if your spellpower is significant, this can become a powerful buff to bestow when fighting enemies that rely on mana.
