@@ -18,7 +18,7 @@
   - Duration (buff): Next turn only (during monster attack.)
   - Range: 0 -- Surrounds caster
   - Cooldown: 2 Turns
-  - *Why should I choose this spell?* Runic Circle of Protection costs only a modest amount of AP to buff you and all of your allies if you are in a tight formation.  The circle stays on the ground where you cast it, making it perfect for retreating to for a ranged wizard and his party or can be used more aggressively when used right in the middle of the fray.  If you or another caster cast Runic Circle of Defiance on the same exact 3x3 area, a synergy effect stronger than the sum of the two will come into being.
+  - *Why should I choose this spell?* Runic Circle of Protection costs only a modest amount of AP to buff you and all of your allies if you are in a tight formation.  The circle stays on the ground where you cast it, making it perfect for retreating to for a ranged wizard and his party or can be used more aggressively when used right in the middle of the fray.  If you or another caster cast Runic Circle of Defiance on the same exact 3x3 area, a special synergy effect will replace the effect of the two.
 
 - **Decrepit Touch** (Bane)
   - Cost: 18 MP & 10 AP
