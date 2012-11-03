@@ -1,7 +1,5 @@
 # Overview
 
-Melee combat is identical to ranged combat with a few differences.  First, you have to be in melee range, that is, within one tile distance.  Two, some enemies have an automatic [[counterattack]] that will trigger the moment you attack.  The [[Weapon Master]] has this property as do some monsters.  Three, your attack can be with two weapons (or possibly two shields) both of which attempt to use the ability or basic attack you selected.  
-
 # Explanation of Weapon Stats
 
 In order to make weapons of various types appealing, each weapon subcategory has its own attribute tendency.  It is used to determine the kinds of bonus statistics found on magical versions of the weapons.  Additionally, to make weapons that deal less base damage more appealing, some powerful weapons have a modifier to the [[item points]] used to automatically create them.  Thus, if you found a treasure chest containing a random 15 point item but the item was a Great-Axe with a -3 IP modifier, it would be reduced by 3 points to have only 12 points to distribute (to compensate for its powerful base statistics.) 
