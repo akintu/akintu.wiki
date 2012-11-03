@@ -20,6 +20,28 @@
   - Cooldown: 2 Turns
   - *Why should I choose this spell?* Runic Circle of Protection costs only a modest amount of AP to buff you and all of your allies if you are in a tight formation.  The circle stays on the ground where you cast it, making it perfect for retreating to for a ranged wizard and his party or can be used more aggressively when used right in the middle of the fray.  If you or another caster cast Runic Circle of Defiance on the same exact 3x3 area, a synergy effect stronger than the sum of the two will come into being.
 
+- **Decrepit Touch** (Bane)
+  - Cost: 18 MP & 10 AP
+  - Effect: Damage; Deal 20-24 poison damage + 2 per 10 spellpower with no [[poison tolerance]] check.
+  - Range: 1 (melee)
+  - Critical: Lowers enemy poison resist by 10% (applied after damage; stacking)
+  - Duration (Critical only): 4 Turns
+  - Partial: No effect
+  - *Why should I choose this spell?* Decrepit Touch deals a large amount of poison damage for this level and is capable of weakening the enemy to poison for a time.  It makes a strategy of casting the spell twice in a row more effective if you can critically cast the spell as it will make the poison damage greater.  This spell is unusual in that it can deal poison damage without having to roll against poison tolerance.
+
+- **Candle of Life** (Natural)
+  - Cost: 22 MP & 8 AP
+  - Effect: Healing; 20-40 + 6 per 10 spellpower healed.
+  - Range: 2
+  - Cooldown: 1x per turn
+  - *Why should I choose this spell?*  Candle of Life is more mana efficient than *Flicker*, heals for more, and costs one fewer Ability Point.  However, it only has a range of 2 tiles and cannot be cast more than once in a turn.  All the same, a dedicated healer should have access to both spells, while any other wizard should consider getting at least one or the other early on.
+
+- **Expunge** (Natural)
+  - Cost: 14 MP & 2 AP
+  - Effect: Healing; Attempts to remove all poison debuffs/DoT effects from a friendly target.  Chance to remove each poison effect is based on comparing the caster's (spellpower / 2) + 5 and the poison rating on the debuff.  If the spellpower score is at least equal to the poison, it will remove that poison.  For every point lower than the poison it is, the odds of success drop by 10%.
+  - Range: 2
+  - *Why should I choose this spell?*  If you have poisoned allies, they are likely to be less effective in combat.  As long as you are in range, have sufficient spellpower, and a large pool of mana, you can quickly remove these ailments.
+
 - **Torrent** (Primal)
   - Cost: 25 MP & 14 AP
   - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first target it reaches following a straight line from where the caster is facing.  If the first target it encounters is an enemy, that enemy will receive 10-35 +5 per 10 spellpower cold damage and will be knocked back up to 5 tiles.  If the first target is friendly, it will be knocked back up to 5 tiles without taking damage or checking for environmental damage.  Cannot knockback huge enemies.  Cannot target enemies not within direct lines from the eight directions the wizard can face.
