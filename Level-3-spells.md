@@ -59,3 +59,10 @@
   - Range: 6
   - *Why should I choose this spell?*  Lightning Bolt is one of the fastest ways to deal damage at level 3.  It is also one of the fastest ways to drain your mana pool.  It has moderate range which allows you to hit a few targets along the way to your final destination, if you can line them up.  It is sensitive to magic resistance but can also deal a good amount of critical damage if your spellpower is high enough.
 
+- **Fever** (Mental)
+  - Cost: 10 MP & 5 AP
+  - Effect: Debuff; Trick the target's internal thermometer to believe it is far warmer than it is.  The target's strength wanes and susceptibility to fire increases.  -15% attack power and -15% fire resistance (may go negative).  If the creatures base fire resistance is 80% or higher, it will be immune to *Fever*.  Mindless creatures are also immune to *Fever*.
+  - Partial: No effect
+  - Range: 5
+  - Duration: 2 Turns + 1 per 15 Spellpower
+  - *Why should I choose this spell?*  Fever can assist your party against foes that hit hard but don't have excellent magical resistance.  It will also be a benefit to parties that have a large number of ways to deal fire damage.  Because of its low AP cost and no cooldown, it could be cast multiple times in a turn if the first casting was resisted.
