@@ -88,7 +88,7 @@ Hit points are determined purely by your primary class.
   - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +5% Armor penetration, 20% Chance to stun against some enemies.  Large and Huge monsters are immune.
   - Flavor Text: *Excessive impact to the head has never been recommended by the medical community.*
 
-### Level 3
+### Level 4
 
 - **Wound Leg**
   - Cost: 9 AP
