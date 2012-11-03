@@ -18,6 +18,8 @@ The physical damage type of the weapon: Slashing, Bludgeoning, or Piercing
 Determines the amount of Might used in determining damage.
 - **Critical Multiplier**:
 Determines the bonus damage dealt by critical hits (See: [[Critical hit]])
+- **Weight**:
+How much the object weighs
 - **Range**:
 Determines from how many tiles away the weapon can strike (ranged weapons only.)
 - **Accuracy Penalty**:
