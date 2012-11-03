@@ -91,6 +91,11 @@ The schools of magic (and who can use them) are as follows:
 - **Periphery** (Illusion)
 - **Lesser Spellhunger Weapon** (Enchantment)
 
+## [[Level 4 Spells]] -- Incomplete
+
+- **Runic Circle of Defiance** (Mystic)
+- **Shock Infusion** (Primal)
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
