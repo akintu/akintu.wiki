@@ -1,0 +1,7 @@
+- **Shock Infusion** (Primal)
+  - Cost: 15 MP & 7 AP
+  - Effect: Buff; Infuse your target with the essence of lightning.  +30% Electric Resistance, +15% Electric Damage, -20% Cold Resistance (Cannot go negative.)
+  - Cooldown: 1x per turn
+  - Range: 6
+  - Duration: 5 Turns + 1 per 20 spellpower (no cap!)
+  - *Why should I choose this spell?*  Shock Infusion gives you or a member of your party an edge against electric foes as well as foes weak against lightning.  Shock infusion can last a very long time, making it easy to keep an entire four person group buffed.  Note that it will cause your target's cold resistance to fall, however if they didn't have cold resistance to begin with, that won't be an issue.   
