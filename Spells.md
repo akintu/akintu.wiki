@@ -77,6 +77,20 @@ The schools of magic (and who can use them) are as follows:
 - **Shrink** (Enchantment)
 - **Lesser Frost Weapon** (Enchantment)
 
+## [[Level 3 Spells]]
+
+- **Burst** (Mystic)
+- **Lesser Identification** (Mystic)
+- **Runic Circle of Protection** (Mystic)
+- **Decrepit Touch** (Bane)
+- **Candle of Life** (Natural)
+- **Expunge** (Natural)
+- **Torrent** (Primal)
+- **Lightning Bolt** (Primal)
+- **Fever** (Mental)
+- **Periphery** (Illusion)
+- **Lesser Spellhunger Weapon** (Enchantment)
+
 # Discussion
 
 2. What method of learning spells should we implement?  Options Devin has thought of:
