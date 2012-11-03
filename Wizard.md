@@ -52,10 +52,6 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 ### Level 1 (Starting Abilities)
 
-- Drink Potion
-  - Cost: 7 AP
-  - Effect: Consume a potion from your inventory.
-
 - Magic Guard
   - Cost: 3 AP, ~Ends Turn~
   - Effect: Self-buff; Prepare for incoming magic attacks.  +3 Magic resist, +10% Arcane Resistance.
@@ -75,7 +71,7 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 ### Level 12
 
 - Meditate
-  - Cost: 15 AP
+  - Cost: 20 AP
   - Effect: Regen Mana; Recover 20% Maximum MP, +5 Spellpower, +5 Magic Resist
   - Duration: 1 Turn (spellpower and magic resist buff only.)
   - Cooldown: 2 Turns
@@ -93,7 +89,7 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 
 - Counter Magic: 
   - Cost: 1AP
-  - Effect: Self-buff; Next turn, reflect and ignore 40% of all damage from any spells.  DoT not affected.
+  - Effect: Self-buff; Next turn, reflect and ignore 40% of all damage from all spells.  DoT not affected.
   - Cooldown: 1 Turn
 
 - Way of the Magi: {Passive} 
@@ -102,12 +98,45 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
 ## Optional Active Abilities
 
 ### Level 2
-- Apply Salve:
+- **Apply Salve**:
   - Cost: 7 AP
   - Effect: Healing; Apply a healing potion from your inventory onto an adjacent ally.
   - Cooldown: 1x per turn
 
 ## Optional Passive Abilities
+
+### Level 2 Unlocked
+- **Reservoir**:
+  - Gain a permanent bonus to your maximum mana.
+  - Rank I: +10 Max mana
+  - Rank II: +15 Max mana
+  - Rank III: +20 Max mana
+  - Rank IV: +25 Max mana
+  - Rank V: +40 Max mana
+
+- **Survivor**: 
+  - Gain a permanent bonus to your maximum health.
+  - Rank I: +4 Max HP
+  - Rank II: +8 Max HP
+  - Rank III: +12 Max HP
+  - Rank IV: +16 Max HP
+  - Rank V: +24 Max HP
+
+- **Digestion**:
+  - Gain additional benefit from healing and mana potions.
+  - Rank I: +10% Healing/Mana Potion Effect
+  - Rank II: +15% Healing/Mana Potion Effect
+  - Rank III: +20% Healing/Mana Potion Effect
+  - Rank IV: +25% Healing/Mana Potion Effect
+  - Rank V: +35% Healing/Mana Potion Effect
+
+- **Sling Proficiency**: 
+  - Gain additional accuracy when using slings and the attack may cost less AP.
+  - Rank I: +3 Attack Accuracy with slings.
+  - Rank II: +5 Attack Accuracy with slings.
+  - Rank III: +7 Attack Accuracy with slings.
+  - Rank IV: +10 Attack Accuracy with slings.
+  - Rank V: Lowers AP cost of sling use to 4 AP (if not already at 4 or lower).
 
 # Below is old; but do not delete
 
