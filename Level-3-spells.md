@@ -44,11 +44,11 @@
 
 - **Torrent** (Primal)
   - Cost: 25 MP & 14 AP
-  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first target it reaches following a straight line from where the caster is facing.  If the first target it encounters is an enemy, that enemy will receive 10-35 +5 per 10 spellpower cold damage and will be knocked back up to 5 tiles.  If the first target is friendly, it will be knocked back up to 5 tiles without taking damage or checking for environmental damage.  Cannot knockback huge enemies.  Cannot target enemies not within direct lines from the eight directions the wizard can face.
+  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first monster it encounters while travelling toward its destination.  The enemy hit will receive 10-35 +5 per 10 spellpower cold damage and will be knocked back up to 5 tiles.  Cannot knockback huge enemies.
   - Range: 14
   - Cooldown: 1 Turn
   - Partial: No knockback
-  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost.  However, it has some excellent uses in addition to good damage.  It can be used to push back enemies that are closing in on the Wizard, or just attack enemies from a long distance away.  Less obvious uses are to knock enemies onto hazardous tiles, knock allies across hazardous tiles safely, or push an ally away from an enemy attempting to finish him off.  Using this spell properly will take a little practice as you cannot hit enemies unless they are perfectly lined up with the direction you are facing.
+  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost.  However, it has some excellent uses in addition to good damage.  It can be used to push back enemies that are closing in on the Wizard, knock enemies onto hazardous tiles, or just attack from an extreme distance.
 
 - **Lightning Bolt** (Primal)
   - Cost: 30 MP & 8 AP
