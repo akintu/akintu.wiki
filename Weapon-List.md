@@ -20,6 +20,8 @@ The physical damage type of the weapon: Slashing, Bludgeoning, or Piercing
 Determines the amount of Might used in determining damage.
 - **Critical Multiplier**:
 Determines the bonus damage dealt by critical hits (See: [[Critical hit]])
+- **Range**:
+Determines from how many tiles away the weapon can strike (ranged weapons only.)
 
 ## Internal Stats
 
@@ -183,8 +185,6 @@ Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  
 - Bonus Modifier: -1
 - Gold Value: 150 gold
 
-# Work in progress...
-
 ## Clubs
 
 Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Armor Penetration enchantments.  Additionally, many enemies that tend to be strong to most physical attacks are able to be harmed by bludgeoning weapons much more than the other damage types.
@@ -238,5 +238,31 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 - Gold Value: 280 Gold
 
 
-# Work in Progres...
+## Wizard Weapons
+
+Wizard weapons are mostly used for their enchantments.  It is much more likely to get a favorable Wizard enchantment on a Wizard weapon than it is on any other weapon.  That does not preclude Wizards from using other melee weapons though.
+
+### Staff
+
+- Weapon Class: Two-Handed 
+- Damage: 3-6
+- Damage Gradient: 1-2 (4 pts)
+- Damage Type: Bludg.
+- Force: 100%
+- Critical Multiplier: 150%
+- Bonus Tendencies: Wizard Bonuses (500%), Elemental Casting Bonuses (300%), On-Hit Bonuses (200%)
+- Bonus Modifier: +2
+- Gold Value: 40 gold
+
+### Scepter
+
+- Weapon Class: One-Handed (Exclusive) 
+- Damage: 1-4
+- Damage Gradient: 1-1 (4 pts)
+- Damage Type: Bludg.
+- Force: 80%
+- Critical Multiplier: 150%
+- Bonus Tendencies: Wizard Bonuses (500%), Max MP Bonuses (300%), Elemental Casting Bonuses (200%), Elemental Damage (200%)
+- Bonus Modifier: +3
+- Gold Value: 40 gold
 
