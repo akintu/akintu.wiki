@@ -41,9 +41,112 @@ Hit points are determined purely by your primary class.
 
 ## Core Abilities
 
+### Level 1 (Starting abilities)
+
+- **Mighty Blow** (Active)
+  - Cost: 9 AP
+  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.50
+  - Flavor Text: *Hit a little harder, and hope they don't move.*
+
+- **Brace** (Active)
+  - Cost: 2 AP 
+  - Effect: Defense; ~Ends turn~ DR + 5%
+  - Flavor Text: *A true warrior knows how to take a hit.*
+
+### Level 2
+
+- **Dash** (Active)
+  - Cost: 2 AP 
+  - Cooldown: 3 Turns
+  - Effect: Movement; Move as usual for only 2 AP.
+  - Flavor Text: *Getting there is half the battle.*
+
+### Level 3
+
+- **Quick Strike** (Active)
+  - Cost: 3 AP
+  - Effect: Melee Attack; Attack Accuracy -10, Force * 0.50)
+  - Flavor Text: *Keep swinging! One of them has got to hit, right?*
+
 ## Optional Active Abilities
 
+### Level 2
+
+- **Precise Blow** (Active)
+  - Cost: 7 AP 
+  - Effect: Melee Attack; Attack Accuracy + 4
+  - Flavor Text: *Some fighters rely on more than brute strength.  They're the ones that actually hit their targets.*
+
+- **Thrust** (Active)
+  - Cost: 5 AP
+  - Effect: Melee Attack; Must have a sword equipped.  Deal piercing damage instead of slashing.
+  - Cooldown: 1x per turn
+  - Flavor Text: *Sometimes hack-n-slash isn't enough.*
+
+- **Clobber** (Active)
+  - Cost: 10 AP
+  - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +5% Armor penetration, 20% Chance to stun against some enemies.  Large and Huge monsters are immune.
+  - Flavor Text: *Excessive impact to the head has never been recommended by the medical community.*
+
+### Level 3
+
+- **Wound Leg**
+  - Cost: 9 AP
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 25 and may decrease movement speed by 50%.  Effective vs. creatures with legs.
+  - Duration: 3 Turns
+  - Flavor Text: *It is surprisingly difficult to run with a broken leg.*
+
+- **Wound Arm**
+  - Cost: 9 AP 
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy accuracy by 10 and enemy attack power by 10%.  Effective vs. creatures with arms.
+  - Duration: 3 Turns
+  - Flavor Text: *He said it was just a flesh wound.*
+
 ## Optional Passive Abilities
+
+### Level 2 Unlocked
+
+- **Parry**
+  - If facing a melee attacker (front or diagonal), Gain bonus Dodge vs. attacker
+  - Rank I: +2 Dodge
+  - Rank II: +4 Dodge
+  - Rank III: +6 Dodge
+  - Rank IV: +10 Dodge
+  - Rank V: +15 Dodge
+
+- **Preparation**
+  - If no attacks were attempted the previous turn, Gain bonus accuracy on your next attack.
+  - Rank I: +8 Accuracy
+  - Rank II: +11 Accuracy
+  - Rank III: +14 Accuracy
+  - Rank IV: +17 Accuracy
+  - Rank V: +25 Accuracy
+
+- **Tank**
+  - If wearing heavy armor, gain bonus damage resistance.
+  - Rank I: +1% DR
+  - Rank II: +2% DR
+  - Rank III: +4% DR
+  - Rank IV: +6% DR
+  - Rank V: +10% DR
+
+- **Fencer**
+  - If NOT wearing heavy armor, Gain bonus Melee Attack Accuracy
+  - Rank I: +2 Melee Accuracy
+  - Rank II: +4 Melee Accuracy
+  - Rank III: +6 Melee Accuracy
+  - Rank IV: +8 Melee Accuracy
+  - Rank V: +11 Melee Accuracy
+
+- **Shield Resilience**
+  - While equipped with a shield, you are gain resistance to knockback and bonus dodge vs. ranged attacks.
+  - Rank I: +30% Knockback resistance, +1 Dodge vs. ranged
+  - Rank II: +60% Knockback resistance, +2 Dodge vs. ranged
+  - Rank III: +90% Knockback resistance, +3 Dodge vs. ranged
+  - Rank IV: Knockback immunity, +4 Dodge vs. ranged
+  - Rank V: Knockback immunity, +7 Dodge vs. ranged
+
+### NOTE: Next unlocks occur at level 4.
 
 # This section downward is old and unrelated to our new class system.
 Please do not delete it as I need to draw ideas from it for the new class system.
