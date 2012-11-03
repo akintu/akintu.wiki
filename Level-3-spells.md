@@ -6,4 +6,16 @@
   - Cooldown: 1 Turn
   - *Why should I choose this spell?*  Burst is perfect for handling groups of foes in a tight cluster.  If a group of monsters are surrounding a dangerous ranged monster in the center, this spell will knock back the protectors and possibly leave a gap for your melee allies to rush in and fill.  Be warned that this spell will harm and knockback allies as well in the secondary blast radius.  That could be used to your advantage in rare circumstances...
 
- 
+- **Lesser Identification** (Mystic)
+  - Cost: None (used out of combat)
+  - Effect: Utility; Will attempt to identify all items in your inventory as though you had 10 more Sorcery and Piety than you actually have.
+  - *Why should I choose this spell?*  Being able to identify items without equipping them first both saves you from the effects of curses and gives you bonus Experience.  This option is cheaper than going to a shopkeeper to identify gear as well.  Keep in mind that if you have abysmal Sorcery and/or Piety, this spell might not be enough to make a difference in your identification efforts.  This spell may have uses outside of identifying equipment...
+
+- **Runic Circle of Protection** (Mystic)
+  - Cost: 30 MP & 5 AP
+  - Effect: Tactical Buff; A 3x3 region centered on the caster's current location will provide a buff to the caster and any friendly characters that end their turn in it.  This will grant them a defensive buff that gives: +10% all elemental resistances, +5% DR and heals 5 HP.  It has a synergy effect with *Runic Circle of Defiance*.  (See: [[Level 4 spells]] for details on both the spell and the synergy effects.)
+  - Duration (circle): 3 Turns + 1 per 30 spellpower (no cap!)
+  - Duration (buff): Next turn only (during monster attack.)
+  - Range: 0 -- Surrounds caster
+  - Cooldown: 2 Turns
+  - *Why should I choose this spell?* Runic Circle of Protection costs only a modest amount of AP to buff you and all of your allies if you are in a tight formation.  The circle stays on the ground where you cast it, making it perfect for retreating to for a ranged wizard and his party or can be used more aggressively when used right in the middle of the fray.  If you or another caster cast Runic Circle of Defiance on the same exact 3x3 area, a synergy effect stronger than the sum of the two will come into being.
