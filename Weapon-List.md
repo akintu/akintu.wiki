@@ -271,20 +271,78 @@ Wizard weapons are mostly used for their enchantments.  It is much more likely t
 
 ## Bows
 
-Bows come in two varieties, short bows and longbows.  Short bows have a range of 5 tiles while longbows have a range of 8 tiles.  Longbows tend to be more expensive and have a built-in accuracy penalty.  Ranger-based classes have access to a passive ability at level 1 that removes this penalty.
+### Shortbow
+- Weapon Class: Two-Handed
+- Damage: 1-8
+- Damage Gradient: 1-1 (2 pts)
+- Damage Type: Piercing
+- Force: 75%
+- Critical Multiplier: 300%
+- Bonus Tendencies: Ranger Bonuses (200%), Thief Bonuses (100%), Critical Bonuses (50%)
+- Bonus Modifier: +1
+- Gold Value: 65 gold
+- Range: 5
 
-Both varieties of bows use strength to grant bonus damage, making them more suitable for very late game combat than crossbows.
+### Longbow
+- Weapon Class: Two-Handed
+- Damage: 1-10
+- Damage Gradient: 1-1 (2 pts)
+- Damage Type: Piercing
+- Force: 100%
+- Critical Multiplier: 200%
+- Bonus Tendencies: Ranger Bonuses (300%), On-Hit Bonuses(75%), Fighter Bonuses (50%)
+- Bonus Modifier: -5
+- Gold Value: 95 gold
+- Range: 8
+- Accuracy Penalty: -25%
 
 ## Crossbows
 
-Crossbows have a very short range of 4 tiles but deal significant base damage.
+Crossbows have a very short range of 4 tiles but deal significant base damage.  Crossbows do not deal bonus damage from Strength.  They do not deal bonus damage from attributes at all.  This leaves them as an option for low Strength classes.
 
-Crossbows do not deal bonus damage from Strength.  They do not deal bonus damage from attributes at all.  This leaves them as an option for low Strength classes.
+### Crossbow
+- Weapon Class: Two-Handed 
+- Damage: 5-10
+- Damage Gradient: 2-2 (3 pts)
+- Damage Type: Piercing
+- Force: 0%
+- Critical Multiplier: 200%
+- Bonus Tendencies: Ranger Bonuses (100%), Thief Bonuses (100%), Wizard Bonuses (50%), Armor Penetration (50%)
+- Bonus Modifier: +0
+- Gold Value: 100 gold
+- Range: 4
 
 ## Slings
 
-Slings deal significantly less damage than either bows or crossbows but do benefit from Strength a small amount.  Slings have a range of 4 like crossbows.  The primary reason a Ranger-based class would choose to use a sling occasionally would be to deal bludgeoning damage, which they cannot deal with crossbows or bows.  Wizard primary classes may sometimes choose to use slings to deal physical damage against a target that is heavily magic resistant, or when their mana is exhausted.  Slings are very inexpensive and are easier to find in dungeons earlier on that other ranged weapons.
+Slings deal significantly less damage than either bows or crossbows but do benefit from Strength a small amount.  Slings have a range of 4 like crossbows.  The primary reason a Ranger-based class would choose to use a sling occasionally would be to deal bludgeoning damage, which they cannot deal with crossbows or bows.  Wizard primary classes may sometimes choose to use slings to deal physical damage against a target that is heavily magic resistant, or when their mana is exhausted.  Slings are very inexpensive and are easier to find magical versions in dungeons earlier on that other ranged weapons.
+
+### Sling
+- Weapon Class: One-Handed (Exclusive) 
+- Damage: 1-4
+- Damage Gradient: 1-1 (4 pts)
+- Damage Type: Bludg.
+- Force: 25%
+- Critical Multiplier: 175%
+- Bonus Tendencies: Elemental Bonuses (200%), Wizard Bonuses (100%), Ranger Bonuses (25%)
+- Bonus Modifier: +8
+- Gold Value: 20 gold
+- Range: 4
 
 ## Shuriken
 
 Shuriken deal almost as much damage as bows (and also benefit from strength bonus damage) but have a chance, dependent on the shuriken, of passing through targets to hit ones behind them (in a straight line.)  Only [[ninja]]s may use shurikens without an accuracy penalty.  The accuracy penalty for shurikens is very high.
+
+### Shuriken
+
+- Weapon Class: One-Handed (Exclusive) 
+- Damage: 1-7
+- Damage Gradient: 1-1 (2 pts)
+- Damage Type: Slashing
+- Force: 80%
+- Critical Multiplier: 150%
+- Bonus Tendencies: Thief Bonuses (100%), Armor Penetration (50%)
+- Bonus Modifier: -1
+- Gold Value: 200 gold
+- Range: 5
+- Accuracy Penalty: -70%
+- Base Pierce-Through Chance: 15% (reduced by 1/3 for each target pierced.)
