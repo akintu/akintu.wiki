@@ -66,3 +66,13 @@
   - Range: 5
   - Duration: 2 Turns + 1 per 15 Spellpower
   - *Why should I choose this spell?*  Fever can assist your party against foes that hit hard but don't have excellent magical resistance.  It will also be a benefit to parties that have a large number of ways to deal fire damage.  Because of its low AP cost and no cooldown, it could be cast multiple times in a turn if the first casting was resisted.
+
+- **Periphery** (Illusion)
+  - Cost: 15 MP & 9 AP
+  - Effect: Debuff; Create a set of shadows that float about the target's peripheral vision.  These shadows disappear when focused on but cause the monster to become distracted when attacking or trying to evade an attack.  -5 Accuracy -1 per 15 spellpower, -5 Dodge -1 per 15 spellpower, 3% chance to fail to cast a spell.
+  - Partial: No effect
+  - Critical: -2 additional accuracy, dodge and a total of 8% chance to fail when casting.
+  - Range: 9
+  - Duration: 4 Turns (Does not stack -- critical versions always replace normal versions of the debuff.)
+  - *Why should I choose this spell?*  Periphery can serve to make a monster significantly less effective in combat, particularly when facing someone with already good accuracy and dodge rating by enhancing those advantages.  Periphery can benefit from critical spellcasting which will induce a stronger effect.  It also has excellent range, making it a good spell for a melee-adverse wizard.
+
