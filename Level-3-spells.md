@@ -26,4 +26,14 @@
   - Range: 14
   - Cooldown: 1 Turn
   - Partial: No knockback
-  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost.  However, it has some excellent uses in addition to good damage.  It can be used to push back enemies that are closing in on the Wizard, or just attack enemies from a long distance away.  Less obvious uses are to knock enemies onto hazardous tiles, knock allies across hazardous tiles safely, or push an ally away from an enemy attempting to finish him off.
+  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost.  However, it has some excellent uses in addition to good damage.  It can be used to push back enemies that are closing in on the Wizard, or just attack enemies from a long distance away.  Less obvious uses are to knock enemies onto hazardous tiles, knock allies across hazardous tiles safely, or push an ally away from an enemy attempting to finish him off.  Using this spell properly will take a little practice as you cannot hit enemies unless they are perfectly lined up with the direction you are facing.
+
+- **Lightning Bolt** (Primal)
+  - Cost: 30 MP & 8 AP
+  - Effect: Damage; Lightning flies out of the caster's hands, bouncing off of the heads of every foe it encounters in a straight line, dealing 8-33 + 1 per 10 spellpower electric damage to all enemies between the caster and his target.
+  - Partial: 1/2 Damage
+  - Critical: +10 damage
+  - Cooldown: 1x per turn
+  - Range: 6
+  - *Why should I choose this spell?*  Lightning Bolt is one of the fastest ways to deal damage at level 3.  It is also one of the fastest ways to drain your mana pool.  It has moderate range which allows you to hit a few targets along the way to your final destination, if you can line them up.  It is sensitive to magic resistance but can also deal a good amount of critical damage if your spellpower is high enough.
+
