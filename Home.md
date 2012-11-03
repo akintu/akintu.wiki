@@ -60,4 +60,6 @@ Welcome to the akintu wiki!
 
 [[Ranged Combat]]
 
+[[Weapon List]]
+
 [[Weapon Properties]]
