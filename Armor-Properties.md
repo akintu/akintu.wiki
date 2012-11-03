@@ -1,22 +1,17 @@
 # Overview
-To be written...
 
-## Statistics
+This page explains some generalities about armor and also contains an Armor List later on.
 
-### Base Damage Resistance: 
+# Statistics
+
+### Base [[Damage Resistance]]: 
 A % reduction to physical damage.  A DR of 20 reduces incoming physical damage by 20%.  Capped at 80% and cannot be reduced below 0%.
 
 ### Type: 
-Robe, Light, Medium, or Heavy.  Classes each have their own [[armor tolerance]] which allows for wearing heavier armor without a penalty to your maximum AP.
-
-Kyle: So I'm feeling creative.  What if we allowed any class to wear any kind of armor, but have the heavier armors increase the AP cost of movement for that character?  Basically, the more armor you have, the less need you'll have to dodge around a lot, evade projectiles, etc.  You can choose your playstyle by the type of armor you prefer to wear.  This comes with the issue of making itemization more difficult.  There probably won't be huge demand for plate with +Int on it, and when it does drop, the fighters will roll their eyes in disgust.  Then again, that might be precisely what the BattleMage class wants.  If others like this idea, then we might be able to come up with an attractive solution to itemization issues.
-
-Devin: Implemented as we discussed.
+Robe, Light, Medium, or Heavy.  Classes each have their own [[armor tolerance]] which allows for wearing heavier armor without a penalty to your maximum AP.  Your overall armor type is determined by the "Heaviest" piece you have equipped.
 
 ### Weight
-As with all equipment, you have a limit to how much you can carry based on the total weight of your inventory.  However, armor tends to be heavier than most, and thus deserves a special mention here.
-
-Kyle: I believe Moria's system has always been near the top of my list for systems like this that make sense to me.  The player has a carrying weight limit determined by strength, and every item in the game has a weight.  But whether an item is equipped or in your bag, you must have enough strength to carry the sum total of all your items.  Come to think, this is The Elder Scrolls model too.  
+As with all equipment, you have a limit to how much you can carry based on the total weight of your inventory.
 
 ## Types of Equipment (Armor)
 The following are the proposed equippable slots for everything but weapons.  The armors will be substantially different in purpose for wizards.
@@ -42,4 +37,74 @@ Rare, always magical items that give bonuses according to their enchantments.  T
 ### Amulet: 
 More Rare than rings, always magical items that give bonuses according to their enchantments.  The effect of Sorcery enhances the bonuses of most amulets.
 
-Kyle: I think elemental resistance is a great stat to have available.  However, I think amulets should have a wide range of available enchants.  We could come up with a variety of enchants and effects I think that are unique to amulets, that diversify builds and gameplay styles.
+
+# Armor List to follow...
+
+Armors are categorized by their weight class (Heavy, Medium, etc.) and then by sets of armor within that weight class, and finally by the individual pieces involved.
+
+# Heavy Armors
+
+## Full Plate
+
+The heaviest armor within the heaviest armor class.  Has the highest damage resistance but is physically very heavy and restricts mobility.  Typically breastplates don't restrict mobility but full plate is so heavy, that even the breastplate reduces chance to dodge significantly.  
+
+- **Rarity: 8 of 10**
+
+### Breastplate
+- DR: 20%
+- DR Gradient: +5% (3 pts.) 
+- Dodge Mod: -5
+- Weight: 30 lbs
+- Bonus Tendencies: Fighter (500%), DR (500%), Elemental Resist (200%)
+- Bonus Mod: -5
+- Stealth Mod: -30
+- Gold Value: 3,000 gold
+
+### Full Helm
+- DR: 5%
+- DR Gradient: +1% (3 pts.)
+- Dodge Mod: +0
+- Weight: 5 lbs
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Accuracy (100%), DR (100%)
+- Bonus Mod: -3
+- Stealth Mod: -5
+Gold Value: 500 gold
+
+### Full Plate Greaves
+- DR: 10%
+- DR Gradient: +5% (6 pts.)
+- Dodge Mod: -12
+- Weight: 15 lbs.
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), AP (50%)
+- Bonus Mod: -3
+- Stealth Mod: -30
+Gold Value: 2,000 gold
+
+### Full Plate Boots
+- DR: 5%
+- DR Gradient: +1% (3 pts.)
+- Dodge Mod: -5
+- Weight: 8 lbs.
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: -2
+- Stealth Mod: -15
+Gold Value: 600 gold
+
+### Full Plate Gauntlents
+- DR: 5%
+- DR Gradient: +1% (3 pts.)
+- Dodge Mod: +0
+- Weight: 6 lbs.
+- Bonus Tendencies: Fighter (500%), Might (300%)
+- Bonus Mod: -2
+- Stealth Mod: -5
+Gold Value: 500 gold
+
+### (Summary: Full Plate)
+- DR: 45%
+- Dodge Mod: -22
+- Weight: 64 lbs.
+- Stealth Mod: -85
+- Gold Value: 6,600
+
+## 
