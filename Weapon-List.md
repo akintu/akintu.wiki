@@ -156,6 +156,7 @@ Knives deal either piercing or slashing damage.  They have low base damage and l
 - Bonus Tendencies: Thief Bonuses (+400%)
 - Bonus Modifier: -2
 - Gold Value: 500 Gold
+- Accuracy Penalty: -10%
 
 ## Polearms
 
