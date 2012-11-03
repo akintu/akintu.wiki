@@ -19,3 +19,11 @@
   - Range: 0 -- Surrounds caster
   - Cooldown: 2 Turns
   - *Why should I choose this spell?* Runic Circle of Protection costs only a modest amount of AP to buff you and all of your allies if you are in a tight formation.  The circle stays on the ground where you cast it, making it perfect for retreating to for a ranged wizard and his party or can be used more aggressively when used right in the middle of the fray.  If you or another caster cast Runic Circle of Defiance on the same exact 3x3 area, a synergy effect stronger than the sum of the two will come into being.
+
+- **Torrent** (Primal)
+  - Cost: 25 MP & 14 AP
+  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first target it reaches following a straight line from where the caster is facing.  If the first target it encounters is an enemy, that enemy will receive 10-35 +5 per 10 spellpower cold damage and will be knocked back up to 5 tiles.  If the first target is friendly, it will be knocked back up to 5 tiles without taking damage or checking for environmental damage.  Cannot knockback huge enemies.  Cannot target enemies not within direct lines from the eight directions the wizard can face.
+  - Range: 14
+  - Cooldown: 1 Turn
+  - Partial: No knockback
+  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost.  However, it has some excellent uses in addition to good damage.  It can be used to push back enemies that are closing in on the Wizard, or just attack enemies from a long distance away.  Less obvious uses are to knock enemies onto hazardous tiles, knock allies across hazardous tiles safely, or push an ally away from an enemy attempting to finish him off.
