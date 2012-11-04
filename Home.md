@@ -56,6 +56,8 @@ Welcome to the akintu wiki!
 
 [[Cursed Items]]
 
+[[Magical Property Generation]]
+
 [[Melee Weapon Combat]]
 
 [[Ranged Combat]]
