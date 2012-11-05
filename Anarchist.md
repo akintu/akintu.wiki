@@ -1,1 +1,77 @@
-- Can lay down traps ON monsters, causing an instant effect.
+# Overview
+
+Anarchists can lay down traps on adjacent monsters, causing an immediate triggering effect.  This effect is harder to avoid (has a higher trap rating).  Because the Ranger class has separate cooldowns for each trap, and traps do not take an enormous amount of AP to place, the Anarchist can throw multiple traps on a single foe in a single turn and have them all active immediately.  This makes him an excellent "shock trooper" where he will have bursts of damage.  However, the Anarchist is not as skilled in ranged combat as most Rangers, nor melee combat as most Fighters and takes more AP to perform either attack than most classes.
+
+## Theme
+
+"Too many people are labeled Anarchists.  Some hate kings, other governments altogether.  Others espouse equality or a return to nature.  These aren't *true* anarchists.  To be one of us, you need only one thing: An absolute love of chaos." -- Derrik Bloodeye, infamously branded a "terrorist" by sixty-three kingdoms.
+
+# Attributes
+
+## Starting Attributes
+
+- Strength: 15
+- Dexterity: 17
+- Cunning: 12
+- Sorcery: 4
+- Piety: 7
+- Constitution: 15
+
+- Starting HP: Base 50 + 4 * 5 Constitution + 30 Ranger Bonus = 100 HP
+- Armor Tolerance: Medium
+
+## Level up Stats
+
+- Strength: +4/3
+- Dexterity: +5/3
+- Cunning: +1
+- Sorcery: +0
+- Piety: +1/2
+- Constitution: +5/3
+
+- HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
+
+
+# Abilities
+
+Anarchists gain an optional ability every 2 levels, and selected passive every level -- both chosen from the Fighter and Ranger sets.  They can use no magic.
+
+- Movement Cost: 5 AP
+- Melee Attack: 7 AP
+- Ranged Attack: 7 AP
+
+## Combination Abilities
+
+### Level 1 (Starting)
+
+- **Trap Chaos** (Passive)
+  - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).  However, these traps deal 20% less damage overall.
+
+- **Follow up** (Active)
+  - Cost: 5 AP
+  - Effect: Melee attack; Attack a foe that you attempted to hit a trap with via trap chaos earlier this turn.  This attack uses less AP than a standard melee attack.  The target does not need to have failed their evasion roll for this ability to become active.
+  - Cooldown: 1x per turn
+
+- **Face shot** (Active)
+  - Cost: 9 AP
+  - Effect: Ranged Attack; Attack a foe in melee with a ranged weapon after you attempted to hit it with a trap via trap chaos earlier this turn.  This attack does not suffer from any increased chance to miss from being in melee range (but may benefit from bonus damage if applicable).  This attack has +15% critical magnitude and +5% critical hit chance.
+  - Range: melee
+
+### Level 2
+
+- **Trap Worry** (Active)
+  - Cost: 10 AP
+  - Effect: Debuff; Trick the target into believing you are going to lay a trap under them.  If it works, the enemy is so paranoid about the "impending" trap, they are vulnerable to other attacks.  -8 Dodge, -4 Accuracy, -5% DR.  Enemy gains +10 Trap evade for duration.  Chance of success is (Your Cunning - Target's Cunning) * 10%) +20% (max 80%). Some enemies are immune.  
+  - Duration: 3 Turns
+  - Range: melee
+
+- **Harmless Grin** (Active)
+  - Cost: 5 AP
+  - Effect: Debuff; Trick the target into believing you have no intention of laying a trap under them.  If it works, the enemy becomes less likely to avoid traps for a time.  -12 Trap Evade.  Chance of success is (Your Cunning - Target's Cunning * 10%) +10% (max 80%). Some enemies are immune.
+  - Duration: 3 Turns
+  - Range: Melee
+
+### Level 3
+
+- **Shock and Burn** (Passive)
+  - Effect: +5% Fire and Electric damage dealt (from any source.)
