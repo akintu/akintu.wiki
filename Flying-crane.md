@@ -2,24 +2,23 @@
 
 Flying Crane grants some benefits to ranged attacks, especially with shuriken.  It benefits greatly from increased dodge chance but doesn't add any itself so that will need to come from other skills chosen and equipment.
 
-
-- Southern Tiger (Style)
-  - Flavor Text: The Southern Tiger style uses low stances and physical might to deal with enemies head-on.
+- Flying Crane (Style)
+  - Flavor Text: The Flying Crane uses deception, ranged attacks, and trapping motions to conquer its foes.
   - Selected out of battle
-  - Rank 0 (starting): +5 Might, +10% DR, +20 max HP, enables tiger abilities.
-  - Rank I: +6 Might, +11% DR, +22 max HP
-  - Rank II: +7 Might, +11% DR, +24 max HP
-  - Rank III: +8 Might, +12% DR, +26 max HP
-  - Rank IV: +9 Might, +12% DR, +28 max HP
-  - Rank V: +10 Might, +13% DR, +30 max HP
-  - Rank VI: +11 Might, +13% DR, +32 max HP
-  - Rank VII: +12 Might, +14% DR, +34 max HP
-  - Rank VIII: +13 Might, +14% DR, +26 max HP
-  - Rank IX: +14 Might, +15% DR, +28 max HP
-  - Rank X: +20 Might, +20% DR, +30 max HP
+  - Rank 0 (starting):  +5 Ranged Accuracy, +2 Damage with shuriken, +2 Cunning, enables abilities.
+  - Rank I: +6 Acc, +3 Damage, +3 Cunning
+  - Rank II: +7 Acc, +4 Damage, +3 Cunning
+  - Rank III: +8 Acc, +4 Damage, +4 Cunning
+  - Rank IV: +9 Acc, +5 Damage, +4 Cunning
+  - Rank V: +10 Acc, +6 Damage, +4 Cunning
+  - Rank VI: +11 Acc, +6 Damage, +5 Cunning
+  - Rank VII: +12 Acc, +7 Damage, +5 Cunning
+  - Rank VIII: +13 Acc, +8 Damage, +5 Cunning
+  - Rank IX: +14 Acc, +8 Damage, +6 Cunning
+  - Rank X: +18 Acc, +10 Damage, +6 Cunning 
 
-- Tiger Capstone (Passive)
-  - +10% DR, +10 Might, +20 max HP, +10% Armor Penetration
+- Crane Capstone (Passive)
+  - +10 Ranged Accuracy, Counterattacks do 2/3 * Cunning bonus damage
 
 # Old below...
 
