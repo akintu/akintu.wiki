@@ -30,4 +30,53 @@ The Dragoons were originally formed as a band of dragon hunters that reversed th
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
-# WIP
+# Starting Equipment
+**TODO: Fill in details once we have items**
+1x Spear
+1x Heavy Armor
+?x Basic Hero gear
+0x [[Gold]] pieces
+
+## Abilities
+Dragoons gets to select an active ability every even level, and an extra ability on the 20th level as a capstone.  Dragoons can use no magic.  Dragoons can select one passive skill every level (after 1) from either the Fighter or Ranger ability pool.
+
+- Movement cost: 5 AP
+- Melee Attack cost: 6 AP
+- Ranged attack cost: 6 AP
+
+## Combination Abilities
+
+### Level 1
+
+- **Jump Attack** (Active)
+  - Cost: 15 AP
+  - Effect: Leaping Melee Attack; Jump from your current location to immediately next to a selected enemy.  You cannot select which tile immediately adjacent to your target you will land on, but there must be at least one such tile available.  You must be equipped with a two-handed melee weapon.  You deal 200% overall attack damage to your target if you hit.  If you miss your target, you still deal 50% overall damage to your target and are treated as having hit them (for on-hit effects, for example.)  
+  - Range: 6 Tiles
+  - Cooldown: 1 Turn
+  - Flavor Text: *It is the humble jump attack that begins the training of a Dragoon.*
+
+- **Polearm Specialization** (Passive)
+  - Effect: Force * 1.30 when using polearms, Critical hit chance +5%.
+  - Flavor Text: *The favored weapons of the Dragoons are those that can strike deep past the scales of a Dragon.*
+
+- **Dragon Foe** (Passive)
+  - Effect: +2 Melee/Ranged accuracy against dragonkin.  +2 Dodge vs. dragonkin.
+  - Flavor Text: *Even beginner Dragoons have learned to kindle the flame of rivalry with the Great Beasts.*
+
+### Level 2
+
+- **Fire-Touched** (Passive)
+  - Effect: +10% fire resistance
+  - Flavor Text: *One of the well-known rituals of Dragoon training is the literal trial by fire.*
+
+### Level 3
+
+- **Faster Jump Attack** (Passive-Upgrade)
+  - Effect: Jump attack now takes 14 AP instead of 15.
+  - Flavor Text: *The sheer velocity and impact of the jump attack makes it difficult to recover your balance.  Experienced Dragoons eventually get used to it.*
+
+- **Diagonal Thrusts** (Active)
+  - Cost: 11 AP
+  - Effect: Melee Attacks; Strike foes in both forward diagonal directions.  Attack with 120% Force and +5% critical magnitude on each.  Must have a polearm equipped.
+  - Flavor Text: *With practice, even slow weapons like spears can become lightning fast.*
+
