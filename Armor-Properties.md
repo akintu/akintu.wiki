@@ -40,80 +40,11 @@ More Rare than rings, always magical items that give bonuses according to their 
 
 # Armor List to follow...
 
-Armors are categorized by their weight class (Heavy, Medium, etc.) and then by sets of armor within that weight class, and finally by the individual pieces involved.
+Armors are categorized by their weight class (Heavy, Medium, etc.) and then by the individual pieces involved.
 
 # Heavy Armors
 
-## Full Plate
-
-The heaviest armor within the heaviest armor class.  Has the highest damage resistance but is physically very heavy and restricts mobility.  Typically breastplates don't restrict mobility but full plate is so heavy, that even the breastplate reduces chance to dodge significantly.  
-
-- **Rarity: 8 of 10**
-
-### Breastplate
-- DR: 20%
-- DR Gradient: +5% (3 pts.) 
-- Dodge Mod: -5
-- Weight: 30 lbs
-- Bonus Tendencies: Fighter (500%), DR (500%), Elemental Resist (200%)
-- Bonus Mod: -5
-- Stealth Mod: -30
-- Gold Value: 3,000 gold
-
-### Full Helm
-- DR: 5%
-- DR Gradient: +1% (3 pts.)
-- Dodge Mod: +0
-- Weight: 5 lbs
-- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Accuracy (100%), DR (100%)
-- Bonus Mod: -3
-- Stealth Mod: -5
-Gold Value: 500 gold
-
-### Full Plate Greaves
-- DR: 10%
-- DR Gradient: +5% (6 pts.)
-- Dodge Mod: -12
-- Weight: 15 lbs.
-- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), AP (50%)
-- Bonus Mod: -3
-- Stealth Mod: -30
-Gold Value: 2,000 gold
-
-### Full Plate Boots
-- DR: 5%
-- DR Gradient: +1% (3 pts.)
-- Dodge Mod: -5
-- Weight: 8 lbs.
-- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Dodge (50%)
-- Bonus Mod: -2
-- Stealth Mod: -15
-Gold Value: 600 gold
-
-### Full Plate Gauntlents
-- DR: 5%
-- DR Gradient: +1% (3 pts.)
-- Dodge Mod: +0
-- Weight: 6 lbs.
-- Bonus Tendencies: Fighter (500%), Might (300%)
-- Bonus Mod: -2
-- Stealth Mod: -5
-Gold Value: 500 gold
-
-### (Summary: Full Plate)
-- DR: 45%
-- Dodge Mod: -22
-- Weight: 64 lbs.
-- Stealth Mod: -85
-- Gold Value: 6,600
-
-## Light Plate
-
-The second heaviest armor within the heaviest armor class.  Has the less damage resistance than the full plate but allows for a bit more mobility and costs less.  Is no more common than full plate, however.
-
-- **Rarity: 8 of 10**
-
-### Breastplate
+### Plate Breastplate
 - DR: 17%
 - DR Gradient: +4% (3 pts.) 
 - Dodge Mod: +0
@@ -121,9 +52,9 @@ The second heaviest armor within the heaviest armor class.  Has the less damage 
 - Bonus Tendencies: Fighter (500%), DR (400%), Elemental Resist (200%)
 - Bonus Mod: -4
 - Stealth Mod: -30
-- Gold Value: 1,800 gold
+- Gold Value: 800 gold
 
-### Helm
+### Plate Helm
 - DR: 4%
 - DR Gradient: +1% (5 pts.)
 - Dodge Mod: +0
@@ -131,17 +62,17 @@ The second heaviest armor within the heaviest armor class.  Has the less damage 
 - Bonus Tendencies: Fighter (500%), Elemental Resist (150%), Accuracy (100%), DR (50%)
 - Bonus Mod: -2
 - Stealth Mod: -2
-Gold Value: 350 gold
+Gold Value: 250 gold
 
 ### Plate Greaves
-- DR: 8%
+- DR: 7%
 - DR Gradient: +2% (3 pts.)
-- Dodge Mod: -10
+- Dodge Mod: -6
 - Weight: 11 lbs.
 - Bonus Tendencies: Fighter (500%), Elemental Resist (150%), AP (50%)
-- Bonus Mod: -3
-- Stealth Mod: -10
-Gold Value: 900 gold
+- Bonus Mod: -2
+- Stealth Mod: -9
+Gold Value: 400 gold
 
 ### Plate Boots
 - DR: 4%
@@ -161,13 +92,247 @@ Gold Value: 400 gold
 - Bonus Tendencies: Fighter (500%), Might (100%)
 - Bonus Mod: -1
 - Stealth Mod: -1
-Gold Value: 300 gold
+Gold Value: 250 gold
 
-### (Summary: Light Plate)
-- DR: 37%
-- Dodge Mod: -11
+### (Summary: Plate)
+- DR: 36%
+- Dodge Mod: -7
 - Weight: 51 lbs.
-- Stealth Mod: -53
-- Gold Value: 3,750
+- Stealth Mod: -52
+- Gold Value: 2,100
 
-# To be continued...
+# Medium Armors
+
+### Scale Breastplate
+- DR: 10%
+- DR Gradient: +2% (3 pts.) 
+- Dodge Mod: +0
+- Weight: 20 lbs
+- Bonus Tendencies: Ranger (500%), DR (200%), Elemental Resist (200%)
+- Bonus Mod: -1
+- Stealth Mod: -8
+- Gold Value: 500 gold
+
+### Scale Helm
+- DR: 2%
+- DR Gradient: +1% (7 pts.)
+- Dodge Mod: +0
+- Weight: 3 lbs
+- Bonus Tendencies: Ranger (500%), Elemental Resist (150%), Accuracy (150%)
+- Bonus Mod: -1
+- Stealth Mod: +0
+Gold Value: 150 gold
+
+### Scale Greaves
+- DR: 4%
+- DR Gradient: +2% (5 pts.)
+- Dodge Mod: -2
+- Weight: 8 lbs.
+- Bonus Tendencies: Fighter (500%), Elemental Resist (150%), AP (50%)
+- Bonus Mod: -1
+- Stealth Mod: -5
+Gold Value: 350 gold
+
+### Scale Boots
+- DR: 2%
+- DR Gradient: +1% (8 pts.)
+- Dodge Mod: +0
+- Weight: 4 lbs.
+- Bonus Tendencies: Ranger (500%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: +0
+- Stealth Mod: -2
+Gold Value: 250 gold
+
+### Scale Gauntlents
+- DR: 2%
+- DR Gradient: +1% (8 pts.)
+- Dodge Mod: +0
+- Weight: 3 lbs.
+- Bonus Tendencies: Ranger (500%), Max HP (50%)
+- Bonus Mod: +0
+- Stealth Mod: +0
+Gold Value: 150 gold
+
+### (Summary: Scale)
+- DR: 20%
+- Dodge Mod: -2
+- Weight: 38 lbs.
+- Stealth Mod: -15
+- Gold Value: 1,400
+
+# Light Armors
+
+### Leather Breastplate
+- DR: 4%
+- DR Gradient: +1% (3 pts.) 
+- Dodge Mod: +0
+- Weight: 10 lbs
+- Bonus Tendencies: Ranger (100%), Thief (100%), Elemental Resist (100%)
+- Bonus Mod: +1
+- Stealth Mod: +0
+- Gold Value: 200 gold
+
+### Leather Helm
+- DR: 1%
+- DR Gradient: +1% (11 pts.)
+- Dodge Mod: +0
+- Weight: 2 lbs
+- Bonus Tendencies: Ranger (100%), Thief (100%), Accuracy (100%), Stealth (50%)
+- Bonus Mod: +0
+- Stealth Mod: +2
+Gold Value: 75 gold
+
+### Leather Pants
+- DR: 2%
+- DR Gradient: +1% (5 pts.)
+- Dodge Mod: +0
+- Weight: 5 lbs.
+- Bonus Tendencies: Ranger (100%), Thief (100%), Dodge (100%), AP (50%)
+- Bonus Mod: +1
+- Stealth Mod: +0
+Gold Value: 150 gold
+
+### Leather Boots
+- DR: 1%
+- DR Gradient: +1% (11 pts.)
+- Dodge Mod: +1
+- Weight: 2 lbs.
+- Bonus Tendencies: Ranger (100%), Thief (100%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: +1
+- Stealth Mod: +1
+Gold Value: 75 gold
+
+### Leather Gloves
+- DR: 1%
+- DR Gradient: +1% (11 pts.)
+- Dodge Mod: +0
+- Weight: 2 lbs.
+- Bonus Tendencies: Ranger (100%), Thief (100%), Accuracy (50%)
+- Bonus Mod: +1
+- Stealth Mod: +0
+Gold Value: 50 gold
+
+### (Summary: Leather)
+- DR: 8%
+- Dodge Mod: +1
+- Weight: 21 lbs.
+- Stealth Mod: +3
+- Gold Value: 650
+
+# Cloth Armors/Robes
+
+There are Ninja "robes" and Wizard "robes" with slightly different stats and very different bonus tendencies.
+
+### Gi
+- DR: 1%
+- DR Gradient: +1% (9 pts.) 
+- Dodge Mod: +2
+- Weight: 3 lbs
+- Bonus Tendencies: Thief (400%), Elemental Resist (100%)
+- Bonus Mod: +3
+- Stealth Mod: +3
+- Gold Value: 50 gold
+
+### Headband
+- DR: 0%
+- DR Gradient: +1% (15 pts.)
+- Dodge Mod: +1
+- Weight: 0 lbs
+- Bonus Tendencies: Thief (400%), Max HP (50%)
+- Bonus Mod: +5
+- Stealth Mod: +0
+Gold Value: 10 gold
+
+### Ninja Pants
+- DR: 1%
+- DR Gradient: +1% (10 pts.)
+- Dodge Mod: +1
+- Weight: 2 lbs.
+- Bonus Tendencies: Thief (400%), Dodge (200%), AP (100%)
+- Bonus Mod: +1
+- Stealth Mod: +3
+Gold Value: 40 gold
+
+### Ninja Shoes
+- DR: 0%
+- DR Gradient: +1% (15 pts.)
+- Dodge Mod: +2
+- Weight: 1 lb.
+- Bonus Tendencies: Thief (500%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: +4
+- Stealth Mod: +4
+Gold Value: 35 gold
+
+### Ninja Bracer
+- DR: 1%
+- DR Gradient: +1% (13 pts.)
+- Dodge Mod: +0
+- Weight: 2 lbs.
+- Bonus Tendencies: Thief (500%), Accuracy (50%), AP (50%)
+- Bonus Mod: +4
+- Stealth Mod: +0
+Gold Value: 50 gold
+
+### (Summary: Martial Arts Gear)
+- DR: 3%
+- Dodge Mod: +6
+- Weight: 8 lbs.
+- Stealth Mod: +10
+- Gold Value: 205
+
+### Robes
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +0
+- Weight: 3 lbs
+- Bonus Tendencies: Wizard (600%), Elemental Resist (100%)
+- Bonus Mod: +6
+- Stealth Mod: +0
+- Gold Value: 10 gold
+
+### Cap
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +0
+- Weight: 0 lbs
+- Bonus Tendencies: Wizard (600%), Max MP (150%)
+- Bonus Mod: +6
+- Stealth Mod: +0
+Gold Value: 10 gold
+
+### Leggings
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +0
+- Weight: 1 lb.
+- Bonus Tendencies: Wizard (500%), Elemental Casting Bonus (125%), AP (100%)
+- Bonus Mod: +6
+- Stealth Mod: +0
+Gold Value: 10 gold
+
+### Common Shoes
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +0
+- Weight: 1 lb.
+- Bonus Tendencies: Wizard (600%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: +6
+- Stealth Mod: +0
+Gold Value: 10 gold
+
+### Wizard's Bracer
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +0
+- Weight: 1 lb.
+- Bonus Tendencies: Wizard (500%), Elemental Casting (200%)
+- Bonus Mod: +6
+- Stealth Mod: +0
+Gold Value: 10 gold
+
+### (Summary: Cloth)
+- DR: 0%
+- Dodge Mod: +0
+- Weight: 6 lbs.
+- Stealth Mod: +0
+- Gold Value: 50
