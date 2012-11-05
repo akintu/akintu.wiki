@@ -491,6 +491,3 @@ If something says "1H" it means that it is NOT doubled on a two-handed weapon.  
   - Effect: +1% chance to lower enemy Arcane Resistance by 10% for 3 turns. (Increments by +1% chance)
   - Weapon Only
   - 1H
-
-
-# Work in Progress
