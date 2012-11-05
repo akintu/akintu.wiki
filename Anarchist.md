@@ -15,9 +15,9 @@ Anarchists can lay down traps on adjacent monsters, causing an immediate trigger
 - Cunning: 12
 - Sorcery: 4
 - Piety: 7
-- Constitution: 15
+- Constitution: 13
 
-- Starting HP: Base 50 + 4 * 5 Constitution + 30 Ranger Bonus = 100 HP
+- Starting HP: Base 50 + 4 * 3 Constitution + 30 Ranger Bonus = 92 HP
 - Armor Tolerance: Medium
 
 ## Level up Stats
