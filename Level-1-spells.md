@@ -69,14 +69,14 @@
   - *Why should I choose this spell?*  Blurry grants a modest bonus to your dodge but does so with very little AP cost.  This allows you to prepare for an anticipated attack the coming turn without taking away from your other activities.  That doesn't mean that Blurry should be used constantly -- because it only lasts the coming turn, it should be used when you think it is likely that a monster will target you with a physical attack.
 
 - **Lesser Weapon Enhance** (Enchantment)
-  - Cost: 12 MP & 5 AP
+  - Cost: 9 MP & 5 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy + 1 per 10 spellpower, +5% critical damage + 2% per 10 spellpower.
   - Duration: 3 Turns + 1 per 10 spellpower cap 30.
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance grants a little bonus accuracy which will help against very agile opponents, especially if you or your targeted ally has a rather inaccurate attack.  This works well in conjunction with special attacks that have an accuracy penalty.  It will also work well with attacks that have a high critical hit chance.  While the effect is modest, casting this spell does not take up a large amount of AP.  If buffing your allies is a priority, you could boost your entire team in a single turn if they are close enough.  
 
 - **Lesser Flaming Weapon** (Enchantment)
-  - Cost: 15 MP & 8 AP
+  - Cost: 12 MP & 8 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 20 spellpower bonus fire damage.  
   - Duration: 2 Turns + 1 per 10 spellpower cap 30.
   - Range: 3 Tiles
