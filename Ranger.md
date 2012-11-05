@@ -38,13 +38,100 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 # Abilities
 
 ## Core Abilities
-TBD
+
+### Level 1 (Starting)
+
+- **Longbow Proficiency** (Passive)
+  - Effect: Remove the penalty to accuracy when using longbows.
+  - Flavor Text: *The longbow has long been a favorite weapon of Rangers everywhere.*
+
+- **Expert Notch** (Active)
+  - Cost: 7 AP
+  - Effect: Ranged Attack; +6 Accuracy, must have short/longbow equipped.
+  - Flavor Text: *Practice makes perfect; or dead, in this case.*
+
+- **Trap: Shrapnel** (Active)
+  - Cost: 5 AP
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +1 per 10 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 15 + 1 per 10 cunning)
+  - Flavor Text: *Its amazing how much broken glass you can find laying around.  Especially when you bring a bag of it wherever you go.*
+  - Cooldown: 1x per turn
 
 ## Optional Active Abilities
-TBD
+
+### Level 2
+
+- **Tunnel Vision**
+  - Cost: 10 AP
+  - Effect: Self-buff; Increase your ranged accuracy by 10 but movement costs 1 more AP and melee accuracy and dodge rating both fall by 8.
+  - Duration: 4 Turns
+  - Cooldown: 4 Turns
+  - Flavor Text: *Sometimes you have to focus on what really matters in life.*
+
+- **Trap: Sticky**
+  - Cost: 3 AP
+  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 25%. Trap rating = 20 + cunning / 8.
+  - Duration (debuff): Next turn
+  - Cooldown: 1x per turn
+  - Flavor Text: *It's so sticky I'm gonna die!*
+
+- **Balm**
+  - Cost: 6 AP
+  - Effect: Self-Healing; Fashion a healing balm out of nearby components and immediately use it on yourself.  Recover 5% of maximum HP.
+  - Cooldown: 1 Turn
+  - Flavor Text: *The ranger is a firm believer in the ten second rule.*
+
+### Level 3
+
+- **Rapid Reload**
+  - Cost: 3 AP
+  - Effect: Ranged Attack; Attack Accuracy -8, Must have a crossbow equipped.
+  - Flavor Text: *Miss me once, shame on you.  Miss me twice -- ARRGH, my eye!*
+
+- **Apply Basic Poison**
+  - Cost: 1 AP 
+  - Effect: Self-Buff; Uses 1x *basic poison*. attacks for rest of the battle deal 20% base weapon damage as poison damage.  Removed if another poison is applied.  Poison rating of 10 + Cunning/4.
 
 ## Optional Passive Abilities
-TBD
+
+### Unlocked at level 2
+
+- **Wounding Projectiles**
+  - Effect: All successful ranged attacks have a chance to lower enemy dodge rating for 2 turns.  Stacks up to 3 times.
+  - Rank I: 10% chance, -5 Dodge
+  - Rank II: 12% chance, -6 Dodge
+  - Rank III: 15% chance, -7 Dodge
+  - Rank IV: 17% chance, -8 Dodge
+  - Rank V: 20% chance, -10 Dodge
+
+- **Melee Archery**
+  - Effect: Reduces the miss rate from using a ranged weapon in melee range.
+  - Rank I: -50% Penalty
+  - Rank II: Penalty removed completely
+  - Rank III: +4 Accuracy when using a ranged weapon in melee
+
+- **Nature Training**
+  - Effect: Increase poison tolerance and poison resistance.
+  - Rank I: +2 Poison Tolerance, +2% Poison Resistance
+  - Rank II: +3 Poison Tolerance, +4% Poison Resistance
+  - Rank III: +4 Poison Tolerance, +6% Poison Resistance
+  - Rank IV: +5 Poison Tolerance, +8% Poison Resistance
+  - Rank V: +7 Poison Tolerance, +10% Poison Resistance
+
+- **Explorer**
+  - Effect: Increase Trap Evade, Awareness, and Gold Find
+  - Rank I: +2 Trap Evade, +2 Awareness, +1% Gold Find
+  - Rank II: +3 Trap Evade, +3 Awareness, +2% Gold Find
+  - Rank III: +4 Trap Evade, +4 Awareness, +3% Gold Find
+  - Rank IV: +5 Trap Evade, +5 Awareness, +4% Gold Find
+  - Rank V: +6 Trap Evade, +6 Awareness, +5% Gold Find
+
+- **Trapsmith**
+  - Effect: Increase the Trap Rating of your traps
+  - Rank I: +3 Trap Rating
+  - Rank II: +6 Trap Rating
+  - Rank III: +9 Trap Rating
+  - Rank IV: +12 Trap Rating
+  - Rank V: +16 Trap Rating
 
 # Old system; but do not delete below here
 
