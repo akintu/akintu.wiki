@@ -32,7 +32,7 @@ Arcane Archers are wizards by profession and archers by necessity.  Many of the 
 - Constitution: +1
 
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
-- MP Gained (primary): 10 MP (not including Piety bonuses)
+- MP Gained: 10 MP (not including Piety bonuses)
 
 # Abilities/Spells
 
