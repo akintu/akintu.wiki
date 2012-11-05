@@ -54,7 +54,7 @@ We have a primary class and a secondary class.  The combination is given a disti
  </tr>
 </table>
 
-- Fighter Primary: +Might +HP & Varies with combination
+- Fighter Primary: Varies with combination
   - Fighter with Thief = Weapon Master (Automatic Counter-attack)
   - Fighter with Wizard = Spellsword (Enchantments)
   - Fighter with Ranger = Dragoon (Can jump-attack)
