@@ -46,6 +46,12 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Effect: Avoid detection by enemies on the world map and in combat.  Attacking from in stealth will bring you out of stealth.  Movement cost is raised to 6 AP while in Stealth.  Particularly aware enemies may detect you despite your stealth.  If an enemy can detect you and attacks you physically, they have a 15% chance to miss you outright.  However, you gain no similar defensive bonus against spells.  Replaced by "Shadow Stealth" and "Conceal".  (See: [[Stealth Mechanics]])
   - Cooldown: 2 Turns
 
+- **Backstab** (Active)
+  - Flavor Text: *Facestabs never were quite as effective.*
+  - Cost: 10 AP
+  - Effect: Melee Attack; Attack from stealth from directly behind, or on either rear diagonal.  If using a knife-type weapon you have +50% critical chance, +100% critical magnitude, and +5 accuracy (unless dual wielding.)  If using a sword-type weapon (one handed), +25% critical chance, +50% critical magnitude, and +9 accuracy (unless dual wielding.)  No other weapons can perform a backstab.  Breaks stealth.
+  - Cooldown: 1 Turn
+
 - **Swipe Potion** (Active)
   - Flavor Text: *Steal from the rich and give to the... thirsty.*
   - Cost: 3 AP
