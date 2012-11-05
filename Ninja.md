@@ -2,6 +2,7 @@
 
 The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  However, he has painfully weak defenses because he has no armor tolerance, little innate magical defense (from [[Piety]]) and his version of stealth, *conceal*, does not hide him from enemies in combat.  The ninja is also the fastest character in the game.
 
+
 ## Theme
 
 The theme of the Ninja is of someone that has studied martial arts since an early age.  Through rigorous training and continuous study he has mastered his body as well as the ability to adjust his fighting style to take advantage of the weakness in his opponents.
@@ -44,6 +45,8 @@ The Ninja will gain attribute bonuses and abilities according to which martial s
 ## Abilities
 Ninja learn one optional active ability every 2nd level, as well as their choice of capstone ability at level 20.  They may choose their optional abilities from either the Thief or Fighter base classes. This is in addition to the passive ability they will choose or upgrade each level.  Also, they will choose to upgrade one of their martial styles each level.
 
+Because Ninja select a passive style to upgrade every level as well as their passive ability selection and their selection of an active ability every 2nd level, they do not have many active abilities.
+
 - Movement cost: 3 AP (6 in concealment)
 - Melee Attack cost: 5 AP
 - Ranged attack cost: 5 AP
@@ -83,6 +86,31 @@ Ninja learn one optional active ability every 2nd level, as well as their choice
   - Flavor Text: The Dragon circles its foes with hidden strikes until they are consumed.
   - Effect: +1 Str/Dex/Pie/Sorc/Cun/Con, enables abilities 
 
+### Level 2
+
+- **Blind Strike** (Active)
+  - Cost: 5 AP
+  - Effect: Melee attack; Deal 120% overall damage with a melee attack.  Must be in conceal.  This attack will not break conceal.
+  - Cooldown: 1x per turn
+  - Flavor Text: *The enemy might as well be blind.  They'd have just as much hope of seeing this coming.*
+
+- **Pin** (Active)
+  - Cost: 3 AP
+  - Effect: Ranged Attack; Deal 30% overall damage with a ranged attack at -5 Accuracy.  If you hit, the target will have a 20% chance of not moving next turn (but it will attack.)  Will not affect large or huge enemies.
+  - Duration: next turn (chance does not stack)
+
+### Level 3
+
+- **Follow-through** (Active)
+  - Cost: 8 AP
+  - Effect: Melee attack; Attack with Force * 1.40.  If you hit, the target is knocked back one space.
+  - Required Style(s): Tiger or Panther
+  - Cooldown: 1x per turn
+
+- **Bait** (Active)
+  - Cost: 7 AP ~ends turn~
+  - Effect: Defense; Gain +10 Dodge against the first melee attack against you the coming turn.  If you dodge, immediately counterattack.  Crane Effect: 150% overall damage, Snake Effect: +10 Accuracy, Dragon Effect: 120% overall damage, +4 accuracy.
+  - Required Style(s): Crane, Snake, or Dragon
 
 # This page is old but do not delete
 # Martial Styles
