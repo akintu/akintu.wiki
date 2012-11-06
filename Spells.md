@@ -94,7 +94,9 @@ The schools of magic (and who can use them) are as follows:
 ## [[Level 4 Spells]] -- Incomplete
 
 - **Runic Circle of Defiance** (Mystic)
+- **Arcane Missile Barrage** (Mystic)
 - **Shock Infusion** (Primal)
+- **Icy Mist** (Primal)
 
 # Discussion
 
