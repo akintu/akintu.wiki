@@ -65,7 +65,7 @@ Hit points are determined purely by your primary class.
 
 - **Quick Strike** (Active)
   - Cost: 3 AP
-  - Effect: Melee Attack; Attack Accuracy -10, Force * 0.50)
+  - Effect: Melee Attack; Attack Accuracy -10, Force * 0.50
   - Flavor Text: *Keep swinging! One of them has got to hit, right?*
 
 ## Optional Active Abilities
