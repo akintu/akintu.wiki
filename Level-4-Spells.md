@@ -23,3 +23,16 @@
   - Duration: 5 Turns + 1 per 20 spellpower (no cap!)
   - *Why should I choose this spell?*  Shock Infusion gives you or a member of your party an edge against electric foes as well as foes weak against lightning.  Shock infusion can last a very long time, making it easy to keep an entire four person group buffed.  Note that it will cause your target's cold resistance to fall, however if they didn't have cold resistance to begin with, that won't be an issue.   
 
+- **Icy Mist** (Primal)
+  - Cost: 26 MP & 14 AP & 4 AP (Preserved)
+  - Effect: AoE\Debuff; Summon an Icy mist over a 4x4 area to slow and damage your enemies.  Deals 10-14 cold damage to all enemies in the region each turn it is active.  Slows movement by 50% and dodge by 5 for all enemies in the region for their next turn.  Spell requires 4 AP to preserve its effect each turn but otherwise lasts indefinitely.  Enemies with 50%+ Cold resistance will ignore all effects.
+  - Cooldown: 3 Turns
+  - Range: 5 (to the upper left center square of the spell.)
+  - Duration (Spell): Preserved
+  - Duration (Debuff-Movement): Next turn only
+  - Duration (Debuff-Dodge): 1 Turn
+  - Partial: No effect (rolled each turn)
+  - *Why should I choose this spell?*  Icy Mist gives you a way to deal damage over a large area over a long period of time.  It will require you to set aside 4 AP each turn after the first to maintain its effect, but will otherwise last as long as you'd like at no additional mana cost.  If all enemies move out of the affected area, it will lose its value unless you can get them back in that area.  The spell is impacted by partial resistance but every turn requires a new roll; an enemy that resists one turn will still have to roll for the next turn.  If your foes resist cold damage by 50% or more you will want to lower that resistance before casting this spell.
+
+
+
