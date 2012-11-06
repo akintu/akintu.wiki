@@ -37,6 +37,8 @@ Rare, always magical items that give bonuses according to their enchantments.  T
 ### Amulet: 
 More Rare than rings, always magical items that give bonuses according to their enchantments.  The effect of Sorcery enhances the bonuses of most amulets.
 
+### Shields:
+Shields come in heavy and standard varieties.  Standard shields will simply be referred to as "shields" while heavy shields will be called "heavy shields".  Standard shields are considered medium armor.  Shields give a chance to ignore missile attacks, and additional DR.  They do not affect dodge as the additional loss of mobility perfectly offsets the chance to completely deflect an attack.
 
 # Armor List to follow...
 
@@ -336,3 +338,27 @@ Gold Value: 10 gold
 - Weight: 6 lbs.
 - Stealth Mod: +0
 - Gold Value: 50
+
+# Shields
+
+### Heavy Shield
+- DR: 8%
+- DR Gradient: +1% (3 pts.)
+- Dodge Mod: +0
+- Ignore Missiles: 15%
+- Weight: 10 lbs.
+- Bonus Tendencies: Elemental Resistance (200%), DR (150%), Fighter Bonuses (100%), Defenses (50%)
+- Bonus Mod: -3
+- Stealth Mod: -20
+- Gold Value: 350
+
+### Shield (Medium)
+- DR: 4%
+- DR Gradient: +1% (6 pts.)
+- Dodge Mod: +0
+- Ignore Missiles: 10%
+- Weight: 5 lbs.
+- Bonus Tendencies: Ranger Bonuses (100%), Wizard Bonuses (100%), Defenses (100%), DR (50%)
+- Bonus Mod: -1
+- Stealth Mod: -5
+- Gold Value: 150
