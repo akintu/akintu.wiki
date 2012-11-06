@@ -1,2 +1,85 @@
-- Melee Debuffs and Melee CC in addition to the magic provided by being [[Wizard]]-primary.
-- Restores MP via successful debuff abilities, successful attacks, and dodging attacks.
+# Overview
+
+The Trickster is a Wizard that uses high-risk tactics to refill his mana very rapidly.  He has an incredibly high rate of dodging, far higher than his dexterity would normally indicate.  Every time he dodges an attack, he recovers a large amount of mana.  Skilled Trickster players will learn to magnify their dodge as much as possible so they can constantly be casting their most mana intensive spells.  
+
+Alternatively, the Trickster can gain some mana back through either melee or ranged attacks, but neither will do much damage due to their terrible Strength.  Despite that low damage, the Trickster has very fast hands and can attack with very low AP costs in both ranged and melee.  This makes using a weapon like a crossbow that is not affected by strength very attractive.  
+
+## Theme
+
+A long-lived Trickster is a thing of legend.  By their nature, Tricksters love to rile up others into a fury and this leads to plenty of trouble.  Tricksters that survive long enough to be called such have figured out how to just barely avoid the daggers and arrows aiming for them.  Tricksters are more than court jesters however -- although some notable Trickers have been court jesters.  They master powerful magic and somehow have figured out how to fuel their spells with the frustration of others.  More than one angry Trickster has leveled an entire town in a fit of rage.
+
+# Attributes
+
+## Starting Stats
+
+- Strength: 5
+- Dexterity: 13
+- Cunning: 10
+- Sorcery: 19
+- Piety: 14
+- Constitution: 7
+
+- Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
+- Starting MP(Primary): Base 60 + 4 * 4 Piety = 76 MP
+- Armor Tolerance: None
+
+## Level up Stats
+
+- Strength: +1/3
+- Dexterity: +5/4
+- Cunning: +1
+- Sorcery: +3/2
+- Piety: +4/3
+- Constitution: +2/3
+
+- HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
+- MP Gained: 10 MP (not including Piety bonuses)
+
+
+# Abilities and Spells
+
+Tricksters learn four spells of their choice from the common schools of magic (Illusion, Primal, Mystic, and Natural) on character creation and then select two spells on every levelup.  They choose an ability from the Wizard and Thief skill sets every fourth level, and a passive skill from the same sets every levelup.
+
+## Combination Abilities
+
+- Movement Cost: 6 AP
+- Melee Attack: 4 AP
+- Ranged Attack: 4 AP
+
+### Level 1 (Starting)
+
+- **Wild Survival** (Passive)
+  - Effect: +10 Dodge
+
+- **Glee** (Passive)
+  - Effect: Regain 18 + Level * 2 MP every time you dodge.
+
+- **Infuriating Blows** (Passive)
+  - Effect: Regain 2 MP for every successful melee or ranged attack.  If dual wielding regain 3 MP instead.
+
+- **Sidestep** (Active)
+  - Cost: 4 AP ~Ends Turn~
+  - Effect: Defense; +3 Dodge during this next monster turn.
+  - Duration: Next monster turn only.
+
+### Level 2
+
+- **Double Dodge** (Passive)
+  - Effect: If you successfully dodge an attack during a monster phase (not a counter attack), +5 Dodge for the rest of the phase.  Stacks twice to a total of +15 Dodge.
+  - Duration: Rest of monster turn.
+
+- **Risky Focus** (Active)
+  - Cost: 2 AP
+  - Effect: Self-buff; Increase spellpower by 6 at the cost of 5 dodge.
+  - Duration: 1 Turn
+  - Cooldown: 1x per turn
+
+### Level 3
+
+- **Weary Bolt** (Active)
+  - Cost: 5 AP
+  - Effect: Ranged Attack; Must have a crossbow equipped.  If you hit your target, it loses 5% attack power for a time.  Stacks up to a total of -20% attack power.
+  - Duration: 3 Turns (additional stacks reset duration.)
+
+- **Risky Fighting** (Passive)
+  - Effect: +4 Accuracy and +5% Critical chance with melee weapons if dual wielding
