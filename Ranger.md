@@ -87,10 +87,6 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Effect: Ranged Attack; Attack Accuracy -8, Must have a crossbow equipped.
   - Flavor Text: *Miss me once, shame on you.  Miss me twice -- ARRGH, my eye!*
 
-- **Apply Basic Poison**
-  - Cost: 1 AP 
-  - Effect: Self-Buff; Uses 1x *basic poison*. attacks for rest of the battle deal 20% base weapon damage as poison damage.  Removed if another poison is applied.  Poison rating of 10 + Cunning/4.
-
 ## Optional Passive Abilities
 
 ### Unlocked at level 2
