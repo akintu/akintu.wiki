@@ -1,56 +1,82 @@
-# Role
-To be written...
+# Overview
 
-# This page is old but do not delete.
+Barbarians are extremely durable characters with massive melee attack power.  They are next to useless in ranged combat, and are very vulnerable to magic.  However, their huge HP pool helps to counter that particular weakness.  Barbarians gain bonuses to the two-handed weapon and the dual-wielding fighting options.  
 
-# Combination Abilities
+Barbarians are more capable attackers when their HP is low (relatively speaking.)  They gain passive bonuses as well as access to additional abilities.  Some of their abilities will cause them to lose HP, which will help them reach their peak offensive power at their own discretion.  High level Barbarians are able to passively recover HP, but otherwise they need to rely on potions if they wish to reverse any health loss.
 
-## Starting skills:
+## Theme
 
-- Movement: 4 AP
-- Base Attack: 5 AP
-- Giant Blow: 9 AP ::: (Attack Accuracy - 7, Strength bonus damage + 65%)
-- Rage: 5 AP :: (Effective Strength +8, Magic resist vs. *mental* spells +5, +10% maximum hp as a temporary buffer, -5% DR, -50% to dodge rating, lasts 4 turns) 
+Barbarians and Berserkers used to be two separate classifications, as they came from two different mountain-dwelling tribes.  Over time, the two tribes intermarried and became one.  The title of Barbarian was retained but the fighting style of the Berserkers has survived as the combat method of the Barbarians.  Inflicting wounds to themselves to fuel their immense battle rage has become the terrifying reality of Barbarian warfare.
 
-## Level 2 unlocked options: (Choose One)
+# Statistics
 
-### Active Abilities:
-- Dash: 3 AP 2 Turn cooldown Counts as movement.
-- Roar: 8 AP 2 Turn cooldown (All enemies within 2 spaces have their DR reduced by 5%.  Does not stack. Lasts 3 turns.)
+## Starting Statistics
 
-### Passive Abilities:
-- Menace I: If you performed a successful attack against a target last turn, +15% to Strength bonus damage against that target.
-- Blood Glory I: When health is below 30% of Maximum, +12% to all damage dealt. 
+- Strength: 19
+- Dexterity: 12
+- Cunning: 10
+- Sorcery: 4
+- Piety: 4
+- Constitution: 19
 
-## Level 3 unlocked options: (Choose One)
+- Starting HP: Base 50 + 4 * 9 Constitution + 40 Fighter Bonus = 126 HP
+- Armor Tolerance: Heavy
 
-### Active Abilities:
-- Sunder Armor: 12 AP ::: (Attack Accuracy -3, Deals 30% damage and reduces DR by 10% for 3 turns.  Some monsters are immune.  Must be wielding a two-handed weapon.)
-- Revenge Strike: 5 AP ::: (Deal +25% Strength bonus damage against a foe that attacked you in melee the previous turn.)
+## Level up Stats
 
-### Passive Abilities: 
-- Giant Stature I: +20 Maximum HP, +1% Critical chance with two-handed weapons.
-- Brink of Death I: Recover 1% maximum hp at the end of each turn where your current health is below 20% of maximum.
+- Strength: +2
+- Dexterity: +4/3
+- Cunning: +2/3
+- Sorcery: +0
+- Piety: +0
+- Constitution: +2
 
-### Upgraded Abilities:
-- Improved Giant Blow: Strength bonus damage further increased by 15% (total = +80%)
+- HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
-### Upgraded Passives:
-- Blood Glory II: When health is below 31% of Maximum, +15% to all damage dealt.
+# Abilities
 
-## Level 4 Options: (Choose one)
+Barbarians select one ability every even level from the Fighter skill set as well as a passive skill from the same set each level.  Barbarians learn no spells.
 
-### Active Abilities:
-- Overwhelm: 15 AP (Attack Accuracy -3, +40% bonus strength damage, 60% chance of stunning small enemy, 45% chance of stunning medium enemy, 25% chance of stunning large enemy, 1% chance of stunning huge enemy.) 
- 
-### Passive Abilities:
-- Stoic I: If a physical enemy attack would deal less than 10% of your maximum health, there is a 50% chance you will ignore the damage altogether.
-- Shield Resilience I: While equipped with a shield, you are immune to knockback and gain +1% critical avoidance.
-- Bully I: While equipped with a two-handed weapon, all attacks against enemies of medium or small size gain +5% Bonus Strength damage, +2 Attack accuracy, and +0.5% critical chance.
+## Combination Abilities
 
-### Upgraded Abilities:
-- Improved Dash: Reduces the cooldown of Dash to 1x/turn cooldown.
-- Improved Rage: AP cost now 6 but the other benefits are increased to a total of = (Effective Strength +12, Magic resist vs. *mental* spells +8, +15% maximum hp as a temporary buffer, -5% DR, -50% to dodge rating, lasts 4 turns) 
+- Movement: 5 AP
+- Melee Attack: 5 AP
+- Ranged Attack: 10 AP
 
-### Upgraded Passives:
-- Menace II: If you performed a successful attack against a target last turn, +20% to Strength bonus damage against that target.
+### Level 1 Abilities (Starting)
+
+- **Berserker Rage** (Active)
+  - Cost: 8 AP
+  - Effect: Self-buff; Health must be below 75% of maximum.  +10 Might, +50% Critical magnitude.
+  - Duration: 5 Turns (cancelled if HP reaches 75% or higher)
+  - Cooldown: 4 Turns
+
+- **Cold Endurance** (Passive)
+  - Effect: +10% Cold resistance
+
+- **Magical Vulnerability** (Passive)
+  - Effect: -3 Magic Resistance
+
+### Level 2 Abilities
+
+- **Sacrificial Strike** (Active)
+  - Cost: 5 AP & 5% max HP
+  - Effect: Melee Attack; Blow that harms you and your target.  Force Modifier * 1.50, +1% Critical chance.
+
+- **Mighty Weapon** (Passive)
+  - Effect: +6 Might while wielding a two-handed weapon.
+
+- **Two-Weapon Targeting** (Passive)
+  - Effect: +2 Melee Accuracy while wielding two weapons.
+
+### Level 3 Abilities
+
+- **Desperate Strike** (Active)
+  - Cost: 12 AP
+  - Effect: Melee Attack; Must be below 25% HP.  +10 Accuracy, +20% Critical Chance, Force * 2.50 , +10% Armor Penetration, if successful, has a 40% chance to stun enemy for 1 turn.  (Some enemies immune.)
+
+- **Blood on the Edge** (Passive)
+  - Effect: Any incoming damage dealing less than 5% of your Max HP is ignored if your HP is below 30% of maximum.
+
+- **Magical Ignorance** (Passive)
+  - Effect: -3 Magic resistance (additive)
