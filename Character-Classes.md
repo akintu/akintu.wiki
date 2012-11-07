@@ -33,7 +33,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Traps</td>
   <td>Anarchist</td>
   <td>Marksman</td>
-  <td>Harbinger</td>
+  <td>Druid</td>
   <td>Tactician</td>
  </tr>
  <tr>
@@ -64,7 +64,7 @@ We have a primary class and a secondary class.  The combination is given a disti
 
 - Fighter Primary: [[Barbarian]], [[Weapon Master]], [[Spellsword]], [[Dragoon]]
 - Thief Primary: [[Shadow]], [[Nightblade]], [[Ninja]], [[Assassin]]
-- Ranger Primary: [[Marksman]], [[Anarchist]], [[Tactician]], [[Harbinger]]
+- Ranger Primary: [[Marksman]], [[Anarchist]], [[Tactician]], [[Druid]]
 - Wizard Primary: [[Sorcerer]], [[Trickster]], [[Arcane Archer]], [[Battle Mage]]
 
 ## How abilities are set up
