@@ -12,8 +12,12 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
 
 ## Overworld Trap Types
 
-TBD
-
-# Discussion   
-
-Devin: Should Hunter primary classes require components to set traps in battle?  I vote yes.  However, the Tactician can set magical traps, which should not require components.  Thoughts?
+* Bear trap: Flat damage
+* Snake pit: Flat damage, automatic application of poison, spawns a snake
+* Trap door: Only appears in dungeons.  Transports player to next lower dungeon level and deals flat damage from the fall.  Inflicts some kind of condition that slows movement due to injured leg on landing?
+* Dart trap: Five darts are launched at player (instantaneously).  Each one can be dodged based on a roll using cunning and dexterity stats to dodge.  If all 5 hit (low dex / cunning), total damage dealt more than bear trap.  If you have good dex / cunning though, much less threatening than bear trap.  Maybe each dart also (has a chance to?) apply poison.
+* Fire trap: Fire damage, can be partially resisted.
+* Ice trap: Resistable ice damage, resistable speed reduction debuff.
+* Lightning trap: Resistable electric damage, irresistable vision range debuff.
+* Quicksand: Stuck!  Every attempt to move rolls against your cunning and dexterity to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.
+* Mana siphon: All mana gone.  Sucks to be a wizard-secondary that engages in combat before regenerating at least some mana!
