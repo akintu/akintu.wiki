@@ -21,36 +21,36 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Wizard</td>
  </th>
  <tr>
-  <td>Fighter</td>
+  <td><a href="Fighter">Fighter</a></td>
   <td>Varies</td>
-  <td>Barbarian</td>
-  <td>Dragoon</td>
-  <td>Weaponsmaster</td>
-  <td>Spellsword</td>
+  <td><a href="Barbarian">Barbarian</a></td>
+  <td><a href="Dragoon">Dragoon</a></td>
+  <td><a href="Weapon Master">Weaponsmaster</a></td>
+  <td><a href="Spellsword">Spellsword</a></td>
  </tr>
  <tr>
-  <td>Ranger</td>
+  <td><a href="Ranger">Ranger</a></td>
   <td>Traps</td>
-  <td>Anarchist</td>
-  <td>Marksman</td>
-  <td>Druid</td>
-  <td>Tactician</td>
+  <td><a href="Anarchist">Anarchist</a></td>
+  <td><a href="Marksman">Marksman</a></td>
+  <td><a href="Druid">Druid</a></td>
+  <td><a href="Tactician">Tactician</a></td>
  </tr>
  <tr>
-  <td>Thief</td>
+  <td><a href="Thief">Thief</a></td>
   <td>Stealth</td>
-  <td>Ninja</td>
-  <td>Assassin</td>
-  <td>Shadow</td>
-  <td>Nightblade</td>
+  <td><a href="Ninja">Ninja</a></td>
+  <td><a href="Assassin">Assassin</a></td>
+  <td><a href="Shadow">Shadow</a></td>
+  <td><a href="Nightblade">Nightblade</a></td>
  </tr>
  <tr>
-  <td>Wizard</td>
+  <td><a href="Wizard">Wizard</a></td>
   <td>Regens mana</td>
-  <td>Battlemage</td>
-  <td>Arcane Archer</td>
-  <td>Trickster</td>
-  <td>Sorcerer</td>
+  <td><a href="Battle Mage">Battlemage</a></td>
+  <td><a href="Arcane Archer">Arcane Archer</a></td>
+  <td><a href="Trickster">Trickster</a></td>
+  <td><a href="Sorcerer">Sorcerer</a></td>
  </tr>
 </table>
 
@@ -59,13 +59,6 @@ We have a primary class and a secondary class.  The combination is given a disti
   - Fighter with Wizard = Spellsword (Enchantments)
   - Fighter with Ranger = Dragoon (Can jump-attack)
   - Fighter with Fighter = Barbarian (Can *rage* and use attacks to harm self to deal more damage.)
-
-## Links to Classes
-
-- Fighter Primary: [[Barbarian]], [[Weapon Master]], [[Spellsword]], [[Dragoon]]
-- Thief Primary: [[Shadow]], [[Nightblade]], [[Ninja]], [[Assassin]]
-- Ranger Primary: [[Marksman]], [[Anarchist]], [[Tactician]], [[Druid]]
-- Wizard Primary: [[Sorcerer]], [[Trickster]], [[Arcane Archer]], [[Battle Mage]]
 
 ## How abilities are set up
 
