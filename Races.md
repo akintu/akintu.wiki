@@ -3,7 +3,7 @@
 Races give small statistic bonuses and small penalties.  While some racial choices lend themselves better toward specific classes, no hard restriction is made regarding race/class combinations.
 
 > Human: 
-> 	+5 HP Bonus, otherwise balanced.
+> * +5 HP Bonus, otherwise balanced.
 
 > Dwarf:
 > * +2 Bonus Constitution
