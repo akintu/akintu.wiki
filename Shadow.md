@@ -80,5 +80,5 @@ Shadows choose one ability every even level from the Thief skill set.  They also
   - Effect: Ranged Attack; Ranged attack that requires a crossbow.  +1 Accuracy and +1% critical chance.
   - Cooldown: 1x per turn
 
-- **Sling Skills* (Passive)
+- **Sling Skills** (Passive)
   - Effect: +5 Accuracy with slings.
