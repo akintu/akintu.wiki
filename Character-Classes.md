@@ -5,6 +5,10 @@ We have a primary class and a secondary class.  The combination is given a disti
 # List of base character classes:
 
 - [[Fighter]]: Core mechanics depends on secondary class, but absorbing damage is a constant.
+  - Fighter / Thief (Weapon Master): Automatic Counter-attack
+  - Fighter / Wizard (Spellsword): Enchantments (Buffs)
+  - Fighter / Ranger (Dragoon): Can jump-attack
+  - Fighter / Fighter (Barbarian): Can *rage* and use attacks to harm self to deal more damage.
 - [[Thief]]: Stealth is the core mechanic.
 - [[Ranger]]: Laying traps is the core mechanic.  Also a ranged damage expert.
 - [[Wizard]]: Regenerating mana is the core mechanic.  Casting spells is critical to this class.
@@ -53,12 +57,6 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td><a href="Sorcerer">Sorcerer</a></td>
  </tr>
 </table>
-
-- Fighter Primary: Varies with combination
-  - Fighter with Thief = Weapon Master (Automatic Counter-attack)
-  - Fighter with Wizard = Spellsword (Enchantments)
-  - Fighter with Ranger = Dragoon (Can jump-attack)
-  - Fighter with Fighter = Barbarian (Can *rage* and use attacks to harm self to deal more damage.)
 
 ## How abilities are set up
 
