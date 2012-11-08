@@ -52,6 +52,8 @@ Welcome to the akintu wiki!
 
 [[Armor Properties]]
 
+[[Consumables]]
+
 [[Crafting Socketing]]
 
 [[Cursed Items]]
