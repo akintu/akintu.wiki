@@ -29,13 +29,13 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Rarity: Uncommon
 
 - **Dart trap (Standard)**: 
-  - Effect: Five darts are launched at player (instantaneously).  Each one can be dodged based on a roll using cunning and dexterity stats to dodge.  If all 5 hit (low dex / cunning), total damage dealt more than bear trap.  If you have good dex / cunning though, much less threatening than bear trap.  Maybe each dart also (has a chance to?) apply poison.
-  - Trap Rating: N\A to avoid, High to disarm
+  - Effect: Five darts are launched at player (instantaneously).  Individually, they can be dodged via [[trap evade]].  If all 5 hit, total damage dealt is more than bear trap.  If you have good trap evade, it is much less threatening than the bear trap.
+  - Trap Rating: Medium to avoid (x5), High to disarm
   - Rarity: Common
 
 - **Dart trap (Poisonous)**:
   - Effect: Same as standard dart trap but each dart has a chance to apply a poison from the *snake pit* list (each dart carries the same poison.)
-  - Trap Rating: N\A to avoid, High to disarm
+  - Trap Rating: Medium to avoid (x5), High to disarm
   - Rarity: Rare
 
 - **Fire trap**: 
