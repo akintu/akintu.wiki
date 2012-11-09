@@ -362,3 +362,5 @@ Gold Value: 10 gold
 - Bonus Mod: -1
 - Stealth Mod: -5
 - Gold Value: 150
+
+Kyle: What if we merged (some of?) the ninja / wizard armor?  Just say "I'm wearing cloth gloves, I get no armor" regardless of if it's a ninja glove or a wizard glove.  We could keep class specific hats and chests.  Wizard hat / Mage's robe, vs. Headband and Gi.  Distribute all the bonuses currently scattered across all 5 armor slots to just those two.  This is basically what Diablo III does with armor.  Keep most of it usable by anyone, with just a few class-specific pieces with class-specific bonuses.  This keeps it from being too hard to find a piece with the bonuses you want, since there's just not as much gear for other classes that you don't want / cant' use.
