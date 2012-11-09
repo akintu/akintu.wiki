@@ -33,7 +33,7 @@ Ancient Druids used Natural magic to summon wildlife and commune with the animal
 
 # Abilities
 
-Druids learn an ability every even level of their choice from the Fighter and Thief skill sets.  They learn a passive ability each level from the same.  They learn no magic.
+Druids learn an ability every even level of their choice from the Ranger and Thief skill sets.  They learn a passive ability each level from the same.  They learn no magic.
 
 ## Combination Abilities
 
