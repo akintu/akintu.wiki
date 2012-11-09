@@ -18,7 +18,7 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Rarity: Common
 
 - **Snake pit**: 
-  - Effect: Physical damage, additional damage if wearing armor (the heavier the worse it is), automatic application of [poison] debuff with a very high poison rating, spawns a [snake] or [fire snake].
+  - Effect: Physical damage, additional damage if wearing armor (the heavier the worse it is), automatic application of [[poison]] debuff with a very high poison rating, spawns a [[snake]] or [[fire snake]].
   - Trap Rating: Medium
   - Rarity: Uncommon
 
