@@ -24,6 +24,8 @@ Welcome to the akintu wiki!
 
 [[Elements]]
 
+[[Gold]]
+
 [[Level Up]]
 
 [[Races]]
