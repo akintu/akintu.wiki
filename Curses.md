@@ -19,6 +19,7 @@ To be listed as Curse of XXX.  (Where XXX is not a keyword for adult stuff, but 
 - Darkness: Lowers Accuracy (2 ~ 10 pts.), Shadow resistance (5 ~ 40%), and Magic resistance (2 ~ 10 pts.)
 - Hatred: Lowers Dodge (2 ~ 10 pts.), maximum Mana (5 ~ 40%), and Poison tolerance (2 ~ 10 pts.)
 - Chaos: Lowers all primary attributes except Constitution (1 ~ 5 pts.), and maximum HP (5 ~ 25%)
+- Midas: No physical weapons may be used, but touching any boss or monster results in instant death of the creature.  Bonus gold is awarded.  Fairly short duration, extraordinarily rare.
 
 ### Note
 
