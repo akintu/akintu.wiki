@@ -284,6 +284,19 @@ Poisons are applied to a weapon to add a possible chance to deal more damage, or
   - Rarity: 9/10
   - Gold Cost: 250
 
-# WIP
+## Scrolls
+Scrolls are used out of combat, only.
+
+- **Scroll of Identify**
+  - Effect: Instantly identify one unidentified item.
+  - Rarity: 5/10
+  - Gold Cost: 300
+
+- **Scroll of Remove Curse**
+  - Effect: Remove a curse from an identified, cursed item.
+  - Rarity: 8/10
+  - Gold Cost: 400
+
+# Any things I missed?
 
   
