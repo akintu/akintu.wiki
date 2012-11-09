@@ -37,20 +37,25 @@ Each class has its own Armor Tolerance.
 - Trickster (Wizard/Thief)
 
 Kyle: I'd like to propose a different system for measuring tolerance.  Assign a weight to each piece of gear at each armor tier, thus:
-* Light helm / gloves / boots are 1
-* Medium are 2
-* Heavy are 3
+* Helm / Gloves / Boots
+ * Light ones are 1
+ * Medium are 2
+ * Heavy are 3
+* Legs
+ * Light are 2
+ * Medium are 4
+ * Heavy are 6
+* Chest
+ * Light is 3
+ * Medium is 6
+ * Heavy is 9
 
-* Light chest / leg armor are 2
-* Medium are 4
-* Heavy are 6
-
-Thus a full set of light armor accumulates 6 tolerance points, medium is 12, heavy is 18.  Assign a numerical tolerance to each class.
+Thus a full set of light armor accumulates 8 tolerance points, medium is 16, heavy is 24.  Assign a numerical tolerance to each class.
 * Sorcerer = 0
-* Nightblade = 6
-* Battlemage = 12
-* Spellsword = 18
+* Nightblade = 8
+* Battlemage = 16
+* Spellsword = 24
 
-Reduce AP by 2/3 point per point of armor weight above their class's tolerance.  Thus a sorcerer wearing full plate has 18 more points of armor weight than he can tolerate, thus reducing AP by 2/3 * 18 = 12 points.  Same formula as above, basically.
+Reduce AP by 1/2 point per point of armor weight above their class's tolerance.  Thus a sorcerer wearing full plate has 24 more points of armor weight than he can tolerate, thus reducing AP by 1/2 * 24 = 12 points.  Same formula as above, basically.
 
 I like this system because it allows mixing and matching of sets without requiring you to get a whole different set of armor just to try a slower / more defensive playstyle.  It doesn't make sense to me that wearing only heavy gloves automatically gimps your AP relative to your usual set of medium armor.
