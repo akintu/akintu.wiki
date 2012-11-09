@@ -231,7 +231,58 @@ Effusions are buffing potions that increase elemental damage of any kind (weapon
   - Effect: +30% Arcane damage
   - Gold Cost: 500
 
+# Weapon Modifying Items
 
+## Oils
+Oils are applied to a weapon to enhance its effects.  They last an entire battle, but are hard to come by.  Applying an oil takes 4 AP.  You can only have one oil on a weapon at a time.
+- **Fire Oil**
+  - Effect: +20% weapon damage as fire
+  - Rarity: 8/10
+  - Gold Cost: 100
+
+- **Frost Oil**
+  - Effect: +20% weapon damage as cold
+  - Rarity: 9/10
+  - Gold Cost: 120
+
+## Poisons
+Poisons are applied to a weapon to add a possible chance to deal more damage, or apply a debuff on hitting.  The chance of this succeeding is dependent on the poison rating of the poison and the poison resist of the enemy.  Poisons last an entire battle.  Applying poisons takes 15 AP for classes without either a Ranger or Thief component as they must be very cautious to not poison themselves.  Rangers and Thieves need only spend 4 AP as though they were applying an oil.  Only one kind of poison can exist on a weapon at a time.
+
+- **Basic Poison**
+  - Effect: +20% weapon damage as poison
+  - Rating: 10
+  - Rarity: 2/10
+  - Gold Cost: 10
+
+- **Numbing Poison**
+  - Effect: -25% movement tiles
+  - Rating: 13
+  - Rarity: 3/10
+  - Gold Cost: 15
+
+- **Sickening Poison**
+  - Effect: 50% weapon damage applied over 4 turns (as a DoT)
+  - Rating: 20
+  - Rarity: 5/10
+  - Gold Cost: 20
+
+- **Vile Poison**
+  - Effect: -10% Attack Power next turn, 3% chance to fail to cast spells
+  - Rating: 24
+  - Rarity: 6/10
+  - Gold Cost: 40
+ 
+- **Advanced Poison**
+  - Effect: +20% weapon damage as poison (higher rating)
+  - Rating: 30
+  - Rarity: 3/10
+  - Gold Cost: 60
+
+- **Killer Poison**
+  - Effect: +20% weapon damage as poison (very high rating)
+  - Rating: 55
+  - Rarity: 9/10
+  - Gold Cost: 250
 
 # WIP
 
