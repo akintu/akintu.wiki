@@ -112,79 +112,32 @@ All potions in the category weigh 0.5 lbs.
 
 These potions do not share a cooldown with any other potions.  Their purpose is to remove a harmful effect (typically caused by an enemy.) They are not usually very expensive but weigh a bit more than healing and mana potions.  They are also usually specific to a particular ailment and while not individually expensive, it can become costly to always have your own personal pharmacy on hand.
 
-All potions in this category weigh 0.7 lbs.
+All potions in this category weigh 2.0 lbs. (thick glass?)
 
-- **Basic Antidote**
-  - Effect: Remove a single poison effect of poison rank 15 or lower.
+- **Antidote**
+  - Effect: Remove a single poison effect of poison.
   - Item Level: 1
-  - Rarity: Common (1 of 10)
-  - Gold Cost: 10
-
-- **Lesser Antidote**
-  - Effect: Remove a single poison effect of poison rank 25 or lower.
-  - Item Level: 3
-  - Rarity: Common (1 of 10)
+  - Rarity: Common (2 of 10)
   - Gold Cost: 20
 
-- **Moderate Antidote**
-  - Effect: Remove a single poison effect of poison rank 35 or lower.
-  - Item Level: 6
-  - Rarity: Common (1 of 10)
-  - Gold Cost: 35
-
-- **Greater Antidote**
-  - Effect: Remove a single poison effect of poison rank 45 or lower.
-  - Item Level: 10
-  - Rarity: Common (1 of 10)
-  - Gold Cost: 55
-
-- **Superior Antidote**
-  - Effect: Remove a single poison effect of poison rank 60 or lower.
-  - Item Level: 15
-  - Rarity: Common (1 of 10)
-  - Gold Cost: 85
-
-- **Grand Antidote**
-  - Effect: Remove a single poison effect of poison rank 80 or lower.  25% chance of removing an effect above rank 80.
-  - Item Level: 20
-  - Rarity: Common (1 of 10)
-  - Gold Cost: 130
-
-- **Lesser Thawing Potion**
-  - Effect: Remove a single cold-based effect with 40% certainty.
+- **Thawing Potion**
+  - Effect: Remove a single cold-based effect.
   - Item Level: 1
   - Rarity: Rare (6 of 10)
-  - Shop Rarity: Common (1 of 10)
-  - Gold Cost: 15
+  - Gold Cost: 30
 
-- **Greater Thawing Potion**
-  - Effect: Remove a single cold-based effect with 80% certainty.
-  - Item Level: 5
-  - Rarity: Rare (7 of 10)
-  - Shop Rarity: Common (2 of 10)
-  - Gold Cost: 80
-
-- **Lesser Quenching Potion**
-  - Effect: Remove a single fire-based effect (not a DoT) with 40% certainty.
+- **Quenching Potion**
+  - Effect: Remove a single fire-based effect (not a DoT.)
   - Item Level: 1
-  - Rarity: Ultra-Rare (10 of 10)
-  - Shop Rarity: Common (2 of 10)
-  - Gold Cost: 20
-
-- **Greater Quenching Potion**
-  - Effect: Remove a single fire-based effect (not a DoT) with 80% certainty.
-  - Item Level: 5
-  - Rarity: Ultra-Rare (10 of 10)
-  - Shop Rarity: Uncommon (3 of 10)
-  - Gold Cost: 90
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 30
 
 - **Neutralizing Potion**
-  - Effect: Remove a single electric-based effect (not a DoT) with 100% certainty.
+  - Effect: Remove a single electric-based effect (not a DoT.)
   - Additional Effect: Lower maximum AP by 1 for the rest of the battle (stacks indefinitely.)
   - Item Level: 5
-  - Rarity: Ultra-Rare (10 of 10)
-  - Shop Rarity: Uncommon (3 of 10)
-  - Gold Cost: 70
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 25
 
 ## Buffing Potions
 
