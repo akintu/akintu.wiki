@@ -10,6 +10,8 @@ Potions may be used in combat at a cost of 7AP per potion.  Some potions trigger
 
 All potions in the category weigh 0.5 lbs.
 
+### Healing Potions
+
 - **Basic Healing Potion**
   - Effect: Heals 3-10 points of health
   - Limit: 1x per turn
@@ -51,6 +53,8 @@ All potions in the category weigh 0.5 lbs.
   - Item Level: 20
   - Rarity: Rare (7 of 10)
   - Gold Cost: 2,100
+
+### Mana Potions
 
 - **Basic Mana Potion**
   - Effect: Recovers 5-8 Mana
