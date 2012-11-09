@@ -297,6 +297,13 @@ Scrolls are used out of combat, only.
   - Rarity: 8/10
   - Gold Cost: 400
 
+# Other
+
+- **Magic Rope**
+  - Effect: Hmm... now what could I do with this? ;)
+  - Rarity: 10/10
+  - Gold Cost: 1 (cannot be purchased)
+
 # Any things I missed?
 
   
