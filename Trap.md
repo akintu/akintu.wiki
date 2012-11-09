@@ -53,7 +53,7 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Rarity: Rare
 
 - **Quicksand**: 
-  - Effect: Stuck!  Every attempt to move rolls against your [[trap evade]] to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.  A [[magic rope]] might come in handy here...
+  - Effect: Stuck!  Every attempt to move rolls against your [[trap evade]] to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.  A magic rope might come in handy here...
   - Trap Rating: N/A (and cannot be disarmed)
   - Rarity: Rare (only found in outdoor areas.)
 
