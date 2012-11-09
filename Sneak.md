@@ -4,7 +4,7 @@ Sneak is used to avoid detection by monsters while stealthing or made invisible.
 
 ## Heavier Armor
 
-If you use armor heavier than your tolerance while stealthed/invisible your sneak is reduced by 10 for each grade of armor beyond your tolerance.
+Heavier armor has a listed amount that it penalizes your sneak.
 
 ## Note
 Sneak is sometimes referred to throughout this document as +stealth or +stealth rating.  If you notice that, let me know and I'll correct it.  
