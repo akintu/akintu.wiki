@@ -59,7 +59,7 @@ Sorcerers select four spells from the common schools of magic on character creat
 
 - **Guardian of Safety** (Active)
   - Cost: 12 AP
-  - Effect: Summon; Summon a Fair Dagger to attack your foes with melee attacks.  View the [[Fair Dagger]] page for more details on its characteristics.  Fair Daggers are weak, but barely harm the Sorcerer on death.  This guardian is commonly used to replace stronger guardians on the verge of death to avoid the HP death penalty.
+  - Effect: Summon; Summon a Fair Dagger to attack your foes with melee attacks.  View the [[Vampiric Dagger]] page for more details on its characteristics.  Fair Daggers are weak, but barely harm the Sorcerer on death.  This guardian is commonly used to replace stronger guardians on the verge of death to avoid the HP death penalty.
   - Cooldown: 4 Turns
   - On death: -1 HP to Sorcerer
   - Duration: Entire battle
