@@ -8,8 +8,8 @@ colton.myers@gmail.com
 
 Kyle Rich  
 801-215-9539  
-yutakafrog@gmail.com
-5308 S 900 E #24
+yutakafrog@gmail.com  
+5308 S 900 E #24  
 Murray, UT  84117
 
 Devin Ekins  
