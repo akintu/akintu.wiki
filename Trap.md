@@ -62,6 +62,10 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Trap Rating: Very High
   - Rarity: Rare
 
+- **Cursed ground**:
+  - Effect: Randomly applies one [curse](Curses).
+  - Trap Rating: Very High
+  - Rarity: Rare
 
 ***
 
