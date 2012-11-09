@@ -69,3 +69,5 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
 I assume "can be partially resisted" is okay to be removed as player elemental resistances cannot pass 80% so they won't be immune, but they won't resist it at all if they don't have that kind of resistance.  
 
 That said, should the physical damage ignore armor's damage resistance?
+
+Oh, and trap evade is composed by Dexterity and Cunning, so I think it fits the role you were thinking of for Dart Traps, but we'll roll it five times instead of one.
