@@ -94,20 +94,6 @@ All potions in the category weigh 0.5 lbs.
   - Rarity: Ultra-Rare (10 of 10)
   - Gold Cost: 18,500
 
-- **Lesser Clotting Potion**
-  - Effect: Removes all bleeding effects, Restores 5-10 HP
-  - Limit: 1x per turn
-  - Item Level: 2
-  - Rarity: Uncommon (4 of 10)
-  - Gold Cost: 80
-
-- **Greater Clotting Potion**
-  - Effect: Removes all bleeding effects, Restores 20-50 HP
-  - Limit: 1x per turn
-  - Item Level: 14
-  - Rarity: Very Rare (9 of 10)
-  - Gold Cost: 1,000
-
 ## Status Recovery Potions
 
 These potions do not share a cooldown with any other potions.  Their purpose is to remove a harmful effect (typically caused by an enemy.) They are not usually very expensive but weigh a bit more than healing and mana potions.  They are also usually specific to a particular ailment and while not individually expensive, it can become costly to always have your own personal pharmacy on hand.
@@ -139,11 +125,109 @@ All potions in this category weigh 2.0 lbs. (thick glass?)
   - Rarity: Rare (6 of 10)
   - Gold Cost: 25
 
+- **Clotting Potion**
+  - Effect: Removes all bleeding effects
+  - Limit: 1x per turn
+  - Item Level: 5
+  - Rarity: Very Rare (9 of 10)
+  - Gold Cost: 700
+
 ## Buffing Potions
 
-These potions are used to grant beneficial effects in combat.  They share a cooldown separate from healing/mana potions but it has the same duration of 1 buffing potion each turn.  Buffing potions are somewhat expensive, but definitely more rare than healing or mana potions.  
+These potions are used to grant beneficial effects in combat.  They share a cooldown separate from healing/mana potions but it has the same duration of 1 buffing potion each turn.  Buffing potions are somewhat expensive, but definitely more rare than healing or mana potions.  Buffing potions last 8 Turns unless otherwise stated.
 
 All buffing potions weigh 1.0 pound.
+
+- **Rock Potion**
+  - Effect: Grant +10% DR (does not stack with other "stone" effects.)
+  - Item Level: 5
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 120
+
+- **Prismatic Potion**
+  - Effect: Grant +10% Cold, Fire, and Electric Resistance.
+  - Item Level: 5
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 150
+
+- **Vaccine**
+  - Effect: Raise poison tolerance by 10.
+  - Secondary Effect: Inflict 1-8 poison damage to yourself.
+  - Duration: Battle
+  - Item Level: 5
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 100
+
+- **Spirit Potion**
+  - Effect: Grants +20% Shadow Resistance, and +5% Arcane Resistance
+  - Item Level: 8
+  - Rarity: Very Rare (8 of 10)
+  - Gold Cost: 250
+
+- **Chrono-Beverage**
+  - Effect: Restores 10 AP (after deducting 7 for drinking it.  Cannot exceed maximum)
+  - Item Level: 15
+  - Rarity: Ultra-Rare (10 of 10)
+  - Gold Cost: 400
+
+- **Protein Powder**
+  - Effect: +14 Might
+  - Item Level: 8
+  - Rarity: Uncommon (4 of 10)
+  - Gold Cost: 200
+
+- **Reflex Potion**
+  - Effect: +8 Dodge
+  - Item Level: 8
+  - Rarity: Uncommon (4 of 10)
+  - Gold Cost: 200
+
+- **Lucky Potion**
+  - Effect: +8% Critical chance, +20% Critical Magnitude
+  - Item Level: 5
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 300
+
+- **Witch's Brew**
+  - Effect: +10 Spellpower
+  - Item Level: 5
+  - Rarity: Rare (6 of 10)
+  - Gold Cost: 375
+
+- **Haste Potion**
+  - Effect: +1 Movement Tile per move
+  - Item Level: 15
+  - Rarity: Ultra-Rare (10 of 10)
+  - Gold Cost: 1,300
+
+### Effusions
+
+Effusions are buffing potions that increase elemental damage of any kind (weapon property, spell, special ability etc.)  They all last 8 Turns and, like all buffing potions, two effusions of the same type do not stack.  Effusions all have an item level of 10 and a rarity of 7/10.  They all cost 300 gold unless otherwise stated.
+
+- **Fire Effusion**
+  - Effect: +20% Fire damage
+
+- **Ice Effusion**
+  - Effect: +20% Cold damage
+
+- **Volt Effusion**
+  - Effect: +20% Electric damage
+
+- **Strange Effusion**
+  - Effect: +20% Poison damage
+
+- **Evil Effusion**
+  - Effect: +20% Shadow damage
+
+- **Holy Effusion**
+  - Effect: +20% Divine damage
+  - Gold Cost: 500
+
+- **Mystic Effusion**
+  - Effect: +30% Arcane damage
+  - Gold Cost: 500
+
+
 
 # WIP
 
