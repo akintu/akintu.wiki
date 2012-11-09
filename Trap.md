@@ -6,18 +6,66 @@ Traps are hidden objects that either deal damage, or give a timed debuff (or bot
 
 Traps, when encountered by players in the overworld, are hidden objects. Like all hidden objects, they have a difficulty to detect rating that must be matched by a player's [[Awareness]] attribute to be detected.  
 
-Traps also have a trap rating which determines how hard they are to [[Trap Evade]].  
+Traps also have a trap rating which determines how hard they are to [[Trap Evade]].  The trap rating is also used to determine how tough they are to disarm.
 
 Finally, traps have their actual effect (such as fire damage dealt, or poison debuff coupled with poison rating.)  Note that if a trap deals a poisonous damage or effect, it still needs to overcome the target's [[poison tolerance]].
 
 ## Overworld Trap Types
 
-* Bear trap: Flat damage
-* Snake pit: Flat damage, automatic application of poison, spawns a snake
-* Trap door: Only appears in dungeons.  Transports player to next lower dungeon level and deals flat damage from the fall.  Inflicts some kind of condition that slows movement due to injured leg on landing?
-* Dart trap: Five darts are launched at player (instantaneously).  Each one can be dodged based on a roll using cunning and dexterity stats to dodge.  If all 5 hit (low dex / cunning), total damage dealt more than bear trap.  If you have good dex / cunning though, much less threatening than bear trap.  Maybe each dart also (has a chance to?) apply poison.
-* Fire trap: Fire damage, can be partially resisted.
-* Ice trap: Resistable ice damage, resistable speed reduction debuff.
-* Lightning trap: Resistable electric damage, irresistable vision range debuff.
-* Quicksand: Stuck!  Every attempt to move rolls against your cunning and dexterity to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.
-* Mana siphon: All mana gone.  Sucks to be a wizard-secondary that engages in combat before regenerating at least some mana!
+- **Bear trap**
+  - Effect: Physical damage (Moderate)
+  - Trap Rating: Low
+  - Rarity: Common
+
+- **Snake pit**: 
+  - Effect: Physical damage, additional damage if wearing armor (the heavier the worse it is), automatic application of poison debuff from list with a very high poison rating, spawns a [[snake]] or [[fire snake]].
+  - Possible Poisons: (Immune Weakening: Reduced Poison Resistance & Poison Tolerance), (Lethargic: Lowered Dodge and Critical Hit Chance), (Hallucinogenic: Lowered Accuracy, Dodge, Awareness, % chance to fail spells), (Paralytic: Lowered max AP, Dodge, Accuracy, Might, Movement Tiles), (Fatal: Massive DoT upon exertion from entering combat).
+  - Trap Rating: Medium
+  - Rarity: Uncommon
+
+- **Trap door**: 
+  - Effect: Only appears in dungeons.  Transports player to next lower dungeon level and deals flat damage from the fall. Characters with heavier armor take more damage than those with lighter armor on.  Lowers maximum AP by 2 due to injured leg(s).
+  - Trap Rating: Low
+  - Rarity: Uncommon
+
+- **Dart trap (Standard)**: 
+  - Effect: Five darts are launched at player (instantaneously).  Each one can be dodged based on a roll using cunning and dexterity stats to dodge.  If all 5 hit (low dex / cunning), total damage dealt more than bear trap.  If you have good dex / cunning though, much less threatening than bear trap.  Maybe each dart also (has a chance to?) apply poison.
+  - Trap Rating: N\A to avoid, High to disarm
+  - Rarity: Common
+
+- **Dart trap (Poisonous)**:
+  - Effect: Same as standard dart trap but each dart has a chance to apply a poison from the *snake pit* list (each dart carries the same poison.)
+  - Trap Rating: N\A to avoid, High to disarm
+  - Rarity: Rare
+
+- **Fire trap**: 
+  - Effect: Fire damage
+  - Trap Rating: Medium
+  - Rarity: Uncommon
+
+- **Ice trap**:
+  - Effect: Ice damage, Applies -1 movement tiles per movement if ice resist is less than 40% (and the trap isn't avoided.)
+  - Trap Rating: High
+  - Rarity: Rare
+
+- **Lightning trap**: 
+  - Effect: Electric damage, also applies a penalty to overworld vision and Awareness that cannot be avoided even if the trap is.
+  - Trap Rating: Medium (but cannot avoid flash unless disarmed)
+  - Rarity: Rare
+
+- **Quicksand**: 
+  - Effect: Stuck!  Every attempt to move rolls against your cunning and dexterity to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.  A [[magic rope]] might come in handy here...
+  - Trap Rating: N/A (and cannot be disarmed)
+  - Rarity: Rare (only found in outdoor areas.)
+
+- **Mana siphon**:
+  - Effect: All mana depleted.  *Sucks to be a wizard-secondary that engages in combat before regenerating at least some mana!*
+  - Trap Rating: Very High
+  - Rarity: Rare
+
+
+***
+
+I assume "can be partially resisted" is okay to be removed as player elemental resistances cannot pass 80% so they won't be immune, but they won't resist it at all if they don't have that kind of resistance.  
+
+That said, should the physical damage ignore armor's damage resistance?
