@@ -223,66 +223,31 @@ Gold Value: 50 gold
 
 # Cloth Armors/Robes
 
-There are Ninja "robes" and Wizard "robes" with slightly different stats and very different bonus tendencies.
+There is standard cloth gear that benefits Wizards (and Thieves) as well as a couple pieces of gear aimed more toward Ninja.  There is no class restriction on who can wear what though.
 
-### Gi
+Gi's have thicker cloth than Wizard robes and thus have the potential for a small amount of DR (and start with 1%).  Headbands aid in stealth by keeping sweat from dripping to the ground, no longer leaving a trail for enemies to detect (and a tiny bit of sound for those monsters with exceptional hearing!)
+
+### Gi (Chest)
 - DR: 1%
 - DR Gradient: +1% (9 pts.) 
 - Dodge Mod: +2
-- Weight: 3 lbs
-- Bonus Tendencies: Thief (400%), Elemental Resist (100%)
-- Bonus Mod: +3
-- Stealth Mod: +3
+- Weight: 4 lbs
+- Bonus Tendencies: Thief (400%), Might (100%), Elemental Resist (100%)
+- Bonus Mod: +4
+- Stealth Mod: +1
 - Gold Value: 50 gold
 
 ### Headband
 - DR: 0%
-- DR Gradient: +1% (15 pts.)
-- Dodge Mod: +1
+- DR Gradient: 0%
+- Dodge Mod: +0
 - Weight: 0 lbs
-- Bonus Tendencies: Thief (400%), Max HP (50%)
-- Bonus Mod: +5
-- Stealth Mod: +0
+- Bonus Tendencies: Thief (400%), Dodge (100%), Magic Resistance (50%), Max HP (50%)
+- Bonus Mod: +3
+- Stealth Mod: +5
 Gold Value: 10 gold
 
-### Ninja Pants
-- DR: 1%
-- DR Gradient: +1% (10 pts.)
-- Dodge Mod: +1
-- Weight: 2 lbs.
-- Bonus Tendencies: Thief (400%), Dodge (200%), AP (100%)
-- Bonus Mod: +1
-- Stealth Mod: +3
-Gold Value: 40 gold
-
-### Ninja Shoes
-- DR: 0%
-- DR Gradient: +1% (15 pts.)
-- Dodge Mod: +2
-- Weight: 1 lb.
-- Bonus Tendencies: Thief (500%), Elemental Resist (150%), Dodge (50%)
-- Bonus Mod: +4
-- Stealth Mod: +4
-Gold Value: 35 gold
-
-### Ninja Bracer
-- DR: 1%
-- DR Gradient: +1% (13 pts.)
-- Dodge Mod: +0
-- Weight: 2 lbs.
-- Bonus Tendencies: Thief (500%), Accuracy (50%), AP (50%)
-- Bonus Mod: +4
-- Stealth Mod: +0
-Gold Value: 50 gold
-
-### (Summary: Martial Arts Gear)
-- DR: 3%
-- Dodge Mod: +6
-- Weight: 8 lbs.
-- Stealth Mod: +10
-- Gold Value: 205
-
-### Robes
+### Robes (Chest)
 - DR: 0%
 - DR Gradient: N\A
 - Dodge Mod: +0
@@ -307,37 +272,30 @@ Gold Value: 10 gold
 - DR Gradient: N\A
 - Dodge Mod: +0
 - Weight: 1 lb.
-- Bonus Tendencies: Wizard (500%), Elemental Casting Bonus (125%), AP (100%)
-- Bonus Mod: +6
-- Stealth Mod: +0
+- Bonus Tendencies: Wizard (500%), Thief (400%), Elemental Casting Bonus (125%), AP (100%) , Dodge (100%)
+- Bonus Mod: +5
+- Stealth Mod: +2
 Gold Value: 10 gold
 
-### Common Shoes
+### Cloth Shoes
+- DR: 0%
+- DR Gradient: N\A
+- Dodge Mod: +2
+- Weight: 1 lb.
+- Bonus Tendencies: Wizard (500%), Thief (500%), Elemental Resist (150%), Dodge (50%)
+- Bonus Mod: +3
+- Stealth Mod: +4
+Gold Value: 10 gold
+
+### Cloth Bracer
 - DR: 0%
 - DR Gradient: N\A
 - Dodge Mod: +0
 - Weight: 1 lb.
-- Bonus Tendencies: Wizard (600%), Elemental Resist (150%), Dodge (50%)
+- Bonus Tendencies: Wizard (500%), Thief (500%), Elemental Casting (200%), Accuracy (50%), AP (50%)
 - Bonus Mod: +6
 - Stealth Mod: +0
 Gold Value: 10 gold
-
-### Wizard's Bracer
-- DR: 0%
-- DR Gradient: N\A
-- Dodge Mod: +0
-- Weight: 1 lb.
-- Bonus Tendencies: Wizard (500%), Elemental Casting (200%)
-- Bonus Mod: +6
-- Stealth Mod: +0
-Gold Value: 10 gold
-
-### (Summary: Cloth)
-- DR: 0%
-- Dodge Mod: +0
-- Weight: 6 lbs.
-- Stealth Mod: +0
-- Gold Value: 50
 
 # Shields
 
