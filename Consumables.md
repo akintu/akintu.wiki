@@ -284,7 +284,7 @@ Poisons are applied to a weapon to add a possible chance to deal more damage, or
   - Rarity: 9/10
   - Gold Cost: 250
 
-## Scrolls
+# Scrolls
 Scrolls are used out of combat, only.
 
 - **Scroll of Identify**
