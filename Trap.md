@@ -4,7 +4,7 @@ Traps are hidden objects that either deal damage, or give a timed debuff (or bot
 
 ## Properties of Traps
 
-Traps, when encountered by players in the overworld, are hidden objects. Like all hidden objects, they have a difficulty to detect rating that must be matched by a player's [[Awareness]] attribute to be detected.  
+Traps, when encountered by players in the overworld, are hidden objects. Like all hidden objects, they have a difficulty to detect rating that must be matched by a player's [[Awareness]] attribute to be detected.  How difficult a trap (or any object) is to detect is completely dependent on a random factor and the general level of the dungeon/area it is located in. 
 
 Traps also have a trap rating which determines how hard they are to [[Trap Evade]].  The trap rating is also used to determine how tough they are to disarm.
 
