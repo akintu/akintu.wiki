@@ -34,5 +34,14 @@
   - Partial: No effect (rolled each turn)
   - *Why should I choose this spell?*  Icy Mist gives you a way to deal damage over a large area over a long period of time.  It will require you to set aside 4 AP each turn after the first to maintain its effect, but will otherwise last as long as you'd like at no additional mana cost.  If all enemies move out of the affected area, it will lose its value unless you can get them back in that area.  The spell is impacted by partial resistance but every turn requires a new roll; an enemy that resists one turn will still have to roll for the next turn.  If your foes resist cold damage by 50% or more you will want to lower that resistance before casting this spell.
 
+- **Exude Darkness** (Bane)
+  - Cost: 25 MP & 9 AP
+  - Effect: AoE/DoT; Blast all enemies within 1 tile (melee) range of you with 10-30 Shadow Damage + 3 per 10 spellpower.  Afterward, at the start of your turns deal 4-8 shadow damage to all foes in melee range, and 4-8 damage to yourself.  You do not get a magic resistance roll against damage dealt to yourself.
+  - Cooldown: 4 Turns
+  - Duration (DoT/AoE): 3 Turns
+  - Partial: -50% Damage
+  - Critical: +20% damage (initial and DoT, but not to yourself)
+  - *Why should I choose this spell?*  Exude Darkness deals a moderately large amount of shadow damage to a group surrounding you.  While not the most effective spell against individual targets, it is great for dealing with a horde of small enemies that surround you.  It will continue to damage foes each turn after the first blast but will harm you as well.  While a somewhat risky spell to cast due to self-injury, it should handle groups of weaker foes with lower magical resistance fairly well.
+
 
 
