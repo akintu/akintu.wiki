@@ -43,5 +43,14 @@
   - Critical: +20% damage (initial and DoT, but not to yourself)
   - *Why should I choose this spell?*  Exude Darkness deals a moderately large amount of shadow damage to a group surrounding you.  While not the most effective spell against individual targets, it is great for dealing with a horde of small enemies that surround you.  It will continue to damage foes each turn after the first blast but will harm you as well.  While a somewhat risky spell to cast due to self-injury, it should handle groups of weaker foes with lower magical resistance fairly well.
 
+- **Light of the Living** (Natural)
+  - Cost: 10 MP & 6 AP
+  - Effect: Debuff; Shine a light painful for undead creatures to bear.  Makes the target undead take an additional 25% damage from Divine spells and lowers physical DR by 15%.  If the spell is critically cast, it will also lower attack power by 10%. If the target is not undead, this spell has no effect.
+  - Cooldown: None
+  - Duration: 3 Turns + 1 per 15 spellpower
+  - Range: 7
+  - Critical: Applies the 10% Attack power reduction as well.
+  - *Why should I choose this spell?*  Light of the Living weakens undead targets, making them vulnerable to physical attacks as well as any Divine damage you might have access to.  If you have physical attacks, you can easily follow up with them after casting this spell due to its low AP cost.  Because undead enemies are fairly common, this spell will not go unused.
+
 
 
