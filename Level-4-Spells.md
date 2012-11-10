@@ -69,5 +69,15 @@
   - Cooldown: 1 Turn
   - *Why should I choose this spell?* Dump Mana is a good spell for reducing the effectiveness of enemy casters.  If a spellcasting monster is without mana, it will no longer be able to cast spells.  It will then have to resort to presumably weaker physical attacks.
 
+- **Dazzling Lights** (Illusion)
+  - Cost: 20 MP & 12 AP
+  - Effect: AoE Debuff; Release a dazzling array of lights in a cone shape in the direction you choose.  Monsters with eyes become dazzled, having various effects dependent on their size and level.  Huge creatures are never affected.  Large creatures are briefly distracted, losing 5 Accuracy for their next turn.  Medium and small creatures two levels or lower than you are stunned for 1-2 Turns (20/80% chance).  Other levels of medium creatures have an 80% chance to be very distracted, losing 5 Accuracy for a long time.  Other levels of small creatures have an 80% chance to be obsessed with the lights, causing them to lose 10 dodge and 10 accuracy for a shorter time.  All creatures without eyes are immune.
+  - Duration (Stun): 1-2 Turns
+  - Duration (Large Distraction): Next turn only
+  - Duration (Medium Distraction): 4 Turns + 1 per 20 spellpower
+  - Duration (Obsession): 2 Turns + 1 per 20 spellpower
+  - Cooldown: 3 Turns
+  - Range: 2 (Cone from caster)
+  - *Why should I choose this spell?*  Dazzling Lights can keep a tight grouping of nearby creatures disabled with a high probability, as long as they have eyes.  The MP cost is reasonable to control a potentially large number of creatures, but the short range means you must be very close to reach them.
 
 
