@@ -97,6 +97,10 @@ The schools of magic (and who can use them) are as follows:
 - **Arcane Missile Barrage** (Mystic)
 - **Shock Infusion** (Primal)
 - **Icy Mist** (Primal)
+- **Exude Darkness** (Bane)
+- **Light of the Living** (Natural)
+- **Spiritual Beam** (Natural)
+- **Dump Mana** (Mental)
 
 # Discussion
 
