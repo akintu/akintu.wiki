@@ -52,5 +52,22 @@
   - Critical: Applies the 10% Attack power reduction as well.
   - *Why should I choose this spell?*  Light of the Living weakens undead targets, making them vulnerable to physical attacks as well as any Divine damage you might have access to.  If you have physical attacks, you can easily follow up with them after casting this spell due to its low AP cost.  Because undead enemies are fairly common, this spell will not go unused.
 
+- **Spiritual Beam** (Natural)
+  - Cost: 12 MP & 3 AP
+  - Effect: Damage; Fire a beam of righteous energy in a straight line toward your target.  If unblocked by terrain, it will hit the first enemy it encounters dealing 6-9 + 3 per 10 spellpower Divine Damage.
+  - Cooldown: None
+  - Range: 6
+  - Critical: +8 Damage
+  - *Why should I choose this spell?* Spiritual Beam has a very low AP cost and can be cast many times in a single turn.  If some of those hits are criticals, this spell will deal large amounts of damage in a turn.  It can only hit one target at a time, unlike Lightning bolt, but does not suffer reduced damage from partial resists either.
+
+- **Dump Mana** (Mental)
+  - Cost: 7 MP & 10 AP
+  - Effect: Mana Reduction; Destroy 20-40 + 4 per 10 spellpower MP from a target enemy (if they possess mana.)
+  - Range: 6
+  - Critical: Destroy an additional 10 Mana
+  - Partial: 50% reduction in destroyed MP
+  - Cooldown: 1 Turn
+  - *Why should I choose this spell?* Dump Mana is a good spell for reducing the effectiveness of enemy casters.  If a spellcasting monster is without mana, it will no longer be able to cast spells.  It will then have to resort to presumably weaker physical attacks.
+
 
 
