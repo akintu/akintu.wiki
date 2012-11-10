@@ -42,6 +42,8 @@ Welcome to the akintu wiki!
 
 ## Combat Mechanics
 
+[[Cooldown]]
+
 [[Dodge]]
 
 [[Dual Wielding]]
