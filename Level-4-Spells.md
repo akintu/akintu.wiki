@@ -45,7 +45,7 @@
 
 - **Light of the Living** (Natural)
   - Cost: 10 MP & 6 AP
-  - Effect: Debuff; Shine a light painful for undead creatures to bear.  Makes the target undead take an additional 25% damage from Divine spells and lowers physical DR by 15%.  If the spell is critically cast, it will also lower attack power by 10%. If the target is not undead, this spell has no effect.
+  - Effect: Debuff; Shine a light painful for undead creatures to bear.  Makes the target undead take an additional 25% damage from Divine damage and lowers physical DR by 15%.  If the spell is critically cast, it will also lower attack power by 10%. If the target is not undead, this spell has no effect.
   - Cooldown: None
   - Duration: 3 Turns + 1 per 15 spellpower
   - Range: 7
