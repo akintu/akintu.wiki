@@ -91,7 +91,7 @@ The schools of magic (and who can use them) are as follows:
 - **Periphery** (Illusion)
 - **Lesser Spellhunger Weapon** (Enchantment)
 
-## [[Level 4 Spells]] -- Incomplete
+## [[Level 4 Spells]]
 
 - **Runic Circle of Defiance** (Mystic)
 - **Arcane Missile Barrage** (Mystic)
@@ -101,6 +101,7 @@ The schools of magic (and who can use them) are as follows:
 - **Light of the Living** (Natural)
 - **Spiritual Beam** (Natural)
 - **Dump Mana** (Mental)
+- **Dazzling Lights** (Illusion)
 
 # Discussion
 
