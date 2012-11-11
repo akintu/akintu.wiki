@@ -14,7 +14,7 @@ Each class still selects one passive ability, renamed: "Trait" per levelup.  A c
   - Rank III: Level 6
   - Rank IV: Level 8
 
-However, every trait is available for selection at level 2.  Every base class will have 9 traits total.  So hybrid classes will be choosing from 20 traits total, doubled classes will be choosing from among 10 traits total.  The term **"Core Passives"** will be reserved for core class passives that are not selected.  **"Unique Passives"** will be reserved for combination passives.
+However, every trait is available for selection at level 2.  Every base class will have 9 traits total.  So hybrid classes will be choosing from 18 traits total, doubled classes will be choosing from among 9 traits total.  The term **"Core Passives"** will be reserved for core class passives that are not selected.  **"Unique Passives"** will be reserved for combination passives.
 
 Classes will have active **"Core Abilities"** that are given upon levelup still.  There will be fewer of them than I had originally planned, however.  **"Skills"** will be the reserved term for abilities selected on levelup.  Fighters, Rangers, and Thieves will have 15 skills each to choose from but they are unlocked at different levels.  Wizards will have 8 skills to choose from their pool.  
 
