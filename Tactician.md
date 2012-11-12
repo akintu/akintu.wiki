@@ -39,7 +39,7 @@ Tacticians are rare practitioners of combat strategy.  While most Tacticians are
 
 # Abilities/Spells
 
-Tacticians start with the spell *Suggest: Laziness* (See: [[Level 1 Spells]]) and one other spell of their choice from the Natural, Primal, Illusion, and Mystic schools.  They learn one spell each following level of their choice from those four schools and Mental.
+Tacticians start with the spell *Stutter*.  They learn one spell each following level of their choice from those four schools and Mental.
 
 Tacticians learn an active ability of their choice from the Ranger and Wizard skill sets every third level as well as a passive ability from the same each level.  
 
