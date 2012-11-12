@@ -4,7 +4,7 @@ Tier 1 spells are learned between levels 1 and 4.  Each spellcasting class has i
 
 As with every tier, once you levelup past the maximum level for this tier (level 4 in this case) you are unable to learn additional spells from this tier.
 
-## List of Tier 1 Spells (WIP)
+## List of Tier 1 Spells
 
 - **Arcane Dart** (Mystical)
   - Cost: 2 MP & 5 AP
@@ -120,5 +120,3 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Duration: 3 Turns + 1 per 10 spellpower cap 40.
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP and AP than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
-
-# Not in this Tier...
