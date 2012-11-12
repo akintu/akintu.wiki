@@ -107,7 +107,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Duration: 1 Turn (does not stack)
   - *Why should I choose this spell?*  Blurry grants a modest bonus to your dodge but does so with very little AP cost.  This allows you to prepare for an anticipated attack the coming turn without taking away from your other activities.  That doesn't mean that Blurry should be used constantly -- because it only lasts the coming turn, it should be used when you think it is likely that a monster will target you with a physical attack.
 
-- **Lesser Weapon Enhance** (Enchantment)
+- **Weapon Enhance** (Enchantment)
   - Cost: 9 MP & 5 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy, +5% critical damage, +3% Armor Penetration, +1% Critical Chance.  (+3, +5%, +2%, +0.5% per 15 spellpower)
   - Duration: 3 Turns + 1 per 10 spellpower cap 40.
