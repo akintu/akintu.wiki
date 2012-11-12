@@ -36,7 +36,9 @@ Arcane Archers are wizards by profession and archers by necessity.  Many of the 
 
 # Abilities/Spells
 
-Arcane Archers do not have access to any exclusive schools of magic.  However, they are able to learn four spells of their choice on character creation and two spells per level afterward.  These can be chosen from the Mystic, Natural, Primal, or Illusion schools of magic.  
+Arcane Archers start the game with the spells: *Arcane Dart*, *Singe*, and *Flicker of Life*.
+
+Like all Wizard-primary classes, Arcane Archers select one spell every even level and two each odd level.  
 
 Arcane archers are primarily casters.  They only select one active ability every fourth level and gain few combination abilities.  They are able to select their abilities from the Ranger and Wizard sets.  Like all classes, they gain one passive ability per level. 
 
