@@ -32,6 +32,13 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 6 Tiles
   - *Why should I choose this spell?* Flicker of Life has the longest range of any healing spell, making it an ideal choice for a healer that wishes to stay out of the fray of combat.
 
+- **Stone Guard** (Natural)
+  - Cost: 15 MP & 9 AP
+  - Effect: Buff; Gives the target +10% DR and +10 Poison Tolerance. (+1% DR Bonus and +1 tolerance per 15 spellpower)
+  - Duration: 4 Turns + 1 per 20 spellpower cap 40.
+  - Range: 4 Tiles
+  - *Why should I choose this spell?* Stone Guard gives a good boost to DR.  It is very useful against enemies that have a natural poison on their attacks.
+
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
   - Effect: Damage; deal 2-9 fire damage + 25% per 5 spellpower.
@@ -47,6 +54,14 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
 
+- **Shock** (Primal)
+  - Cost: 13 MP & 7 AP
+  - Effect: Damage; Deals 15-22 + 7% per 5 spellpower electric damage to the target.
+  - Partial: 1/2 Damage
+  - Cooldown: 1x/Turn
+  - Range: 2 Tiles
+  - *Why should I choose this spell?* Shock deals a large amount of electric damage all at once.  It does have several issues though.  It has very poor range, it can be partially resisted, and it can only be cast once a turn.  All the same, it does have its uses for a non-melee wizard.  If an enemy closes the distance with you, on your turn you might Shock them for a large amount of damage before retreating.
+
 - **Suggest: Laziness** (Mental)
   - Cost: 5 MP & 5 AP
   - Effect: Debuff/CC; Has a **Occasional** chance to make the target favor attacking nearby allies instead of seeking out more distant ones.  Mindless foes are immune.
@@ -55,13 +70,29 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 12 Tiles
   - *Why should I choose this spell?* Suggest: Laziness allows you to encourage some enemies to fight your more durable allies instead of coming after the heavy hitters in the back.  While it isn't reliable if cast once, it has no cooldown and a low MP/AP cost.  It has tremendous range so you can ensure your enemy targets someone else from a safe distance.  This spell gains benefit if you are fighting enemies that include stronger and weaker units.  You can easily CC the weaker units with this suggestion and worry about actually running away from the higher level foe.
 
+- **Stutter** (Mental)
+  - Cost: 14 MP & 9 AP
+  - Effect: Debuff; Target has a 10% chance to fail when casting a spell and has -5 spellpower (-1 per 10 spellpower.)
+  - Range: 6 Tiles
+  - Duration: 5 Turns
+  - *Why should I choose this spell?* This is a good anti-caster spell but it has no use against non-spellcasting monsters.  While the percentage chance to fail is nice, the penalty to spellpower makes it easier to resist the 90% of the spells that still are cast.  Because this is a debuff, it benefits the entire party instead of one person that you might suspect will be the target of a magical attack.  Notice that this spell has no partial resistance -- this is good as many monsters that cast spells will have some magical resistance.
+
 - **Cloud Vision** (Bane)
-  - Cost: 9 MP & 10 AP
+  - Cost: 9 MP & 9 AP
   - Effect: Debuff; Causes the enemy to have a -5 (-1 per 15 spellpower) to their accuracy.  Ineffective against enemies with no eyes.  
   - Duration: 5 Turns +1 per 10 spellpower
   - Partial: 1/2 accuracy penalty
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Cloud Vision has a 100% chance of inflicting its status on enemies.  Its duration is not capped and will last a very long time.  Its mana cost is not too extreme, given this spell always affects enemies that do not magically resist its effects.
+
+- **Haunt** (Bane)
+  - Cost: 20 MP & 11 AP
+  - Effect: Damage & DoT; Deal 13-20 +5% per 5 spellpower shadow damage immediately.  The target also takes 2-8 +5% per 10 spellpower shadow damage for the next few turns.
+  - Duration: 3 Turns + 1 per 50 spellpower cap 50.
+  - Partial: DoT is ignored.
+  - Range: 5
+  - Cooldown: 2 Turns
+  - *Why should I choose this spell?*  Haunt deals a large amount of damage up front and a moderate amount over time.  The total damage could be as high as 44 at 0 spellpower.  However, Haunt does carry the drawback of a high mana cost, a significant AP cost and a cooldown.  Furthermore, the Damage over time can be ignored via a partial resist.
 
 - **Zone of Silence** (Illusion)
   - Cost: 20 MP & 6 AP
@@ -83,11 +114,11 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance is a fast enchant that grants several "physical" buffs, perfect for dealing with foes when elemental bonuses would not be as helpful.  Its mana and AP costs are lower than other Enchantment spells.
 
-# Not in this Tier...
-
 - **Lesser Flaming Weapon** (Enchantment)
   - Cost: 12 MP & 8 AP
-  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 20 spellpower bonus fire damage.  
-  - Duration: 2 Turns + 1 per 10 spellpower cap 30.
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 10 spellpower bonus fire damage.  
+  - Duration: 3 Turns + 1 per 10 spellpower cap 40.
   - Range: 3 Tiles
-  - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP, AP, and lasts fewer turns than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
+  - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP and AP than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
+
+# Not in this Tier...
