@@ -35,7 +35,7 @@ The first Spellswords existed to prove that you can be physically powerful witho
 
 # Abilities and Spells
 
-The Spellsword starts with the spells **Lesser Weapon Enhance** and **Lesser Flaming Weapon** and selects a third spell from the Mystical, Natural, Primal, or Illusion schools of magic.  He then learns one spell from any of those schools or the Enchantment school of magic each level.
+The Spellsword starts with the spell **Lesser Weapon Enhance**.  He then learns one spell from any of those schools or the Enchantment school of magic each level.
 
 The Spellsword selects an active ability every third level from the Wizard or Fighter skill sets.  He also chooses one passive ability each level.
 
