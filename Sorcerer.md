@@ -40,7 +40,11 @@ Sorcerers are the most elite and prestigious of Wizards.  They are the ones that
 
 # Abilities and Spells
 
-Sorcerers select four spells from the common schools of magic on character creation (Mystic, Illusion, Natural, and Primal) and select two spells from the same with every levelup.  Sorcerers gain one active ability of their choice from the Wizard skill set every fourth level, and a passive ability from the same each levelup.
+Sorcerers start the game with the spells: *Stone Guard*, *Chill*, and *Arcane Dart*.
+
+Like all Wizard-primary classes, Sorcerers select one spell every even level and two every odd levelup.
+
+Sorcerers gain one active ability of their choice from the Wizard skill set every fourth level, and a passive ability from the same each levelup.
 
 ## Combination Abilities
 
