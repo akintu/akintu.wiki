@@ -38,7 +38,9 @@ A long-lived Trickster is a thing of legend.  By their nature, Tricksters love t
 
 # Abilities and Spells
 
-Tricksters learn four spells of their choice from the common schools of magic (Illusion, Primal, Mystic, and Natural) on character creation and then select two spells on every levelup.  They choose an ability from the Wizard and Thief skill sets every fourth level, and a passive skill from the same sets every levelup.
+Tricksters start the game with the spells: *Arcane Dart*, *Arcane Warding*, and *Flicker of Life*.
+
+Tricksters, like all Wizard primaries, select one spell on even levels and two on odd levels.  They choose an ability from the Wizard and Thief skill sets every fourth level, and a passive skill from the same sets every levelup.
 
 ## Combination Abilities
 
