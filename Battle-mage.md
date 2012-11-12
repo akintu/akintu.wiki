@@ -39,7 +39,11 @@ Children in some militaristic nations that demonstrate magical potential are tak
 
 # Abilities/Spells
 
-Battlemages select four spells from the common schools (Mystic, Natural, Primal, and Illusion) upon character creation and two spells every level thereafter.  They choose an active ability from the Fighter or Wizard skill sets every fourth level and a passive ability from the same each level.
+## Starting Spells
+
+Battlemages start the game with the spells: *Shock*, *Singe*, and *Mystic Shield*.
+
+Like all primary Wizards, Battlemages select one spell on even levels and two on odd levels.  They choose an active ability from the Fighter or Wizard skill sets every fourth level and a passive ability from the same each level.
 
 ## Combination Abilities
 
