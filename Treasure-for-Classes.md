@@ -266,4 +266,5 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
   <td>NONE</td>
   <td>150%</td>
  </tr>
+</table>
 ## List of Types of Equipment by character class
