@@ -109,6 +109,16 @@ If something says "1H" it means that it is NOT doubled on a two-handed weapon.  
   - Effect: +1 Cunning
   - Categories: Thief Bonuses
 
+- Damage
+  - Weight: 35
+  - Cost: Varies
+  - Effect: Varies
+
+- Damage Reduction
+  - Weight: 35
+  - Cost: Varies
+  - Effect: Varies
+
 - Dexterity
   - Weight: 10
   - Cost: 3 IP
