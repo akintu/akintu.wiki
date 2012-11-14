@@ -1,0 +1,269 @@
+# Overview
+
+Treasure found in "Gilded Treasure Chests" will have gear aimed toward the character class of each player as they open it.  These pieces of equipment will not follow the normal tendencies for bonus stats.  They will still follow the same base weight and the equipment will still have the same bonus modifier in effect.  Certain types of equipment will spawn as well as certain buffs on those types.  This is split into two sections for that purpose.
+
+## List of Magical Properties on Equipment by character class
+
+### Fighter Primary Classes
+
+<table>
+ <tr>
+  <td>Bonus Property</td>
+  <th>Barbarian</th>
+  <th>Dragoon</th>
+  <th>Weapon Master</th>
+  <th>Spellsword</th>
+ </tr>
+ <tr>
+  <th>AP</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+ </tr>
+ <tr>
+  <th>All Accuracy</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Armor Penetration</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Awareness</th>
+  <td>NONE</td>
+  <td>25%</td>
+  <td>25%</td>
+  <td>NONE</td>
+ </tr>
+ <tr>
+  <th>Constitution</th>
+  <td>300%</td>
+  <td>150%</td>
+  <td>150%</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Carrying Capacity</th>
+  <td>25%</td>
+  <td>25%</td>
+  <td>25%</td>
+  <td>50%</td>
+ </tr>
+ <tr>
+  <th>Critical Hit Chance</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Critical Hit Magnitude</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Cunning</th>
+  <td>NONE</td>
+  <td>25%</td>
+  <td>100%</td>
+  <td>NONE</td>
+ </tr>
+ <tr>
+  <th>Damage</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Damage Reduction</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Dexterity</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Dodge</th>
+  <td>50%</td>
+  <td>50%</td>
+  <td>75%</td>
+  <td>50%</td>
+ </tr>
+ <tr>
+  <th>Any Elemental Enhancement</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Any Elemental Damage</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Any Elemental Resistance</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Health Maximum</th>
+  <td>300%</td>
+  <td>150%</td>
+  <td>150%</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Identification</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+ </tr>
+ <tr>
+  <th>Magic Resistance</th>
+  <td>75%</td>
+  <td>75%</td>
+  <td>75%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Mana Maximum</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>300%</td>
+ </tr>
+ <tr>
+  <th>Mana on Impact</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>300%</td>
+ </tr>
+ <tr>
+  <th>Melee Accuracy</th>
+  <td>150%</td>
+  <td>150%</td>
+  <td>150%</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Might</th>
+  <td>200%</td>
+  <td>200%</td>
+  <td>200%</td>
+  <td>200%</td>
+ </tr>
+ <tr>
+  <th>Movement Bonus</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Piety</th>
+  <td>25%</td>
+  <td>25%</td>
+  <td>25%</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Poison Tolerance</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Potion Effectiveness</th>
+  <td>150%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Ranged Accuracy</th>
+  <td>NONE</td>
+  <td>100%</td>
+  <td>50%</td>
+  <td>NONE</td>
+ </tr>
+ <tr>
+  <th>Regeneration: Health</th>
+  <td>150%</td>
+  <td>100%</td>
+  <td>150%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Regeneration: Mana</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Shopkeeper Bonus</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>Sorcery</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Spellpower</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>150%</td>
+ </tr>
+ <tr>
+  <th>Trap Avoidance</th>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>On Hit (Most)</th>
+  <td>150%</td>
+  <td>100%</td>
+  <td>150%</td>
+  <td>100%</td>
+ </tr>
+ <tr>
+  <th>On Hit: Mana Steal</th>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>NONE</td>
+  <td>150%</td>
+ </tr>
+## List of Types of Equipment by character class
