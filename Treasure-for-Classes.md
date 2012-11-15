@@ -532,7 +532,7 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
  </tr>
 </table>
 
-### Ranger Primary Classes
+### Thief Primary Classes
 
 <table>
  <tr>
