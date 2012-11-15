@@ -533,3 +533,16 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
 </table>
 
 ## List of Types of Equipment by character class
+
+<table>
+ <tr>
+  <td>Class</td>
+  <th>Armor Excluded</th>
+  <th>Weapons Excluded</th>
+ </tr>
+ <tr>
+  <th>Barbarian</th>
+  <td>Light/Robe</td>
+  <td>Wizard Weapons, Ranged Weapons, Knife Weapons</td>
+ </tr>
+</table>
