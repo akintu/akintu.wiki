@@ -58,11 +58,30 @@ We have a primary class and a secondary class.  The combination is given a disti
  </tr>
 </table>
 
-## How abilities are set up
+## Quick Overview of Individual Classes
+
+- (F/F)Barbarian: Melee attacker that becomes more powerful at lower levels of HP.
+- (F/R)Dragoon: Melee attacker that jump-attacks to both reach a target and deal damage.
+- (F/T)Weapon Master: Melee attacker that automatically counter-attacks when hit in melee.  A good tank.
+- (F/W)Spellsword: A melee attacker that combines weapon enchantment magic with physical attacks.
+- (R/F)Anarchist: A melee attacker that places traps ON enemies for damage.
+- (R/R)Marskman: A ranged attacker that can attack from farther away than any other class.
+- (R/T)Druid: A primarily ranged attacker that has abilities centered around poison.
+- (R/W)Tactician: A magical attacker that specializes in manipulating monsters and attacking mages.
+- (T/F)Ninja: A melee attacker with very low defenses that relies on various martial styles to suit each battle.  Also has good ranged options via shuriken.
+- (T/R)Assassin: A ranged attacker that is capable of dealing "backstabs" with ranged attacks.
+- (T/T)Shadow: A melee stealth-heavy attacker with the best sneaking capabilities of any class.
+- (T/W)Nightblade: A melee attacker with short-ranged magic to debuff and deal shadow damage along with his normal attacks.
+- (W/F)Battle Mage: A melee spellcaster with short-ranged spells and medium armor.
+- (W/R)Arcane Archer: A ranged spellcaster augmented by ranged physical attacks and a very reliable source of mana restoration.
+- (W/T)Trickster: A risky spellcaster that primarily relies on dodging attacks to regenerate large amounts of mana.  Can attack extremely quickly with both ranged and melee attacks but deals little damage per attack.  Cannot move as quickly as he can attack.
+- (W/W)Sorcerer: A caster that backs up his magic with summoned guardians to assist him in combat.
+
+## How abilities are set up -- Needs to be revised...
 
 ### Core Abilities
 
-Core abilities are unique to each *Primary Class*.  They are always given, and are not selected.  For instance, only the Chaos, Tactician, and Rogue will have the Ranger core abilities.
+Core abilities are unique to each *Primary Class*.  They are always given, and are not selected.  For instance, only the Anarchist, Tactician, Druid, and Marksman will have the Ranger core abilities.
 
 ### Optional Abilities
 
