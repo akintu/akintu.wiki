@@ -799,6 +799,8 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
 
 ## List of Types of Equipment by character class
 
+Note that the only class that gains shuriken in gilded treasure chests is the [[Ninja]].
+
 <table>
  <tr>
   <td>Class</td>
@@ -825,4 +827,24 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
   <td>Light, Robe</td>
   <td>Knife Weapons</td>
  </tr>
+ <tr>
+  <th>Anarchist</th>
+  <td>Heavy, Light, Robe</td>
+  <td>Wizard Weapons, Knife Weapons</td>
+ </tr>
+ <tr>
+  <th>Marksman</th>
+  <td>Heavy, Medium, Robe</td>
+  <td>Wizard Weapons</td>
+ </tr>
+ <tr>
+  <th>Druid</th>
+  <td>Heavy, Medium</td>
+  <td>Wizard Weapons</td>
+ </tr>
+ <tr>
+  <th>Tactician</th>
+  <td>Heavy, Medium</td>
+  <td>N/A</td>
+ </tr> 
 </table>
