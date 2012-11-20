@@ -22,7 +22,7 @@ Classes will have active **"Core Abilities"** that are given upon levelup still.
 
 - **Traits** are passives chosen on every levelup.  You can have up to 5 different traits, and they can be upgraded a total of 3 times each.
 - **Skills** are active abilities chosen every 2, 3, or 4 levels from the Core classes' pools.
-- **Core Abilities** are active abilities automatically granted based on your base class(es).
+- **Core Abilities** are active abilities automatically granted based on your base class(es) at level 1.
 - **Core Passives** are passive abilities automatically granted based on your base class(es).
 - **Unique Passives** are passive abilities automatically granted based on your combination class.
 - **Unique Abilities** are active abilities automatically granted based on your combination class.
@@ -30,12 +30,12 @@ Classes will have active **"Core Abilities"** that are given upon levelup still.
 - **Totals**
   - 9 Traits per base class (36 total)
   - 15 Skills for F/R/T and 8 for W (53 total)
-  - Roughly 6 Core Abilities for F/R/T and 3 for W (19 total)
+  - 2 Core Abilities for F/R/T/W (8 total)
   - Roughly 6 Core Passives for each class (24 total)
   - Roughly 16 Unique Passives for each combination (256 total)
   - Roughly 12 Unique Abilities for each combination (192 total)
   - Exactly 70 Spells (70 total)
-  - Devin gets to Theorycraft 650 different things!!!
+  - Devin gets to Theorycraft ~650 different things!!!
 
 - **Icons Needed**
   - Traits, Core Passives, and Unique Passives do not need to have unique icons.  We can reuse others.  Also, unique ability icons can be reused by other combination's unique abilities because you'll never have a single combination choosing from between them.
