@@ -847,4 +847,24 @@ Note that the only class that gains shuriken in gilded treasure chests is the [[
   <td>Heavy, Medium</td>
   <td>N/A</td>
  </tr> 
+ <tr>
+  <th>Ninja</th>
+  <td>Heavy, Medium, Light</td>
+  <td>Wizard Weapons, Two-Handed weapons</td>
+ </tr>
+ <tr>
+  <th>Assassin</th>
+  <td>Heavy, Medium, Robes</td>
+  <td>Wizard Weapons, Two-Handed Weapons</td>
+ </tr>
+ <tr>
+  <th>Shadow</th>
+  <td>Heavy, Medium, Light</td>
+  <td>Wizard Weapons</td>
+ </tr>
+ <tr>
+  <th>Nightblade</th>
+  <td>Heavy, Medium</td>
+  <td>N\A</td>
+ </tr>    
 </table>
