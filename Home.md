@@ -6,6 +6,8 @@ Welcome to the akintu wiki!
 
 [[General Resources]]
 
+[[Art and Sound Assets Needed]]
+
 [[Pending Questions]]
 
 # Game Mechanics
