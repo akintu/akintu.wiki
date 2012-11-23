@@ -169,28 +169,6 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank III: +9 HP, +15 lbs, +3 Awareness, +3% SR
   - Rank IV: +14 HP, +25 lbs, +5 Awareness, +5% SR 
 
-### Level 3 Unlocked
-
-- **Clever**: Bonus magic resistance vs. mental spells and a smaller amount against all spells.
-  - Rank I: +2 Magic resist vs. mental spells, +1 additional magic resist against all spells.
-  - Rank II: +4 Magic resist vs. mental spells, +1 additional magic resist against all spells.
-  - Rank III: +6 Magic resist vs. mental spells, +2 additional magic resist against all spells.
-  - Rank IV: +8 Magic resist vs. mental spells, +2 additional magic resist against all spells.
-  - Rank V: +10 Magic resist vs. mental spells, +3 additional magic resist against all spells.
-
-- **Lucky**: Increases trap avoidance and a tiny bit of critical hit chance.
-  - Rank I: +5 Trap Avoid, +0.5% critical hit chance
-  - Rank II: +7 Trap Avoid, +1% critical hit chance
-  - Rank III: +9 Trap Avoid, +1.5% critical hit chance
-  - Rank IV: +12 Trap Avoid, +2% critical hit chance
-
-
-- **Discerning Eyes**: Increased Awareness and effective Cunning vs. disarming Traps.
-  - Rank I: +5 Awareness, +1 Effective Cunning
-  - Rank II: +7 Awareness, +2 Effective Cunning
-  - Rank I: +9 Awareness, +3 Effective Cunning
-  - Rank I: +11 Awareness, +4 Effective Cunning
-
 # This is old; but do not delete
 
 ## Starting skills:
