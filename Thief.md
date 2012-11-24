@@ -92,7 +92,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Duration: 2 Turns (does not stack)
   - Flavor Text: *Some of the time they fall for it every time.*
 
-- **Tunnel Vision**
+- **Far-Sighted Focus**
   - Cost: 8 AP
   - Effect: Self-Buff; Select an enemy.  +5 Ranged Accuracy against that enemy, +7 Dodge vs. Ranged attacks from that enemy.  -2 Dodge overall.  (Note: +7 - 2 = +5 Dodge vs. ranged from target.)
   - Duration: 3 Turns
