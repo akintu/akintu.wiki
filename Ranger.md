@@ -1,5 +1,8 @@
 # Role
-To be written...
+
+The ranger base class is a component in the following classes:
+
+[[Anarchist]], [[Druid]], [[Marskman]], [[Tactician]], [[Arcane Archer]], [[Dragoon]], and [[Assassin]].
 
 # Statistics
 
@@ -37,9 +40,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 # Abilities
 
-## Core Abilities
-
-### Level 1 (Starting)
+## Starting Abililties
 
 - **Longbow Proficiency** (Passive)
   - Effect: Remove the penalty to accuracy when using longbows.
@@ -50,13 +51,13 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Effect: Ranged Attack; +6 Accuracy, must have short/longbow equipped.
   - Flavor Text: *Practice makes perfect; or dead, in this case.*
 
-- **Trap: Shrapnel** (Active)
+- **Trap: Shrapnel** (Active -- Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +1 per 10 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 15 + 1 per 10 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +7% per 5 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 13 + 1 per 5 cunning)
   - Flavor Text: *Its amazing how much broken glass you can find laying around.  Especially when you bring a bag of it wherever you go.*
   - Cooldown: 1x per turn
 
-## Optional Active Abilities
+## Skills
 
 ### Level 2
 
@@ -67,9 +68,9 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Cooldown: 4 Turns
   - Flavor Text: *Sometimes you have to focus on what really matters in life.*
 
-- **Trap: Sticky**
+- **Trap: Sticky** (Ranger Primary Only)
   - Cost: 3 AP
-  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 25%. Trap rating = 20 + cunning / 8.
+  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 25%. Trap rating = 20 + 1 per 7 cunning.
   - Duration (debuff): Next turn
   - Cooldown: 1x per turn
   - Flavor Text: *It's so sticky I'm gonna die!*
@@ -80,30 +81,50 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Cooldown: 1 Turn
   - Flavor Text: *The ranger is a firm believer in the ten second rule.*
 
-### Level 3
-
 - **Rapid Reload**
   - Cost: 3 AP
   - Effect: Ranged Attack; Attack Accuracy -8, Must have a crossbow equipped.
   - Flavor Text: *Miss me once, shame on you.  Miss me twice -- ARRGH, my eye!*
 
-## Optional Passive Abilities
+### Level 4
 
-### Unlocked at level 2
+- **Ranger's Aim**
+  - Cost: 2 AP
+  - Effect: Self-Buff; +5 Accuracy and +1% critical hit chance for the remainder of this turn.
+  - Cooldown: 1x/turn
+
+- **Trap: Boulder-Pit** (Ranger Primary Only)
+  - Cost: 5 AP
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 3-8 +10% per 5 cunning bludgeoning damage to any enemy that steps on it. Has a 20% Chance to stun small and medium enemies.  (Trap Rating: 25 + 1 per 7 cunning)
+  - Cooldown: 1x per turn
+
+### Level 6
+
+- **Defensive Slash**
+  - Cost: 10 AP 
+  - Effect: Melee attack; Accuracy -3, Deals 75% overall damage but applies a self buff adding 10 to dodge rating if it hits.
+  - Duration: 2 Turns (does not stack)
+
+- **Double-Shot**
+  - Cost: 7 AP
+  - Effect: Ranged Attack; Fire two Ranged attacks against the same target.  Each has a 0% chance to critically hit but deals +5% overall damage.
+  - Cooldown: 1x/turn
+
+## Traits
 
 - **Wounding Projectiles**
   - Effect: All successful ranged attacks have a chance to lower enemy dodge rating for 2 turns.  Stacks up to 3 times.
   - Rank I: 10% chance, -5 Dodge
   - Rank II: 12% chance, -6 Dodge
   - Rank III: 15% chance, -7 Dodge
-  - Rank IV: 17% chance, -8 Dodge
-  - Rank V: 20% chance, -10 Dodge
+  - Rank IV: 18% chance, -8 Dodge
 
 - **Melee Archery**
   - Effect: Reduces the miss rate from using a ranged weapon in melee range.
   - Rank I: -50% Penalty
   - Rank II: Penalty removed completely
   - Rank III: +4 Accuracy when using a ranged weapon in melee
+  - Rank IV: +4 Accuracy, and +10% Overall Damage
 
 - **Nature Training**
   - Effect: Increase poison tolerance and poison resistance.
@@ -119,7 +140,6 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank II: +3 Trap Evade, +3 Awareness, +2% Gold Find
   - Rank III: +4 Trap Evade, +4 Awareness, +3% Gold Find
   - Rank IV: +5 Trap Evade, +5 Awareness, +4% Gold Find
-  - Rank V: +6 Trap Evade, +6 Awareness, +5% Gold Find
 
 - **Trapsmith**
   - Effect: Increase the Trap Rating of your traps
@@ -127,38 +147,31 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank II: +6 Trap Rating
   - Rank III: +9 Trap Rating
   - Rank IV: +12 Trap Rating
-  - Rank V: +16 Trap Rating
 
-# Old system; but do not delete below here
+- **Dangerous Traps**
+  - Effect: Increase the overall damage of your damage dealing traps, but lowers the trap rating of all of your traps.
+  - Rank I: +5% Overall Damage, -1 Trap Rating
+  - Rank II: +10% Overall Damage, -2 Trap Rating
+  - Rank III: +15% Overall Damage, -3 Trap Rating
+  - Rank IV: +20% Overall Damage, -3 Trap Rating
 
-## Starting skills:
+- **Mastermind**
+  - Effect: You gain confidence while you have at least four traps on the map and gain magic resistance, knockback resistance, and critical hit chance.
+  - Rank I: +2 Magic Resist, 10% Knockback Resist, +1% Critical Chance
+  - Rank II: +4 Magic Resist, 20% Knockback Resist, +2% Critical Chance
+  - Rank III: +6 Magic Resist, 30% Knockback Resist, +3% Critical Chance
+  - Rank IV: +8 Magic Resist, 40% Knockback Resist, +4% Critical Chance
 
-- Movement: 4 AP
-- Base Attack (Melee): 9 AP
-- Base Attack (Ranged): 5 AP
-- Archery (Passive): Grants a bonus +5 to Ranged Accuracy
+- **Follow-up Expert**
+  - Effect: After successfully landing a melee attack, your ranged accuracy and ranged force increase for two turns.
+  - Rank I: +2 Ranged Accuracy, Force * 1.15
+  - Rank II: +4 Ranged Accuracy, Force * 1.25
+  - Rank III: +6 Ranged Accuracy, Force * 1.35
+  - Rank IV: +8 Ranged Accuracy, Force * 1.50
 
-## Level 2 unlocked options: (Choose One)
-
-### Active Abilities: 
-- Exact Shot: 10 AP [1x/turn cooldown] ::: (Attack Accuracy +12)
-- Quick Shot: 3 AP ::: (Attack Accuracy -8, Strength bonus damage -30%)
-- Apply Basic Poison: 1 AP ::: Uses 1x *basic poison*, attacks for rest of the battle deal 20% base weapon damage as poison damage.  Removed if another poison is applied.  Poison rating of 10 + Cunning/4 (for purposes of poison resist.) 
-- Ranger’s Blade 9 AP [1x/turn cooldown] ::: (Melee attack, Accuracy +3, Strength bonus damage +20%)
-
-### Passive Abilities:
-- Melee Crossbow: Receive no miss penalty when using a crossbow in melee.
-- Melee Archer: Receive ½ the miss penalty when using a bow in melee
-	
-## Level 3 unlocked options: (Choose One)
-
-### Active Abilities:
-- Double Shot: 8 AP [1 Turn cooldown] ::: (Fires two ranged shots against the same target. 0% Chance to critically hit.)
-- Defensive Slash: 10 AP ::: (Melee attack, Accuracy -3, Deals 75% overall damage, applies a self buff for 1 turn adding 10 to dodge rating.)
-- Aim: 2 AP [1x/turn cooldown] ::: (Gives a self buff of +5 Accuracy and +1% critical hit chance for the remainder of this turn.  Applies only to ranged attacks.)
-
-### Passive Abilities:
-- Wounding Projectiles: All successful ranged attacks have a 10% chance to lower enemy dodge rating by 5 for 2 turns.  Stacks up to 3 times.
-	
-### Improved Abilities:
-- Improved Exact Shot: Removes the cooldown.
+- **Trap Sadism**
+  - Effect: If a monster triggers and is affected by one of your traps, you gain a bonus to critical magnitude for the next turn.
+  - Rank I: +15% Critical Magnitude
+  - Rank II: +30% Critical Magnitude
+  - Rank III: +45% Critical Magnitude
+  - Rank IV: +65% Critical Magnitude 
