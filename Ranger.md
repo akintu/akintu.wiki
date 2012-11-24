@@ -2,7 +2,7 @@
 
 The ranger base class is a component in the following classes:
 
-[[Anarchist]], [[Druid]], [[Marskman]], [[Tactician]], [[Arcane Archer]], [[Dragoon]], and [[Assassin]].
+[[Anarchist]], [[Druid]], [[Marksman]], [[Tactician]], [[Arcane Archer]], [[Dragoon]], and [[Assassin]].
 
 # Statistics
 
