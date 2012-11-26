@@ -101,6 +101,17 @@ Hit points are determined purely by your primary class.
   - Duration: 3 Turns
   - Flavor Text: *He said it was just a flesh wound.*
 
+### Level 8
+
+- **Combo Attack**
+  - Cost: 6 AP
+  - Effect: Melee Attack; -2 Accuracy, +10% Damage and gains +1 Accuracy, +1% critical chance and +3% critical damage per combo attack preceding current combo attack in this turn.
+
+- **Rush** 
+  - Cost: 7 AP/8 AP with heavy armor
+  - Effect: Move.  If your movement lands next to an enemy and you are directly facing that enemy, Attack.  That attack deals +20% damage overall.  If you are wearing heavy armor, the attack also deals additional bludgeoning damage equal to 40% of your armor’s DR.
+  - Cooldown: 2 Turns
+
 ## Traits
 
 - **Parry**
@@ -173,7 +184,6 @@ Please do not delete it as I need to draw ideas from it for the new class system
 ## Level 4 Options: (Choose one)
 
 ### Active Abilities:
-- Rush: 7 AP/8 AP with heavy armor [Cooldown 2 Turns] (Move.  If your movement lands next to an enemy and you are directly facing that enemy, Attack.  That attack deals +20% damage overall.  If you are wearing heavy armor, the attack also deals additional bludgeoning damage equal to 40% of your armor’s DR.
 - True Friend: 10 AP ~Ends Turn~ (If you end your turn next to another player that is not a Fighter or a Barbarian, you will receive all melee attacks directed at that player with a 90% certainty.  Includes the benefits of Brace including any improvements to Brace learned.)
  
 ### Passive Abilities:
@@ -183,5 +193,3 @@ Please do not delete it as I need to draw ideas from it for the new class system
 
 ### Active Abilities:
 - Brave Strike: 10 AP [1x/turn cooldown], ( -10 Accuracy, +30% critical chance: additive )
-- Combo Attack: 6 AP, ( -2 Accuracy; +10% Damage +1 Accuracy +1% critical chance and +3% additional critical damage per combo attack preceding current combo attack in this turn.)
-- Feint: 5 AP, ( If successful, lower enemy dodge rating by 15 for two turns; success chance dependent on Cunning score; some enemies may be immune; does not stack. )
