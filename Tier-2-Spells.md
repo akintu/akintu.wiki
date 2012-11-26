@@ -39,4 +39,22 @@
   - Partial: No effect
   - *Why should I choose this spell?* Suggest Cowardice forces the monster to run away before attempting to attack.   If the monster has no melee attacks, this can frequently result in the monster wasting its turn out of range of attacking anyone.  Note, however, that it will fail if partially resisted and cannot affect large or huge monsters.
 
+- **Shrink** (Enchantment)
+  - Cost: 10 MP & 4 AP
+  - Effect: Debuff; Lowers target attack power by 10% and DR by 10%. Small creatures are immune.
+  - Cooldown: 1 Turn
+  - Range: 4
+  - Partial: No effect
+  - Duration: 2 + 1 turn per 20 spellpower cap 60.
+  - *Why should I choose this spell?* Shrink reduces both the offense and defense of all but the smallest enemies. It has a small AP cost and a reasonable mana cost for its effect. It does have a cooldown however, meaning you cannot shrink all of your foes inside of a single turn. Additionally, be aware that it does nothing if the enemy partially resists.
+
+- **Frost Weapon** (Enchantment)
+  - Cost: 12 MP & 8 AP
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 2-5 +1 per 15 spellpower bonus cold damage. Additionally, attacks with this weapon have an **unlikely** chance on hit to reduce movement speed by 25% and dodge rating by 4.
+  - Duration: 3 Turns + 1 per 10 spellpower cap 40.
+  - Range: 3 Tiles
+  - *Why should I choose this spell?* Lesser Frost Weapon will serve the same purpose of other weapon elemental enchantments but has the additional benefit of giving a chance to make a target less mobile and slightly easier to hit. This chance is per hit so a person wielding two weapons at once will have double the chance if both weapons hit.
+
+
+
 # WIP
