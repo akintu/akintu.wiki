@@ -1,5 +1,8 @@
 # Role
-To be written...
+
+The wizard base class is a component in the following classes:
+
+[[Battle Mage]], [[Trickster]], [[Arcane Archer]], [[Sorcerer]], [[Nightblade]], [[Spellsword]], and [[Tactician]].
 
 # Statistics
 
@@ -42,31 +45,117 @@ Fractions of a point are applied only once they total whole numbers.
 
 All classes capable of casting spells may choose any spells from the Mystical, Primal, Natural, and Illusion schools of magic. Each Wizard-secondary class has access to an exclusive school of magic.  However, as they are not primarily Wizards, they will have less mana and spellpower to use them with.
 
-Wizard Primaries choose four spells on character creation and select two spells every level afterward.  However, Wizard-primaries only select active abilities every 4th level.
+Wizard Primaries are given three spells on character creation and select one spell every even level and two every odd level afterward.  However, Wizard-primaries only select skills every 4th level.
 
-Wizard Secondaries have a spell (or two) chosen for them on character creation and select a second (or third) spell.  Afterward they learn one spell each level and they can select from their school of magic or any of the other available schools.  Wizard-secondaries only select active abilities every 3rd level.
+Wizard Secondaries have a single spell chosen for them on character creation and select one spell each level afterward.  Wizard-secondaries only select active abilities every 3rd level.
+
+Spells are chosen from tiers of magic.  Each tier spans across four levels.  The first tier is for levels 1-4, the second from 5-8, etc.  Characters cannot choose spells from tiers outside their level range.
 
 # Abilities
 
-## Core Abilities
-
-### Level 1 (Starting Abilities)
+## Starting Abilities
 
 - Magic Guard
   - Cost: 3 AP, ~Ends Turn~
   - Effect: Self-buff; Prepare for incoming magic attacks.  +3 Magic resist, +10% Arcane Resistance.
   - Duration: Next turn only
 
-### Level 4
+## Skills
 
-- Gather
-  - Cost: 8 AP
+### Level 2
+
+- **Gather**
+  - Cost: 7 AP
   - Effect: Self-buff; Gather magical energy in the environment.  +5 Spellpower
   - Duration: Remainder of this turn
 
-### Level 8
+- **Apply Salve**
+  - Cost: 7 AP
+  - Effect: Healing; Apply a healing or status recovery potion from your inventory onto an adjacent ally.
+  - Cooldown: 1x per turn
 
-- No native abilities learned
+### Level 4
+
+- **Spell Sight**
+  - Cost: 3 AP
+  - Effect: Self-buff; +3 Spellpower, +5 Ranged Accuracy, lasts until your next spell or ranged attack used.
+  - Cooldown: 1 Turn
+
+### Level 6
+
+- **Runic Dust**
+  - Cost: 5 AP
+  - Effect: Debuff; Throw ancient dust on a foe, lowering its magic resistance by 2 + 1 per level.
+  - Range: Melee
+  - Duration: 3 Turns (does not stack)
+  - Cooldown: 1x per turn
+
+## Traits
+
+- **Reservoir**:
+  - Gain a permanent bonus to your maximum mana.
+  - Rank I: +10 Max mana
+  - Rank II: +15 Max mana
+  - Rank III: +20 Max mana
+  - Rank IV: +25 Max mana
+
+- **Survivor**: 
+  - Gain a permanent bonus to your maximum health.
+  - Rank I: +4 Max HP
+  - Rank II: +8 Max HP
+  - Rank III: +12 Max HP
+  - Rank IV: +16 Max HP
+
+- **Spell Focus: Illusion**:
+  - Give various benefits to casting Illusion spells. (Benefits only apply to illusion spells.)
+  - Rank I: -1 Mana cost (minimum 5 MP), +1 Spellpower.
+  - Rank II: -1 Mana cost, +2 Spellpower, +1 Magic Resist vs. illusion
+  - Rank III: -2 Mana cost, +3 Spellpower, +2 Magic Resist vs. illusion
+  - Rank IV: -2 Mana cost, +5 Spellpower, +4 Magic Resist vs. illusion
+
+- **Spell Focus: Primal**:
+  - Give various benefits to casting Primal Spells (Benefits other than max MP only apply to primal spells.)
+  - Rank I: +2 Spellpower, +1 Maximum MP
+  - Rank II: +4 Spellpower, +2 Maximum MP, +1 Magic resist vs. primal
+  - Rank III: +6 Spellpower, +3 Maximum MP, +2 Magic resist vs. primal
+  - Rank IV: +8 Spellpower, +5 Maximum MP, +4 Magic resist vs. primal
+
+- **Spell Focus: Natural**:
+  - Give various benefits to casting Natural Spells (Benefits only apply to Natural spells.)
+  - Rank I: +1 Spellpower, +5% Healing
+  - Rank II: +2 Spellpower, +10% Healing
+  - Rank III: +3 Spellpower, +15% Healing
+  - Rank IV: +4 Spellpower, +20% Healing
+
+- **Spell Focus: Mystic**:
+  - Gives various benefits to casting Mystic Spells (Benefits only apply to Mystic spells.)
+  - Rank I: +2 Spellpower, +1 Magic resist vs. mystic
+  - Rank II: +4 Spellpower, +2 Magic resist vs. mystic
+  - Rank III: +6 Spellpower, +3 Magic resist vs. mystic, -1 AP cost (minimum 5)
+  - Rank IV: +8 Spellpower, +4 Magic resist vs. mystic, -1 AP cost (minimum 5)
+
+- **Spell Focus: Bane**:
+  - Gives various benefits to casting Bane spells (benefits other than +elemental damage apply only to Bane spells.)
+  - Rank I: +1 Spellpower, +7% Shadow Damage
+  - Rank II: +2 Spellpower, +14% Shadow Damage
+  - Rank III: +3 Spellpower, +21% Shadow Damage
+  - Rank IV: +4 Spellpower, +28% Shadow Damage
+
+- **Spell Focus: Enchantment**:
+  - Gives various benefits to casting Enchantment spells (benefits apply only to Enchantment spells.)
+  - Rank I: +1 Spellpower, -1 MP Cost (min 5)
+  - Rank II: +2 Spellpower, -2 MP Cost (min 5)
+  - Rank III: +4 Spellpower, -2 MP Cost (min 5)
+  - Rank IV: +5 Spellpower, -3 MP Cost (min 5)
+
+- **Spell Focus: Mental**:
+  - Gives various benefits to casting Mental spells (benefits other than Max HP apply only to Mental spells.)
+  - Rank I: +2 Spellpower, +2 HP
+  - Rank II: +4 Spellpower, +4 HP
+  - Rank III: +6 Spellpower, +6 HP
+  - Rank IV: +8 Spellpower, +8 HP
+
+# Below is old; but do not delete
 
 ### Level 12
 
@@ -138,7 +227,7 @@ Wizard Secondaries have a spell (or two) chosen for them on character creation a
   - Rank IV: +10 Attack Accuracy with slings.
   - Rank V: Lowers AP cost of sling use to 4 AP (if not already at 4 or lower).
 
-# Below is old; but do not delete
+
 
 ## Starting Abilities:
 
