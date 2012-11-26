@@ -2,6 +2,13 @@
 
 ## List of Tier 2 Spells
 
+- **Identification** (Mystic)
+  - Cost: 5 MP & 5 AP (if used in combat)
+  - Effect: Utility\Self-Buff; Will attempt to identify all items in your inventory as though you had 10 more Sorcery and Piety than you actually have.  If used in combat, it will grant a self buff that increases your spellpower by 5 points.
+  - Duration (Buff): 5 Turns (Does not stack)
+  - Duration (Identify): 60 seconds
+  - *Why should I choose this spell?* Being able to identify items without equipping them first both saves you from the effects of curses and gives you bonus Experience. This option is cheaper than going to a shopkeeper to identify gear as well. Keep in mind that if you have abysmal Sorcery and/or Piety, this spell might not be enough to make a difference in your identification efforts.  In combat this spell can be used early on to give your other spells more impact or perhaps simply allow them to overcome enemy magical resistance.
+
 - **Hovering Shield** (Mystic)
   - Cost: 8 MP & 5 AP
   - Effect: Self-buff; Gives the caster a +12 + 1 per 10 spellpower bonus to dodge against ranged attacks.  
@@ -23,6 +30,13 @@
   - Range: 1 Tile (melee)
   - Poison Rating: 35 + 2 per 5 spellpower
   - *Why should I choose this spell?* Infection deals very high, well-scaling damage spread over the course of a few turns.  It costs relatively little MP and AP for the amount of damage it will deal throughout its course.  Its two biggest drawbacks are its melee range which is dangerous for most casters, and the fact that it can be resisted through both magic resistance and poison resistance.
+
+- **Hands of Healing** (Natural)
+  - Cost: 22 MP & 8 AP
+  - Effect: Healing; 20-40 + 10% per 5 spellpower healed.
+  - Range: 1 (Melee)
+  - Cooldown: 1x per turn
+  - *Why should I choose this spell?* Hands of Healing is more mana efficient than Flicker, heals for twice as much, and costs one fewer Ability Point. However, it must be used in melee range and cannot be cast more than once in a turn. All the same, a dedicated healer should have access to both spells, while any other wizard should consider getting at least one or the other.
 
 - **Elemental Boon** (Primal)
   - Cost: 8 MP & 10 AP
