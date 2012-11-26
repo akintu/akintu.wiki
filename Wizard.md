@@ -90,6 +90,14 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
   - Duration: 3 Turns (does not stack)
   - Cooldown: 1x per turn
 
+### Level 8
+
+- **Befuddle**
+  - Cost: 12 AP
+  - Effect: Debuff/Tactical; Pose a confusing paradox to your foe.  Decreases the chance the enemy will target you and will **Rarely** cause a one turn stun.
+  - Range: 3 Tiles
+  - Cooldown: 3 Turns
+
 ## Traits
 
 - **Reservoir**:
