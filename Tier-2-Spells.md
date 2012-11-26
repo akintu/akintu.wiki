@@ -1,5 +1,9 @@
 # Overview
 
+Tier 2 spells are learned between levels 5 and 8. Remember, Wizard primaries learn two spells every odd levelup and one spell every even level. Wizard secondaries learn one spell every level.
+
+As with every tier, once you levelup past the maximum level for this tier (level 8 in this case) you are unable to learn additional spells from this tier.
+
 ## List of Tier 2 Spells
 
 - **Burst** (Mystic)
