@@ -43,7 +43,24 @@
   - Effect: Buff; Grant +15% Fire, Cold, and Electric Resistance to the target. +1% per 10 spellpower.
   - Range: 6 Tiles
   - Duration: 6 Turns + 1 per 50 spellpower cap 50.
-  - *Why should I choose this spell?* Temperature Control gives a moderate boost to common sources of elemental damage.  Because it lasts a long time and has decent range, you can apply it from a safe distance and not have to worry about staying nearby your fighters to reapply it.
+  - *Why should I choose this spell?* Elemental Boon gives a moderate boost to resistances of common sources of elemental damage.  Because it lasts a long time and has decent range, you can apply it from a safe distance and not have to worry about staying nearby your fighters to reapply it.
+
+- **Torrent** (Primal)
+  - Cost: 25 MP & 14 AP
+  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first monster it encounters while travelling toward its destination. The enemy hit will receive 10-35 +7% per 5 spellpower cold damage and will be knocked back up to 5 tiles. Cannot knockback huge enemies.
+  - Range: 14
+  - Cooldown: 1 Turn
+  - Partial: No knockback
+  - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost. However, it has some excellent uses in addition to good damage. It can be used to push back enemies that are closing in on the Wizard, knock enemies onto hazardous tiles, or just attack from an extreme distance.
+
+- **Lightning Bolt** (Primal)
+  - Cost: 32 MP & 8 AP
+  - Effect: Damage; Lightning flies out of the caster's hands, bouncing off of the heads of every foe it encounters in a straight line, dealing 5-33 + 5% per 10 spellpower electric damage to all enemies between the caster and his target.
+  - Partial: 1/2 Damage
+  - Critical: +30% damage
+  - Cooldown: 1x per turn
+  - Range: 6
+  - *Why should I choose this spell?* Lightning Bolt deals excellent damage to multiple targets. It is a huge mana liability. It has moderate range which allows you to hit a few targets along the way to your final destination, if you can line them up. It is sensitive to magic resistance but can also deal a good amount of critical damage if your spellpower is high enough.
 
 - **Suggest: Cowardice** (Mental)
   - Cost: 9 MP & 10 AP
