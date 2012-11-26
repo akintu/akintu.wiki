@@ -55,7 +55,7 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 ## Starting Abilities
 
-- Magic Guard
+- **Magic Guard**
   - Cost: 3 AP, ~Ends Turn~
   - Effect: Self-buff; Prepare for incoming magic attacks.  +3 Magic resist, +10% Arcane Resistance.
   - Duration: Next turn only
