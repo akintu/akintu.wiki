@@ -111,6 +111,20 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Cooldown: 2 Turns
   - Range: 5 Tiles
 
+### Level 8
+
+- **Dirty Shot**
+  - Cost: 5 AP
+  - Effect: Melee/Ranged Attack; Attack adds half of your cunning score to your [[might]] and has an **occasional** chance to stun the foe.  
+  - Cooldown: 2 Turns
+
+- **Shock Fator**
+  - Cost: 11 AP
+  - Effect: Debuff; Do something so shocking that the target cannot help but be stunned for a moment.  Has a **frequent** chance to stun the foe, a **reliable** chance to give a 15% attack power debuff, and a **reliable** chance to cause a 5% chance to fail to cast spells.  Mindless creatures are immune.
+  - Range: 6 Tiles
+  - Cooldown: 3 Turns
+  - Duration (Attack power reduction/spell failure chance): 3 Turns   
+
 ## Traits
 
 - **Uncanny Evasion** 
