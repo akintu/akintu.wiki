@@ -14,33 +14,31 @@ Each class still selects one passive ability, renamed: "Trait" per levelup.  A c
   - Rank III: Level 6
   - Rank IV: Level 8
 
-However, every trait is available for selection at level 2.  Every base class will have 9 traits total.  So hybrid classes will be choosing from 18 traits total, doubled classes will be choosing from among 9 traits total.  The term **"Core Passives"** will be reserved for core class passives that are not selected.  **"Unique Passives"** will be reserved for combination passives.
+However, every trait is available for selection at level 2.  Every base class will have 9 traits total.  So hybrid classes will be choosing from 18 traits total, doubled classes will be choosing from among 9 traits total.  The term **"Core Passives"** will be reserved for core class passives that are not selected, however these are only given at level 1 and don't need a special name, really.  **"Passives"** will be reserved for combination passives.
 
-Classes will have active **"Core Abilities"** that are given upon levelup still.  There will be fewer of them than I had originally planned, however.  **"Skills"** will be the reserved term for abilities selected on levelup.  Fighters, Rangers, and Thieves will have 15 skills each to choose from but they are unlocked at different levels.  Wizards will have 8 skills to choose from their pool.  
+Classes will have active **"Core Abilities"** that are given at level 1.  **"Skills"** will be the reserved term for abilities selected on levelup.  Fighters, Rangers, and Thieves will have ~15 skills each to choose from but they are unlocked at different levels.  Wizards will have 8 skills to choose from their pool.  
 
 ### In Summary
 
 - **Traits** are passives chosen on every levelup.  You can have up to 5 different traits, and they can be upgraded a total of 3 times each.
 - **Skills** are active abilities chosen every 2, 3, or 4 levels from the Core classes' pools.
 - **Core Abilities** are active abilities automatically granted based on your base class(es) at level 1.
-- **Core Passives** are passive abilities automatically granted based on your base class(es).
-- **Unique Passives** are passive abilities automatically granted based on your combination class.
+- **Passives** are passive abilities automatically granted based on your combination class.
 - **Unique Abilities** are active abilities automatically granted based on your combination class.
 
 - **Totals**
   - 9 Traits per base class (36 total)
   - 15 Skills for F/R/T and 8 for W (53 total)
   - 2 Core Abilities for F/R/T/W (8 total)
-  - Roughly 6 Core Passives for each class (24 total)
   - Roughly 16 Unique Passives for each combination (256 total)
   - Roughly 12 Unique Abilities for each combination (192 total)
   - Exactly 70 Spells (70 total)
-  - Devin gets to Theorycraft ~650 different things!!!
+  - Devin gets to Theorycraft ~615 different things!!!
 
 - **Icons Needed**
   - Traits, Core Passives, and Unique Passives do not need to have unique icons.  We can reuse others.  Also, unique ability icons can be reused by other combination's unique abilities because you'll never have a single combination choosing from between them.
   - Traits, Core Passives, Unique Passives (40 icons?) + 53 Skills Icons + 19 Core Ability Icons + 60 Unique Ability Icons + 70 Spell Icons = about 240 ~ 250 separate icons in total!!
-  - Keep in mind for our project we will probably only need to focus on something like levels 1-8 if we get pretty far, so we only need about half of those, but that's still ~125 icons.
+  - Keep in mind for our project we will probably only need to focus on something like levels 1-8 if we get pretty far, so we only need about half of those, but that's still ~120 icons.
 
 ## Spell system redux
 - Spells per tier:
