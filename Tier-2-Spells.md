@@ -113,7 +113,3 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Duration: 3 Turns + 1 per 10 spellpower cap 40.
   - Range: 3 Tiles
   - *Why should I choose this spell?* Lesser Frost Weapon will serve the same purpose of other weapon elemental enchantments but has the additional benefit of giving a chance to make a target less mobile and slightly easier to hit. This chance is per hit so a person wielding two weapons at once will have double the chance if both weapons hit.
-
-
-
-# WIP
