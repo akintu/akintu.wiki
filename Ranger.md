@@ -110,6 +110,14 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Effect: Ranged Attack; Fire two Ranged attacks against the same target.  Each has a 0% chance to critically hit but deals +5% overall damage.
   - Cooldown: 1x/turn
 
+### Level 8
+
+- **Trap: Tar** (Ranger Primary Only)
+  - Cost: 5 AP
+  - Effect: Tactical; Lay a trap down on your current tile that will cover the target in flammable tar that decreases fire resistance by 20% (or gives a 20% vulnerability) and weakens their physical attack power by 5%  (Trap Rating: 30 + 1 per 7 cunning)
+  - Cooldown: 1x per turn
+  - Duration (Debuff): 6 Turns (does not stack.)
+
 ## Traits
 
 - **Wounding Projectiles**
