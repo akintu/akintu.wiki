@@ -45,7 +45,9 @@ The schools of magic (and who can use them) are as follows:
 
 # List of Spells
 
-## Tier 1 Spells
+## [[Tier 1 Spells]]
+
+Spells are given on creation and from levels 2 to 4.
 
 - Arcane Dart (Mystical)
 - Arcane Warding (Mystical)
@@ -64,7 +66,9 @@ The schools of magic (and who can use them) are as follows:
 - Weapon Enhance (Enchantment)
 - Flaming Weapon (Enchantment)
 
-## Tier 2 Spells
+## [[Tier 2 Spells]]
+
+Spells are chosen from levels 5 to 8.
 
 - Burst (Mystic)
 - Identification (Mystic)
