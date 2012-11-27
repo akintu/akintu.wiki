@@ -72,4 +72,6 @@ Welcome to the akintu wiki!
 
 [[Ranged Combat]]
 
+[[Treasure Chests]]
+
 [[Weapon List]]
