@@ -1,6 +1,5 @@
-
 # This page is old and out of date.
-
+# This page is old and out of date.
 - **Arcane Dart** (Mystical)
   - Cost: 3 MP & 5 AP
   - Effect: Deals 2-4 + 1-2 arcane damage per 10 spellpower.
