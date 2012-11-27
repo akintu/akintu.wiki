@@ -114,7 +114,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance is a fast enchant that grants several "physical" buffs, perfect for dealing with foes when elemental bonuses would not be as helpful.  Its mana and AP costs are lower than other Enchantment spells.
 
-- **Lesser Flaming Weapon** (Enchantment)
+- **Flaming Weapon** (Enchantment)
   - Cost: 12 MP & 8 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 10 spellpower bonus fire damage.  
   - Duration: 3 Turns + 1 per 10 spellpower cap 40.
