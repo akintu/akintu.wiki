@@ -86,3 +86,22 @@ Assassin's select one active ability from the Thief or Ranger skill sets every e
   - Effect: Ranged Attack; Requires Stealth.  Breaks Stealth.  Attack with +2 Accuracy, Force * 1.30 and +350% Critical Magnitude.  Lowers your sneak by 5 for a while as enemies are more focused on you.
   - Duration (self-debuff): 8 Turns (does not stack)
   - Cooldown: 3 Turns
+
+### Level 4
+
+- **Dabbles with Poison** (Passive)
+  - Effect: +2 Poison Rating to all applied poisons
+
+### Level 5
+
+- **Risky Shot** (Active)
+  - Cost: 6 AP
+  - Effect: Ranged Attack; Attack from within stealth that has a 20% chance to break stealth.  +15% Critical chance.  If it critically hits, **always** causes bleeding of 5% current hp/turn and reduces enemy attack power by 5%. Enemies immune to bleeding ignore both added effects.
+  - Duration (both): 5 Turns
+  - Cooldown: 1 Turn
+
+### Level 6
+
+- **Panic Step** (Passive)
+  - Effect: If an attack with a % chance to break stealth breaks your stealth, gain +4 Dodge for the incoming monster turn.
+  - Duration: 1 Turn (next monster turn)
