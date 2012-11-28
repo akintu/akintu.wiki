@@ -80,3 +80,28 @@ Dragoons gets to select an active ability every even level, and an extra ability
   - Effect: Melee Attacks; Strike foes in both forward diagonal directions.  Attack with 120% Force and +5% critical magnitude on each.  Must have a polearm equipped.
   - Flavor Text: *With practice, even slow weapons like spears can become lightning fast.*
 
+### Level 4
+
+- **Jumping Recovery** (Passive-Upgrade)
+  - Effect: Jump attack cooldown reduced to 1x per turn.
+
+- **Long Reach** (Active)
+  - Cost: 7 AP
+  - Effect: Melee Attack; Strike a foe from 2 tiles away.  Must have a polearm equipped. Ignores counter-attacks.
+  - Range: 2
+
+### Level 5
+
+- **Crushing Jump Attack** (Passive-Upgrade)
+  - Effect: Jump attack now deals 250% overall damage (75% on miss) and has a **rare** chance of stunning the target.  Huge monsters are immune to the stun.
+
+- **Spear-Pierce** (Active)
+  - Cost: 10 AP
+  - Effect: Melee Attack; -2 accuracy, if hit is successful, has a **reliable** chance to cause bleeding for 10% of current HP each turn.  Deals normal damage.  Must have a polearm equipped.
+
+### Level 6
+
+- **Restful Jump Attack** (Passive-Upgrade)
+  - Effect: The time spent in midair refreshes the Dragoon's resolve.  After a jump attack, a +10% DR buff is given and all DR reduction debuffs on the Dragoon are removed.
+  - Duration (buff): 1 Turn (next enemy turn)
+
