@@ -75,3 +75,25 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Shock and Burn** (Passive)
   - Effect: +5% Fire and Electric damage dealt (from any source.)
+
+### Level 4
+
+- **Explosive Trap** (Active)
+  - Cost: 5 AP
+  - Effect: Tactical; Lay down a trap that deals 5-10 + 5% per 5 Cunning fire damage to the target that triggers it and 75% of that to all foes within 1 Tile.  Does not suffer from the 20% Anarchist damage penalty.
+  - Cooldown: 1 Turn
+
+### Level 5
+
+- **Rushed Delivery** (Passive)
+  - Effect: If you have performed three or more movements this turn, any trap you use on an enemy will deal +50% Overall damage and have an additional +2 Trap Rating.
+
+- **Grab Bag** (Active)
+  - Cost: 10 AP
+  - Effect: AoE; Throw random hazardous trap components at all adjacent enemies.  All enemies in melee range take 2-20 + 5% per 5 Cunning piercing damage with no avoidance roll.  Must have at least three enemies in melee range to activate.
+  - Cooldown: 1 Turn
+
+### Level 6
+
+- **Celebrate Misfortune** (Passive)
+  - Effect: If an enemy fails to save against one of your traps that does not deal damage, you gain +20% Critical Magnitude and Force * 1.10 on all ranged and melee attacks for two turns.
