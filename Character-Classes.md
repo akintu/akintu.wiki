@@ -77,21 +77,34 @@ We have a primary class and a secondary class.  The combination is given a disti
 - (W/T)Trickster: A risky spellcaster that primarily relies on dodging attacks to regenerate large amounts of mana.  Can attack extremely quickly with both ranged and melee attacks but deals little damage per attack.  Cannot move as quickly as he can attack.
 - (W/W)Sorcerer: A caster that backs up his magic with summoned guardians to assist him in combat.
 
-## How abilities are set up -- Needs to be revised...
+## How abilities are set up
 
 ### Core Abilities
 
-Core abilities are unique to each *Primary Class*.  They are always given, and are not selected.  For instance, only the Anarchist, Tactician, Druid, and Marksman will have the Ranger core abilities.
+Core abilities are unique to each *Primary Class*.  They are automatically learned at level 1.
 
-### Optional Abilities
+### Skills
 
-Optional abilities belong to both the *Primary* and *Secondary* classes you chose.  You select from a pool of these.  Every level you choose a single passive optional ability from either of your classes.  At certain levels you will also gain one active optional ability to choose.  Spellcasters will get far fewer active abilities as they have magical spells that they will get to choose from.
+Optional abilities belong to both the *Primary* and *Secondary* classes you chose.  You select from a pool of these.  Depending on whether you can cast magic, and if you are furthermore a Wizard primary you will gain these at a different rate.
 
-For instance the Tactician has X core abilities earned at level 2, gets to select one passive from either Ranger or Wizard, and gets to select one active from either class.
+Non-magic users select a Skill every even level.
 
-### Combination Abilities
+Magic secondary classes select a Skill every third level.
 
-Combination Abilities are similar to core abilities in that you do not choose them.  However, they are different in that only your particular combination (and ordering) of your Primary and Secondary classes will have your combination abilities.
+Wizard primaries select a Skill every fourth level.
+
+### Unique Abilities
+
+Unique Abilities are active abilities granted automatically based on your combination class (and level.)
+
+### Passive-Unique Abilities
+
+These are automatic (not selected in battle) abilities that you earn based on your combination class.
+
+### Traits
+
+Traits are "passive abilities" selected from your primary and secondary pools during each levelup.  You can have up to five traits and each trait may be upgraded up to rank IV.  Once you have selected five different traits, you may only upgrade the ones you chose (cannot select a new trait.)
+
 
 ## Effect of secondary classes on attributes
 
