@@ -73,3 +73,19 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 - **Focal Point** (Passive)
   - Effect: If using a two-handed weapon with an enchantment on it, +15 divine damage on critical hits.
 
+### Level 4 Abilities
+
+- **Blades of Reduction** (Passive)
+  - Effect: If wielding a weapon (or both weapons) that deals slashing damage, successful hits against an enemy reduce its magic resistance by 3 with a **reliable** chance.  Does not stack but lasts entire battle.
+
+### Level 5 Abilities
+
+- **Rebound** (Active)
+  - Cost: 4 AP
+  - Effect: Self-buff; while active, if one of your spells costing 5 MP or more is completely resisted by an enemy, you regain 5 MP.
+  - Duration: 3 Turns
+
+### Level 6 Abilities
+
+- **Improved Martial Mode** (Passive-Upgrade)
+  - Effect:  Martial mode may be actived and sustained at 20% or less MP. Might gained is increased to +7.  Shield bonus is unchanged.
