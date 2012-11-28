@@ -78,3 +78,29 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Shortbow Niche** (Passive)
   - Effect: +10% Critical Magnitude and +1 Accuracy when using a shortbow.
+
+### Level 4
+
+- **Suppressing Fire** (Active)
+  - Cost: 5 AP
+  - Effect: Self-Buff; While active, successful ranged attacks reduce enemy accuracy by 5 and all attack power by 5% but deal only 85% overall damage.  If a short-bow, sling, or crossbow is being used, attacks also have a **rare** chance to cripple movement by 25%.
+  - Duration (self-buff): 4 Turns
+  - Duration (all debuffs): 2 Turns (does not stack)
+
+- **Incredible Focus** (Passive)
+  - Effect: Any "successful" stun attack against the Marksman has a 75% chance to fail anyway.  Additionally, if the Marksman is hit with a ranged physical attack, his accuracy increases by 2 for the next turn. (does not stack)
+
+### Level 5
+
+- **Smoking Projectile** (Active)
+  - Cost: 12 AP
+  - Effect: Ranged Attack; Attack deals 0% overall damage but has +5 accuracy.  If it hits, it ignites the feet (or lower extremity) of the target dealing 2-10 +5% per 5 cunning fire damage each turn.  The smoke from the flames cause a 10 point decrease in accuracy for the duration as well.
+  - Duration: 4 Turns
+
+### Level 6
+
+- **Beacon Trap** (Active)
+  - Cost: 5 AP
+  - Effect: Tactical; If an enemy triggers this trap, it lights them up with a special signal that decreases the effective dodge rating of the target against any Marksmen that choose to attack it with a ranged attack.  Effective Dodge - 15.
+  - Duration (debuff): 3 Turns
+  - Cooldown: 1x per turn  
