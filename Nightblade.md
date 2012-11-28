@@ -33,12 +33,13 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 - MP Gained (secondary): 5 MP (not including Piety bonuses)
 
 # Starting Equipment
-**TODO: Fill in details once we have items**
-1x Slightly Magical Dagger
-1x Leather Armor
-1x Dark Hood (tiny bonus to stealth?)
-?x Basic Hero gear
-120x [[Gold]] pieces
+- 1x Magical Dagger (Random bonus -- 0 + 5 IP)
+- 1x Leather Breastplate
+- 1x Leather Helm
+- 1x Leather Pants
+- 1x Leather Boots
+- 1x [[Basic Hero gear]]
+- 120x [[Gold]] pieces
 
 ## Spells
 Nightblades learn one spell each level.  They can choose to learn a spell from their unique Bane school of magic or from the common schools (Mystic, Natural, Illusion, Primal).  As they are Thief primary classes, they tend to benefit from the Illusion and Bane schools the most.
@@ -59,7 +60,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 - Low-light advantage: (Passive)
   - Flavor Text: *Nightblades are trained in the darkness where no sun nor moonlight can reach them.* 
-  - Effect: +2 Melee accuracy indoors, -2 Melee attack accuracy in wilderness areas.  +1 Awareness.
+  - Effect: +2 Melee accuracy indoors, -2 Melee attack accuracy in outdoor areas.  +1 Awareness.
 
 ### Level 2
 
