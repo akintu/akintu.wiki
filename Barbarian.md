@@ -73,10 +73,43 @@ Barbarians select one ability every even level from the Fighter skill set as wel
 
 - **Desperate Strike** (Active)
   - Cost: 12 AP
-  - Effect: Melee Attack; Must be below 25% HP.  +10 Accuracy, +20% Critical Chance, Force * 2.50 , +10% Armor Penetration, if successful, has a 40% chance to stun enemy for 1 turn.  (Some enemies immune.)
+  - Effect: Melee Attack; Must be below 25% HP.  +10 Accuracy, +20% Critical Chance, Force * 2.50 , +10% Armor Penetration, if successful, has an **occasional** chance to stun enemy for 1 turn.  (Some enemies immune.)
 
 - **Blood on the Edge** (Passive)
   - Effect: Any incoming damage dealing less than 5% of your Max HP is ignored if your HP is below 30% of maximum.
 
 - **Magical Ignorance** (Passive)
   - Effect: -3 Magic resistance (additive)
+
+### Level 4 Abilities
+
+- **Blood of the Ancients** (Active)
+  - Cost: 11 AP
+  - Effect: Self-heal; Recover 15% of Max HP but reduce DR by 5%.
+  - Duration (debuff): 1 Turn (next monster turn)
+  - Cooldown: 3 Turns
+
+- **Stunning Recovery** (Passive)
+  - Effect: Whenever the Barbarian is stunned, he recovers 5% of his max HP.  May occur once per monster turn.
+
+### Level 5 Abilities
+
+- **Walk it Off** (Passive)
+  - Effect: As long as the Barbarian performed at least one movement action this turn, he regains 0.5% Max HP at the end of his turn.
+
+- **Crush Armor** (Active)
+  - Cost: 8 AP
+  - Effect: Melee Attack; Deal 75% Overall damage but reduce enemy DR by 15% for a time (takes place after the damage of this attack.) If a bludgeoning two-handed weapon, or two bludgeoning one-handed weapons are equipped, 100% Overall damage is dealt instead.  If health is above 75%, Accuracy of this attack is +5.
+  - Duration: 3 Turns
+  - Cooldown: 2 Turns
+
+### Level 6 Abilities
+
+- **Guzzle** (Active)
+  - Cost: 1 AP
+  - Effect: Self-buff; The next healing potion you drink has +30% Potion effectiveness.
+  - Duration: Remainder of turn
+  - Cooldown: 1 Turn
+
+- **Improved Berserker Rage** (Passive-Upgrade)
+  - Effect: Berserker Rage increases Might by 15 now, critical magnitude by 70%, and only has a 3 turn cooldown.
