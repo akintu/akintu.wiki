@@ -60,7 +60,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Painful Shot** (Active)
   - Cost: 7 AP
-  - Effect: Ranged Attack; A successful ranged attack will have +10% critical magnitude and will have a 50% chance to lower enemy attack power by 10%.  
+  - Effect: Ranged Attack; A successful ranged attack will have +10% critical magnitude and will have an **occasional** chance to lower enemy attack power by 10%.  
   - Duration: 5 Turns (Does not stack)
 
 ### Level 2
@@ -75,9 +75,29 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Target Throat** (Active)
   - Cost: 8 AP
-  - Effect: Self-buff; For the next few turns, you gain +30% critical magnitude with ranged attacks at the cost of 3 Accuracy.  Additionally, if your weapon has an applied poison, its poison rating is increased by 10.  Your ranged attacks also have a 5% chance to stun for one turn although huge enemies are immune to this effect.
+  - Effect: Self-buff; For the next few turns, you gain +30% critical magnitude with ranged attacks at the cost of 3 Accuracy.  Additionally, if your weapon has an applied poison, its poison rating is increased by 10.  Your ranged attacks also have a **rare** chance to stun for one turn although huge enemies are immune to this effect.
   - Duration: 4 Turns
-  - Cooldown: 4 Turns
+  - Cooldown: 5 Turns
 
 - **Time with Nature** (Passive)
   - Effect: +5% Poison and Cold resistance
+
+### Level 4
+
+- **Trap: Poison Thorn** (Active)
+  - Cost: 5 AP
+  - Effect: Tactical; Lay a trap that deals 5-10 poison elemental damage when triggered and poisons the target for 3-6 + 1 per 4 cunning poison damage each turn afterward.  Trap rating = 18 + 1 per 5 cunning.  Poison Rating: 22 (rolled twice; once for initial damage and once for DoT.)
+  - Duration (DoT): 3 Turns + 1 per 30 Cunning (max 30)
+  - Cooldown: 1x per turn
+
+### Level 5
+
+- **Lethargic Shot** (Active)
+  - Cost: 8 AP
+  - Effect: Ranged Attack; Attack has Force * 1.10 and applies a slowing poison that lowers movement speed by 25% and dodge by 5 points and accuracy by 2 points.  Poison rating = 25 + 1 per 5 cunning.
+  - Duration: 3 Turns
+
+### Level 6
+
+- **Study with Poison** (Passive)
+  - Effect: All poison ratings are increased by 3, poison tolerance by 2, and trap ratings by 1. 
