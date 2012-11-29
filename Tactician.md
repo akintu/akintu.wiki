@@ -51,14 +51,14 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
 
 ### Level 1 (Starting)
 
-- **Lesser Accuracy Favor** (Active)
+- **Accuracy Favor** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; Place a favor on an adjacent tile that will grant a small accuracy buff to allies (or yourself) that pass through, or end their turn on it.  +3 Accuracy (+1 per 6 Cunning.)
+  - Effect: Tactical; Place a favor on an adjacent tile that will grant a small accuracy buff to allies (or yourself) that pass through, or end their turn on it.  +3 Accuracy (+1 per 4 Cunning.)
   - Charges: 3
   - Duration (buff): 2 Turns
   - Cooldown: 1 Turn
 
-- **Lesser Mana Favor** (Active)
+- **Mana Favor** (Active)
   - Cost: 5 AP
   - Effect: Tactical; Place a favor on an adjacent tile that will grant a small amount of mana recovery to allies (or yourself) that pass through, or end their turn on it.  +5 MP recovered (+1 per 6 Cunning.)
   - Charges: 3 (Charges are spent even if an ally that cannot use mana steps on it.)
@@ -81,3 +81,32 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
   - Effect: Tactical; Trap reduces the maximum range of non-magical ranged attacks of the enemy that walks over it by 2 tiles (down to a minimum of 4 tiles.) Trap rating 30 + 1 per 4 Cunning.
   - Duration: 2 Turns
   - Cooldown: 1x per turn
+
+### Level 4
+
+- **Mage Hunting** (Active)
+  - Cost: 10 AP
+  - Effect: Self-buff; Against enemies with any mana, Melee/Ranged attacks: +2 Accuracy, +10% Overall damage, Hits have a **frequent** chance of causing an 8% chance to fail to cast spells.
+  - Duration (buff): 5 Turns
+  - Duration (debuff): 3 Turns
+  - Cooldown: 5 Turns
+
+### Level 5
+
+- **Tactical Resistance** (Passive)
+  - Effect: +3 Magic Resistance, +10% Arcane Resistance, +5% Shadow Resistance
+   
+- **Mighty Favor** (Active)
+  - Cost: 5 AP
+  - Effect: Tactical; Place a favor on an adjacent tile that will grant a small amount of bonus Might to allies (or yourself) that pass through, or end their turn on it.  +6 Might (+1 per 6 Cunning.)
+  - Charges: 3
+  - Duration (buff): 2 Turns
+  - Cooldown: 1 Turn
+
+### Level 6
+
+- **Improved Basic Favors** (Passive-Upgrade)
+  - Effect: Accuracy Favor's buff lasts 4 turns (up from 2).  Mana Favor has 4 charges (up from 3) and costs 1 less AP to place (down to 4 AP).  Mighty Favor has a 1x per turn cooldown (down from 1 Turn).
+
+- **Offensive Tactics** (Passive)
+  - Effect: +3 to all Trap Ratings, +1 to Illusion spellpower, -1 Awareness. 
