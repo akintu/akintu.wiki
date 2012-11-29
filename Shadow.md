@@ -59,8 +59,8 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 
 ### Level 2 Abilities
 
-- **Bleeding Back** (Passive)
-  - Effect: Backstabs now deal 3% of Current HP per turn for 2 turns as bleeding damage.
+- **Bleeding Back** (Passive-Upgrade)
+  - Effect: Backstabs now additionally deal 3% of Current HP per turn for 2 turns as bleeding damage.
 
 - **Treasure Bag** (Passive)
   - Effect: Carrying stolen goods has taught you better ways to bear heavy loads.  +15 lbs. carrying capacity.
@@ -82,3 +82,29 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 
 - **Sling Skills** (Passive)
   - Effect: +5 Accuracy with slings.
+
+### Level 4 Abilities
+
+- **Stealth Recovery** (Active)
+  - Cost: 2 AP
+  - Effect: Recover 3% of max HP, but must be in stealth (does not break stealth.)
+  - Cooldown: 2 Turns
+
+- **Hide in Peril** (Passive)
+  - Effect: When hit by a melee or ranged attack that deals at least 40% of your maximum HP in damage to you, you have a 75% chance to immediately enter stealth if you aren't in stealth already.
+
+### Level 5 Abilities
+
+- **Stunning Backstab** (Passive-Upgrade)
+  - Effect: Successful backstabs have an **occasional** chance to stun the target. More likely against smaller targets.
+
+### Level 6 Abilities
+
+- **Sudden Flurry** (Active)
+  - Cost: 6 AP
+  - Effect: Melee Attack; -4 Accuracy, -15% overall damage.  If you have used a sudden flurry earlier in this turn, +25% overall damage instead.  If any of your sudden flurries were performed from stealth (including this one), +15% critical chance.  Has an **occasional** chance to cause an enemy to be unable to move during their next turn and have their dodge reduced by 4 for the remainder of *this* turn.  More effective against smaller enemies.
+  - Duration: next monster turn and present turn.
+
+- **Shadow-Melder** (Passive)
+  - Effect: +4 Sneak
+
