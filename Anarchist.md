@@ -90,7 +90,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Grab Bag** (Active)
   - Cost: 10 AP
-  - Effect: AoE; Throw random hazardous trap components at all adjacent enemies.  All enemies in melee range take 2-20 + 5% per 5 Cunning piercing damage with no avoidance roll.  Must have at least three enemies in melee range to activate.
+  - Effect: AoE; Throw random hazardous trap components at all adjacent enemies.  All enemies in melee range take 2-20 + 5% per 5 Cunning piercing damage with no avoidance roll.
   - Cooldown: 1 Turn
 
 ### Level 6
