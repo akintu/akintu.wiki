@@ -73,7 +73,7 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
 - **Buffer Strike** (Active)
   - Cost: 10 AP
   - Effect: Melee Attack; +3 Accuracy, if successful gain 10 HP + 1 per 15 Spellpower bonus HP (above maximum)
-  - Duration: 4 Turns
+  - Duration: 4 Turns (does not stack)
   - Cooldown: 2 Turns
 
 - **Rapid Retreat** (Passive)
@@ -83,3 +83,24 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
 
 - **Military Training** (Passive)
   - Effect: If wielding a club weapon, +5 Might.  If wielding a non-club weapon, +2 Accuracy. If wielding a shield, +3 magic resist. If not wielding a shield, +2 spellpower.
+
+### Level 4
+
+- **Inner Might** (Active)
+  - Cost: 4 AP
+  - Effect: Self-buff; +3 Might + 1 per 5 spellpower as long as mana remains above 75% of maximum.
+  - Duration: 2 Turns (unless mana falls to 75% or lower)
+  - Cooldown: 3 Turns
+
+### Level 5
+
+- **Refraction** (Passive)
+  - Effect: After casting a spell with range of 3 or less, gain +5% DR for the next turn. Does not stack.
+
+### Level 6
+
+- **Deflecting Rod** (Active)
+  - Cost: 6 AP
+  - Effect: Self-buff; Charge your weapon to deflect some magical attacks in an area.  +4 Magic Resistance and +10% Electric resistance to all allies within 3 tiles (including yourself.)  Must be wielding a two-handed melee weapon to activate.
+  - Duration: 3 Turns
+  - Cooldown: 3 Turns
