@@ -120,7 +120,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Urgency Attack** (Active)
   - Cost: 9 AP
-  - Effect: Melee Attack; -2 Accuracy, Deal 160% Overall damage if below 60% of maximum HP.
+  - Effect: Melee Attack; -2 Accuracy, Deal 210% Overall damage if below 60% of maximum HP.
   - Required Style(s): Panther or Dragon
 
 ### Level 5
