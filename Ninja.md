@@ -112,6 +112,33 @@ Because Ninja select a passive style to upgrade every level as well as their pas
   - Effect: Defense; Gain +10 Dodge against the first melee attack against you the coming turn.  If you dodge, immediately counterattack.  Crane Effect: 150% overall damage, Snake Effect: +10 Accuracy, Dragon Effect: 120% overall damage, +4 accuracy.
   - Required Style(s): Crane, Snake, or Dragon
 
+### Level 4
+
+- **Hidden Slice** (Active)
+  - Cost: 5 AP
+  - Effect: Melee/Ranged Attack; +1 Accuracy, Deal 70% damage overall.  Will never break conceal. Must be using a slashing weapon (including shuriken).
+
+- **Urgency Attack** (Active)
+  - Cost: 9 AP
+  - Effect: Melee Attack; -2 Accuracy, Deal 160% Overall damage if below 60% of maximum HP.
+  - Required Style(s): Panther or Dragon
+
+### Level 5
+
+- **Whittle Away** (Active)
+  - Cost: 10 AP
+  - Effect: Melee/Ranged Attack; +3 Accuracy (+5 if snake or crane), deals 90% overall damage (100% if tiger), Attack has a **frequent** chance of lowering enemy attack power by 15% -- more likely against larger foes.   
+  - Required Style(s): Snake, Crane or Tiger
+
+### Level 6
+
+- **Chi blast** (Active)
+  - Cost: 15 AP (13 AP if Dragon)
+  - Effect: Ranged Holy Attack; Fire a ball of chi toward a target at a small distance, dealing 20-45 Holy damage + 10% per 5 piety. This attack never misses.
+  - Cooldown: 3 Turns
+  - Range: 3 Tiles (5 if Snake)
+  - Required Style(s): Dragon or Snake
+
 # This page is old but do not delete
 # Martial Styles
 
@@ -144,24 +171,3 @@ The styles are set up to encourage a different feel to different ninjas, such th
 [[Dragon Master]] is modeled off of styles that intentionally incorporate the best pieces of other martial arts.  There aren't really Dragon styles to my knowledge, but the Dragon mentality does exist.  Spinning attacks as can be seen in Taekwondo, or more subtly in some Shaolin styles where you rotate around opponents while striking from different angles are key to this style.  Additionally, people that adhere to Dragon mentality (excluding Taekwondo practitioners, who focus almost exclusively on one hard and fast kick to get the job done) tend to be the masterminds that size up opponents and use whatever skill set is needed to counter their personal physique.
 
 - A hybrid style that has some of the benefits of each of the others.  Additionally, is capable of dealing with multiple foes at once better than the other styles.
-
-# Abilities
-Ninja learn an ability every level, except for on levels divisible by 5.  On those levels they must choose from an ability pool specific to their martial style.
-
-## Starting skills:
-
-- Movement: 3 AP
-- Base Attack: 5 AP
-- Ranged Attack: 6 AP
-- Conceal: 11 AP :: (When used out of combat, is treated like stealth for purposes of avoiding encounters.  When used in combat, does not fool monsters but does grant a 35% chance to have physical attacks *miss*, which is rolled before normal accuracy vs. dodge.  Attacks performed while concealed each have a 50% chance of breaking concealment; otherwise it lasts until the end of combat.  Movement costs 6 AP while concealed.)
-
-## Level 2 unlocked options: (Choose One)
-
-### Active Abilities:
-tbd
-
-### Passive Abilities:
-tbd
-
-### Upgraded Abilities: 
-tbd
