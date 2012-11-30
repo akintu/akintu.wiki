@@ -63,7 +63,7 @@ Sorcerers gain one active ability of their choice from the Wizard skill set ever
 
 - **Guardian of Safety** (Active)
   - Cost: 12 AP
-  - Effect: Summon; Summon a Fair Dagger to attack your foes with melee attacks.  View the [[Vampiric Dagger]] page for more details on its characteristics.
+  - Effect: Summon; Summon a Vampiric Dagger to attack your foes with melee attacks.  View the [[Vampiric Dagger]] page for more details on its characteristics.
   - Cooldown: 4 Turns
   - On death: -1 HP to Sorcerer
   - Duration: Entire battle
@@ -92,3 +92,31 @@ Sorcerers gain one active ability of their choice from the Wizard skill set ever
   - Effect: Summon; Summon an Acidic Jelly to attack your foes with ranged attacks.  View the [[Acidic Jelly]] page for more details on its characteristics. 
   - Cooldown: 10 Turns
   - On death: -18 HP to Sorcerer
+
+### Level 4
+
+- **Bolster Guardian** (Active)
+  - Cost: 8 AP
+  - Effect: Buff; Augment your guardian with additional accuracy and attack power.  +3 Accuracy, +10% Attack power.
+  - Duration: 5 Turns
+  - Range: 6 Tiles
+  - Cooldown: 3 Turns
+
+### Level 5
+
+- **Empathy Shell** (Active)
+  - Cost: 10 AP
+  - Effect: Self-buff; Physical damage dealt to you is reduced by 50%.  That damage is instead delivered to your summon.  (Ignores summon's defenses.)
+  - Duration: 5 Turns
+  - Cooldown: 5 Turns
+
+- **Guardian of Stones** (Active)
+  - Cost: 10 AP
+  - Effect: Summon; Summon a Stone Hurler to attack your foes with ranged attacks.  View the [[Stone Hurler]] page for more details on its characteristics. 
+  - Cooldown: 9 Turns
+  - On death: -15 HP to Sorcerer
+
+### Level 6
+
+- **Synergy Resistance** (Passive)
+  - Effect: +2 Magic Resistance while you have an active guardian.
