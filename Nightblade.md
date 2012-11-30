@@ -78,6 +78,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Flavor Text: *The Nightblade has discovered the shortest distance between any two points isn't always a straight line.*
   - Cost: 6 AP
   - Effect: Perform a double movement in stealth.
+  - Cooldown: 1 Turn
 
 ### Level 5
 
