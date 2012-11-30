@@ -85,3 +85,26 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
 
 - **Risky Fighting** (Passive)
   - Effect: +4 Accuracy and +5% Critical chance with melee weapons if dual wielding
+
+### Level 4
+
+- **Curious Drain** (Active)
+  - Cost: 6 AP
+  - Effect: Melee/Ranged Attack; -4 Accuracy, if it hits it lowers enemy dodge by 8 and grants +8 dodge to the Trickster.
+  - Duration (buff/debuff): 4 Turns (does not stack)
+  - Cooldown: 1x per turn
+
+- **Slightly Smugger** (Passive)
+  - Effect: If the trickster successfully dodges an attack the previous turn, +3 Spellpower for the next turn.
+
+### Level 5
+
+- **Just Plain Lucky** (Passive)
+  - Effect: +3 Dodge
+
+### Level 6
+
+- **Scar Cut** (Active)
+  - Cost: 3 AP
+  - Effect: Melee Attack; 30% Overall damage, +20 Accuracy.
+  - Cooldown: 1x per turn 
