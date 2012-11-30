@@ -69,3 +69,27 @@ Arcane archers are primarily casters.  They only select one active ability every
   - Cost: 5 AP
   - Effect: Ranged Attack; This ranged attack recovers triple the mana it otherwise would.
   - Cooldown: 2 Turns
+
+### Level 4
+
+- **Improved Arcane Threading** (Passive-Upgrade)
+  - Effect: Arcane Threading now adds +5 Arcane damage per shot.
+
+- **Electric Threading** (Active)
+  - Cost: 1 AP
+  - Effect: self-buff; All ranged attacks performed with either bows or crossbows will deal +1-8 electric damage.  
+  - Duration: Entire battle unless replaced by another threading.
+
+### Level 5
+
+- **Warp Shot** (Active)
+  - Cost: 10 AP
+  - Effect: Ranged Attack; -2 Accuracy, attack knocks back target 1 tile and slows movement speed by 50%. Huge creatures are immune.
+  - Duration: 2 Turns
+  - Cooldown: 1 Turn
+
+### Level 6
+
+- **Precision Threading** (Active)
+  - Cost: 1 AP
+  - Effect: +9 Accuracy, +3% Critical hit chance, all ranged attacks generate 2 less MP per shot.
