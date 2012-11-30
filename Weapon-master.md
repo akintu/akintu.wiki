@@ -2,8 +2,6 @@
 
 The Weaponmaster is a very defensive class capable of taking a beating while dishing out counterattacks.  As he gains levels, he will be able to counterattack from almost every angle of melee attack.  There are viable options for this character for dual-wielding and two-handed weapons, but the weaponmaster shines the most when equipping a shield.
 
-(In fact, the Weaponmaster also has access to the unique, but odd, ability of wielding two heavy shields at once.  While doing so, he will be able to absorb a large amount of damage due to his high DR but will be unable to perform basic attacks.  He will, however be capable of performing a special counterattack that deals a moderate amount of bludgeoning damage.) -- *Making a double shield build might be less fun than I thought.  I might remove this... -Devin.*
-
 ## Theme
 
 "Weaponmaster" is a title granted only to the strongest warrior or most promising pupil within five days' journey from his kingdom.  Weaponmasters come in warrior/pupil pairs to show the world the difference decades of combat can make on the body.  The most striking difference after the massive amount of chiseled muscle and tendon is the vast number of scars covering the senior "master".    
