@@ -75,3 +75,21 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 - **Hold the Line** (Passive)
   - Effect: If your HP is lower than 30%, you gain +5% DR until it reaches 30% or higher.  Must have a shield equipped.
 
+### Level 4
+
+- **Direct Counterattack** (Passive-Upgrade)
+  - Effect: Upon being attacked in melee by an enemy directly in front of you *or in front-diagonal of you*, you will immediately counterattack with a basic melee attack during the enemy's turn.
+
+### Level 5
+
+- **Two-Weapon Glancing** (Passive)
+  - Effect: If equipped with two weapons, gain +2% DR against melee attacks.
+
+- **Rapid Bandaging** (Passive)
+  - Effect: When a bleeding effect would normally be applied to the Weaponmaster, there is a 50% chance that it will not. 
+
+### Level 6
+
+- **Cleave** (Active)
+  - Cost: 8 AP
+  - Effect: Melee Attack; -5 Accuracy, Deal 80% Damage to primary target and 30% damage to any other adjacent foes in a 180 degree arc.  If an axe weapon (or two) is equipped, primary damage is increased to 100%.
