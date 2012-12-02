@@ -45,6 +45,14 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Critical: +100% Damage
   - *Why should I choose this spell?* Spiritual Beam has a very low AP cost and can be cast many times in a single turn. If some of those hits are criticals, this spell will deal large amounts of damage in a turn. It can only hit one target at a time, unlike Lightning bolt, but does not suffer reduced damage from partial resists either.
 
+- **Charge** (Primal)
+  - Cost: 15 MP & 10 AP
+  - Effect: Buff; Increase the amount of fire, cold, and electrical damage your target deals by 20% + 1% per 5 spellpower.
+  - Cooldown: 1 Turn
+  - Duration: 4 Turns
+  - Range: 6 Tiles
+  - *Why should I choose this spell?* Charge can improve the damage output of yourself, another caster, or perhaps a melee ally with an elemental property on his weapon.  With high spellpower, the damage increase is very substantial.
+
 - **Icy Mist** (Primal)
   - Cost: 26 MP & 14 AP & 4 AP (Preserved)
   - Effect: AoE\Debuff; Summon an Icy mist over a 5x5 area to slow and damage your enemies. Deals 10-14 + 5% per 5 spellpower cold damage to all enemies in the region each turn it is active. Slows movement by 50% and dodge by 5 for all enemies in the region for their next turn. Spell requires 4 AP to preserve its effect each turn but otherwise lasts indefinitely. Enemies with 50%+ Cold resistance will ignore all effects.
@@ -106,4 +114,4 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Duration: 2 + 1 per 20 spellpower (cap 80)
   - *Why should I choose this spell?* Spellhunger weapons deal bonus electric damage and drain mana from their targets if they have any. This makes it an excellent anti-caster buff, although the damage alone is enough to make this spell worthwhile. The downside is the duration is shorter than other enchantments, and the MP and AP costs are very high. However, if your spellpower is significant, this can become a powerful buff to bestow when fighting enemies that rely on mana.
 
-# WIP -- Need two more spells.
+# WIP -- Need one more spell.
