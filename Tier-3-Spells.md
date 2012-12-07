@@ -53,6 +53,16 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 6 Tiles
   - *Why should I choose this spell?* Charge can improve the damage output of yourself, another caster, or perhaps a melee ally with an elemental property on his weapon.  With high spellpower, the damage increase is very substantial.
 
+- **Torch** (Primal)
+  - Cost: 33 MP & 13 AP
+  - Effect: Damage/DoT; Deal 20-45 + 5% per 5 spellpower fire damage as well as 10-25 + 5% per 5 spellpower fire damage each turn afterward.  Lowers Fire resistance of the target by 5% as well.
+  - Duration: 4 Turns + 1 per 50 spellpower (cap 50) (DoT will stack, resistance debuff will not.)
+  - Cooldown: 1 Turn
+  - Range: 6
+  - Partial: Direct damage and lowered fire resistance is ignored.
+  - Critical: Fire resistance is lowered by 10% instead of 5%.
+  - *Why should I choose this spell?* Torch deals immense fire damage, even if the target has a modest amount of fire resistance.  Much of its power relies on not being partially resisted, as the immediate damage and the debuff will be ignored if it is partially resisted.  This spell is similar to the Bane spell Haunt, but has better range, a shorter cooldown, a longer duration, and a critical bonus.  However, it does cost more MP and AP to cast.
+
 - **Icy Mist** (Primal)
   - Cost: 26 MP & 14 AP & 4 AP (Preserved)
   - Effect: AoE\Debuff; Summon an Icy mist over a 5x5 area to slow and damage your enemies. Deals 10-14 + 5% per 5 spellpower cold damage to all enemies in the region each turn it is active. Slows movement by 50% and dodge by 5 for all enemies in the region for their next turn. Spell requires 4 AP to preserve its effect each turn but otherwise lasts indefinitely. Enemies with 50%+ Cold resistance will ignore all effects.
@@ -113,5 +123,3 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Range: 3 Tiles
   - Duration: 2 + 1 per 20 spellpower (cap 80)
   - *Why should I choose this spell?* Spellhunger weapons deal bonus electric damage and drain mana from their targets if they have any. This makes it an excellent anti-caster buff, although the damage alone is enough to make this spell worthwhile. The downside is the duration is shorter than other enchantments, and the MP and AP costs are very high. However, if your spellpower is significant, this can become a powerful buff to bestow when fighting enemies that rely on mana.
-
-# WIP -- Need one more spell.
