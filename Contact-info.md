@@ -14,6 +14,6 @@ Murray, UT  84117
 
 Devin Ekins  
 801-631-3384  
-iamtheolive@gmail.com
+iamtheolive@gmail.com  
 4659 S Stillwood Circle
 SLC, UT 84117
