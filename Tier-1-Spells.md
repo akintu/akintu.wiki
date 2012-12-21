@@ -8,48 +8,48 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Arcane Dart** (Mystical)
   - Cost: 2 MP & 5 AP
-  - Effect: Deals 2-4 + 15% arcane damage per 5 spellpower.
-  - Critical: +15% Damage
+  - Effect: Deals 2-4 + 3% arcane damage per 1 spellpower.
+  - Critical: +20% Damage
   - Range: 8 Tiles
   - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the critical bonus.
 
-- **Arcane Warding** (Mystical)
+- **Arcane Ward** (Mystical)
   - Cost: 7 MP & 9 AP
-  - Effect: Self-buff; adds 5 to dodge chance, 5% DR, and 5 magic resistance.  Increases by 1,1%,1 every 15 spellpower.
-  - Duration: 3 Turns + 1 per 10 spellpower cap 30.
+  - Effect: Self-buff; adds 5 to dodge chance, 5% DR, and 5 magic resistance.  Effects increase by 1% per 1 spellpower.
+  - Duration: 3 Turns + 1 per 10 spellpower (cap 6 turns)
   - *Why should I choose this spell?* Arcane Warding provides well-rounded defenses that last for a moderate duration.  The mana cost is low, making it easy to re-cast in longer battles if needed.
 
 - **Mystic Shield** (Mystical)
   - Cost: 15 MP & 12 AP
-  - Effect: Self-buff; grants 10 + 3 Bonus HP per 5 spellpower.
+  - Effect: Self-buff; grants 10 + 6% Bonus HP per 1 spellpower.
   - Duration: 5 Turns
   - Cooldown: 3 Turns
   - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower tier spell, at later levels it will not be as big of an issue.
 
 - **Flicker of Life** (Natural)
   - Cost: 15 MP & 9 AP
-  - Effect: Healing; restores 10-20 + 10% per 5 spellpower.
+  - Effect: Healing; restores 10-20 + 2% per 1 spellpower.
   - Range: 6 Tiles
   - *Why should I choose this spell?* Flicker of Life has the longest range of any healing spell, making it an ideal choice for a healer that wishes to stay out of the fray of combat.
 
 - **Stone Guard** (Natural)
   - Cost: 15 MP & 9 AP
-  - Effect: Buff; Gives the target +10% DR and +10 Poison Tolerance. (+1% DR Bonus and +1 tolerance per 15 spellpower)
-  - Duration: 4 Turns + 1 per 20 spellpower cap 40.
+  - Effect: Buff; Gives the target +10% DR and +10 Poison Tolerance. (+0.8% effect per 1 spellpower)
+  - Duration: 4 Turns + 5% per 1 spellpower cap 6 turns.
   - Range: 4 Tiles
   - *Why should I choose this spell?* Stone Guard gives a good boost to DR.  It is very useful against enemies that have a natural poison on their attacks.
 
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
-  - Effect: Damage; deal 2-9 fire damage + 25% per 5 spellpower.
+  - Effect: Damage; deal 2-9 fire damage + 5% per 1 spellpower.
   - Partial: Deals 1/2 damage.
-  - Critical: +10% Fire damage
+  - Critical: +20% Fire damage
   - Range: 7 Tiles
   - *Why should I choose this spell?* Singe deals a moderate amount of damage for a low mana and AP cost.  Be warned that this spell will be far less effective against fire resistant enemies or those with magical resistance.  If you attempt to use Singe against an enemy with both resistances, you will find it far less useful.
 
 - **Chill** (Primal)
   - Cost: 10 MP & 6 AP
-  - Effect: Damage, debuff; deal 1-12 cold damage + 5% per 5 spellpower.  Has a **Frequent** chance to reduce the dodge of the target by 5 (+1 per 15 spellpower.)
+  - Effect: Damage, debuff; deal 1-12 cold damage + 1% per 1 spellpower.  Has a **Frequent** chance to reduce the dodge of the target by 5 (+1.2% per 1 spellpower.)
   - Duration: Debuff lasts 2 Turns (does not stack.)
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
