@@ -2,6 +2,17 @@
 
 This page is reserved to list common statuses that may befall a player or monster.  Status effects of varying magnitudes are maintained internally, but are only displayed to the players as a single icon.  The duration of the longest effect of that type is indicated by the number on the status icon.  Most status icons are unique (among status icons) but may be shared with spell or ability icons.
 
+## Positive Effects
+
+- Health Buffer
+  - Gives temporary HP that is reduced upon incoming damage instead of actual (permanent) HP.
+
+- Increased DR%
+
+- Increased Dodge
+
+- Increased Magic Resistance
+
 ## Negative Effects
 
 - Stun
