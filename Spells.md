@@ -84,3 +84,22 @@ Spells are chosen from levels 5 to 8.
 - Smoke Screen (Illusion)
 - Shrink (Enchantment)
 - Frost Weapon (Enchantment)
+
+## [[Tier 3 Spells]]
+
+Spells are chosen from levels 9 to 12.
+
+- Runic Circle of Protection (Mystic)
+- Runic Circle of Defiance (Mystic)
+- Arcane Missile Barrage (Mystic)
+- Expunge (Natural)
+- Spiritual Beam (Natural)
+- Charge (Primal)
+- Torch (Primal)
+- Icy Mist (Primal)
+- Exude Darkness (Bane)
+- Fever (Mental)
+- Dump Mana (Mental)
+- Periphery (Illusion)
+- Dazzling Lights (Illusion)
+- Spellhunger Weapon (Enchantment)
