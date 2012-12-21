@@ -56,7 +56,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Shock** (Primal)
   - Cost: 13 MP & 7 AP
-  - Effect: Damage; Deals 15-22 + 7% per 5 spellpower electric damage to the target.
+  - Effect: Damage; Deals 15-22 + 1.4% per 1 spellpower electric damage to the target.
   - Partial: 1/2 Damage
   - Cooldown: 1x/Turn
   - Range: 2 Tiles
@@ -72,14 +72,14 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Stutter** (Mental)
   - Cost: 14 MP & 9 AP
-  - Effect: Debuff; Target has a 10% chance to fail when casting a spell and has -5 spellpower (-1 per 10 spellpower.)
+  - Effect: Debuff; Target has a 10% chance to fail when casting a spell and has -5 spellpower (-2% per 1 spellpower.)
   - Range: 6 Tiles
   - Duration: 5 Turns
   - *Why should I choose this spell?* This is a good anti-caster spell but it has no use against non-spellcasting monsters.  While the percentage chance to fail is nice, the penalty to spellpower makes it easier to resist the 90% of the spells that still are cast.  Because this is a debuff, it benefits the entire party instead of one person that you might suspect will be the target of a magical attack.  Notice that this spell has no partial resistance -- this is good as many monsters that cast spells will have some magical resistance.
 
 - **Cloud Vision** (Bane)
   - Cost: 9 MP & 9 AP
-  - Effect: Debuff; Causes the enemy to have a -5 (-1 per 15 spellpower) to their accuracy.  Ineffective against enemies with no eyes.  
+  - Effect: Debuff; Causes the enemy to have a -5 (-1.2% per 1 spellpower) to their accuracy.
   - Duration: 5 Turns +1 per 10 spellpower
   - Partial: 1/2 accuracy penalty
   - Range: 6 Tiles
@@ -87,8 +87,8 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Haunt** (Bane)
   - Cost: 20 MP & 11 AP
-  - Effect: Damage & DoT; Deal 13-20 +5% per 5 spellpower shadow damage immediately.  The target also takes 2-8 +5% per 10 spellpower shadow damage for the next few turns.
-  - Duration: 3 Turns + 1 per 50 spellpower cap 50.
+  - Effect: Damage & DoT; Deal 13-20 +1% per 1 spellpower shadow damage immediately.  The target also takes 2-8 +0.5% per 1 spellpower shadow damage for the next few turns.
+  - Duration: 3 Turns + 1 per 50 spellpower cap 4 turns
   - Partial: DoT is ignored.
   - Range: 5
   - Cooldown: 2 Turns
@@ -98,25 +98,25 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Cost: 20 MP & 6 AP
   - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Characters in the region have their sneak increased by 10.  Additionally, characters wishing to enter stealth in the area may do so with the AP cost reduced by 5.
   - Range: 3 Tiles to center of 3x3 region.
-  - Duration: 3 Turns + 1 per 30 spellpower cap 90.
+  - Duration: 3 Turns + 1 per 30 spellpower cap 6 turns
   - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
 
 - **Blurry** (Illusion)
   - Cost: 6 MP & 3 AP
-  - Effect: Self-buff; Cause your image, sound, and smells produced to all become slightly distorted leading monsters to find you harder to target precisely.  Dodge and Sneak +5 + 1 per 10 Sorcery.
+  - Effect: Self-buff; Cause your image, sound, and smells produced to all become slightly distorted leading monsters to find you harder to target precisely.  Dodge and Sneak +5 + 2% per 1 spellpower.
   - Duration: 1 Turn (does not stack)
   - *Why should I choose this spell?*  Blurry grants a modest bonus to your dodge but does so with very little AP cost.  This allows you to prepare for an anticipated attack the coming turn without taking away from your other activities.  That doesn't mean that Blurry should be used constantly -- because it only lasts the coming turn, it should be used when you think it is likely that a monster will target you with a physical attack.
 
 - **Weapon Enhance** (Enchantment)
   - Cost: 9 MP & 5 AP
-  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy, +5% critical damage, +3% Armor Penetration, +1% Critical Chance.  (+3, +5%, +2%, +0.5% per 15 spellpower)
-  - Duration: 3 Turns + 1 per 10 spellpower cap 40.
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy, +5% critical damage, +3% Armor Penetration, +1% Critical Chance.  (+7%, +7%, +5%, +3.5% per 1 spellpower)
+  - Duration: 3 Turns + 1 per 10 spellpower cap 7 turns
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance is a fast enchant that grants several "physical" buffs, perfect for dealing with foes when elemental bonuses would not be as helpful.  Its mana and AP costs are lower than other Enchantment spells.
 
 - **Flaming Weapon** (Enchantment)
   - Cost: 12 MP & 8 AP
-  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1 per 10 spellpower bonus fire damage.  
-  - Duration: 3 Turns + 1 per 10 spellpower cap 40.
+  - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1% per 1 spellpower bonus fire damage.  
+  - Duration: 3 Turns + 1 per 10 spellpower cap 7 turns.
   - Range: 3 Tiles
   - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP and AP than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
