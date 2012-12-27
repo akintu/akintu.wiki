@@ -91,13 +91,13 @@ Hit points are determined purely by your primary class.
 
 - **Wound Leg**
   - Cost: 9 AP
-  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 25 and may decrease movement speed by 50%.  Effective vs. creatures with legs.
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 15 and may decrease movement speed by 50%.
   - Duration: 3 Turns
   - Flavor Text: *It is surprisingly difficult to run with a broken leg.*
 
 - **Wound Arm**
   - Cost: 9 AP 
-  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy accuracy by 10 and enemy attack power by 10%.  Effective vs. creatures with arms.
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy accuracy by 6 and enemy attack power by 10%.
   - Duration: 3 Turns
   - Flavor Text: *He said it was just a flesh wound.*
 
