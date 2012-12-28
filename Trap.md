@@ -1,6 +1,6 @@
 # Overview
 
-Traps are hidden objects that either deal damage, or give a timed debuff (or both) to the player that walks over them.  The [[Ranger]] primary class can set traps in combat.  Those traps will only harm monsters, even if a player walks over the trap or ends his turn on it.  Traps set by [[ranger]]s will always hit their target if stepped on; traps encountered by players in either the overworld or in combat are possible to evade via [[Trap Evade]].  
+Traps are hidden objects that either deal damage, or give a timed debuff (or both) to the player that walks over them.  The [[Ranger]] primary class can set traps in combat.  Those traps will only harm monsters, even if a player walks over the trap or ends his turn on it.  Traps encountered in either the overworld or in combat are possible to evade via [[Trap Evade]].  
 
 ## Properties of Traps
 
