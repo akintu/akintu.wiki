@@ -99,6 +99,7 @@ Dragoons gets to select an active ability every even level, and an extra ability
 - **Spear-Pierce** (Active)
   - Cost: 10 AP
   - Effect: Melee Attack; -2 accuracy, if hit is successful, has a **reliable** chance to cause bleeding for 10% of current HP each turn.  Deals normal damage.  Must have a polearm equipped.
+  - Duration: 3 Turns
 
 ### Level 6
 
