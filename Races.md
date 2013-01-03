@@ -32,8 +32,8 @@ Races give small statistic bonuses and small penalties.  While some racial choic
 
 > [Khajiit](http://elderscrolls.wikia.com/wiki/Khajiit):
 > * +2 Dexterity
-> * +2 Stealth
-> * -2 Defense when outside
+> * +2 Sneak
+> * -2% DR when outside
 > * -2 Piety
 
 # Race discussion: #
