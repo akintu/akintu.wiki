@@ -17,7 +17,6 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Cost: 5 MP & 5 AP (if used in combat)
   - Effect: Utility\Self-Buff; Will attempt to identify all items in your inventory as though you had 10 more Sorcery and Piety than you actually have.  If used in combat, it will grant a self buff that increases your spellpower by 5 points.
   - Duration (Buff): 5 Turns (Does not stack)
-  - Duration (Identify): 60 seconds
   - *Why should I choose this spell?* Being able to identify items without equipping them first both saves you from the effects of curses and gives you bonus Experience. This option is cheaper than going to a shopkeeper to identify gear as well. Keep in mind that if you have abysmal Sorcery and/or Piety, this spell might not be enough to make a difference in your identification efforts.  In combat this spell can be used early on to give your other spells more impact or perhaps simply allow them to overcome enemy magical resistance.
 
 - **Hovering Shield** (Mystic)
