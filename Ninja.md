@@ -128,6 +128,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 - **Whittle Away** (Active)
   - Cost: 10 AP
   - Effect: Melee/Ranged Attack; +3 Accuracy (+5 if snake or crane), deals 90% overall damage (100% if tiger), Attack has a **frequent** chance of lowering enemy attack power by 15% -- more likely against larger foes.   
+  - Duration (debuff): 3 Turns
   - Required Style(s): Snake, Crane or Tiger
 
 ### Level 6
