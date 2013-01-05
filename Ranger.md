@@ -139,8 +139,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank I: +2 Poison Tolerance, +2% Poison Resistance
   - Rank II: +3 Poison Tolerance, +4% Poison Resistance
   - Rank III: +4 Poison Tolerance, +6% Poison Resistance
-  - Rank IV: +5 Poison Tolerance, +8% Poison Resistance
-  - Rank V: +7 Poison Tolerance, +10% Poison Resistance
+  - Rank IV: +6 Poison Tolerance, +9% Poison Resistance
 
 - **Explorer**
   - Effect: Increase Trap Evade, Awareness, and Gold Find
