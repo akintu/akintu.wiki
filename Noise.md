@@ -2,7 +2,7 @@
 
 Certain actions generate a set amount of noise.  These are only relevant for Thief primary classes trying to stealth and invisible characters also trying to avoid detection.  This only applies to overworld actions.
 
-Individual locks/doors will have noisy ratings given to them.  Higher level areas will have more noisy objects than lower level areas.  Locks guarding areas containing nice treasure will have noisier locks than those you might encounter elsewhere.
+Individual locks/doors/traps will have noise ratings given to them.  Higher level areas will have more noisy objects than lower level areas.  Locks guarding areas containing nice treasure will have noisier locks than those you might encounter elsewhere.
 
 See [[Stealth Mechanics]] for more information on how noise plays a role in sneaking.
 
