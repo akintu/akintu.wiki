@@ -1,0 +1,5 @@
+The Trap Rating of a [[trap]] is the determining factor in both how difficult it is to evade (via [[Trap Evade]]) the effect of if triggered and how difficult it is to disarm.  The only class capable of disarming traps is the [[Thief]] base class, which may learn the skill by level 2.  
+
+[[Ranger]]-primary classes can place traps of their own.  The trap rating is important to them as a monster will need to fail their trap rating for the trap to have any effect on them.  Traps that are evaded are not consumed, but may be triggered if a monster walks over them on another turn.  
+
+Trap rating does not determine trap detection by players; that is determined by the level of the trap, which in turn is determined by the level range of the dungeon the player is exploring.  Monsters cannot detect traps.
