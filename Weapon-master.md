@@ -77,7 +77,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 
 ### Level 4
 
-- **Direct Counterattack** (Passive-Upgrade)
+- **Direct Counterattack 2** (Passive-Upgrade)
   - Effect: Upon being attacked in melee by an enemy directly in front of you *or in front-diagonal of you*, you will immediately counterattack with a basic melee attack during the enemy's turn.
 
 ### Level 5
