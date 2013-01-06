@@ -88,7 +88,10 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Duration (all debuffs): 2 Turns (does not stack)
 
 - **Incredible Focus** (Passive)
-  - Effect: Any "successful" stun attack against the Marksman has a 75% chance to fail anyway.  Additionally, if the Marksman is hit with a ranged physical attack, his accuracy increases by 2 for the next turn. (does not stack)
+  - Effect: Any "successful" stun attack against the Marksman has a 75% chance to fail anyway.  
+
+- **Superior Training** (Passive)
+  - If the Marksman is hit with a ranged physical attack, his accuracy increases by 2 for the next turn. (does not stack)
 
 ### Level 5
 
