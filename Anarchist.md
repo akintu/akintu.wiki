@@ -80,7 +80,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Explosive Trap** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; Lay down a trap that deals 5-10 + 5% per 5 Cunning fire damage to the target that triggers it and 75% of that to all foes within 1 Tile.  Does not suffer from the 20% Anarchist damage penalty.
+  - Effect: Tactical; Lay down a trap that deals 5-10 + 5% per 5 Cunning fire damage to the target that triggers it and 75% of that to all foes within 1 Tile.  Does not suffer from the 20% Anarchist damage penalty.  Trap rating = 25 + 1/4 per Cunning
   - Cooldown: 1 Turn
 
 ### Level 5
