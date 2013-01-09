@@ -29,7 +29,7 @@ We have a primary class and a secondary class.  The combination is given a disti
   <td>Varies</td>
   <td><a href="Barbarian">Barbarian</a></td>
   <td><a href="Dragoon">Dragoon</a></td>
-  <td><a href="Weapon Master">Weaponsmaster</a></td>
+  <td><a href="Weapon Master">Weapon Master</a></td>
   <td><a href="Spellsword">Spellsword</a></td>
  </tr>
  <tr>
