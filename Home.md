@@ -4,6 +4,8 @@ Welcome to the akintu wiki!
 
 [[Contact Info]]
 
+[[Git Tutorial]]
+
 [[General Resources]]
 
 [[Art and Sound Assets Needed]]
