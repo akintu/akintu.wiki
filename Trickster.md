@@ -35,6 +35,14 @@ A long-lived Trickster is a thing of legend.  By their nature, Tricksters love t
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 - MP Gained: 10 MP (not including Piety bonuses)
 
+# Starting Equipment
+
+- Cloth Robes, shoes, gloves
+- Dagger (+1-2 cold damage)
+- Dagger (+1-2 fire damage)
+- Crossbow (+1-2 electric damage)
+- 1 mana potion
+- [[basic hero gear]]
 
 # Abilities and Spells
 
