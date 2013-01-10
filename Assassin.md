@@ -37,7 +37,7 @@ Assassin's come in two flavors.  There are the hired killers that strike from th
 
 # Starting Equipment
 
-- Robes, headband, cloth shoes
+- Leather breastplate, l.gloves, l.boots
 - 2 Stilletos
 - 1 Shortbow (+1 Cunning)
 - 1 basic healing potion
