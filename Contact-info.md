@@ -1,7 +1,7 @@
 Joshua Belcher  
 801-864-5943  
-jabelch@gmail.com
-2311 W 4195 S
+jabelch@gmail.com  
+2311 W 4195 S  
 Taylorsville, UT 84129
 
 Colton Myers  
