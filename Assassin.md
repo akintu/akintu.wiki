@@ -35,6 +35,14 @@ Assassin's come in two flavors.  There are the hired killers that strike from th
 
 - HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
 
+# Starting Equipment
+
+- Robes, headband, cloth shoes
+- 2 Stilletos
+- 1 Shortbow (+1 Cunning)
+- 1 basic healing potion
+- [[basic hero gear]]
+
 # Abilities
 
 Assassin's select one active ability from the Thief or Ranger skill sets every even level.  They select a passive skill from the same sets every level after the first.  They learn no spells.  They use the standard stealth mechanic from the Thief core ability set.
