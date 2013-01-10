@@ -32,12 +32,12 @@ The theme of the Ninja is of someone that has studied martial arts since an earl
 - HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
 
 # Starting Equipment
-**TODO: Fill in details once we have items**
-2x Slightly magical Daggers
-1x Ninja Hood (tiny bonus to DR?)
-1x Set of Shuriken
-?x Basic Hero gear
-120x [[Gold]] pieces
+- Gi, Headband, cloth shoes
+- Dagger (+1% Armor Penetration)
+- Dagger (+2% Critical Hit Chance)
+- Shuriken
+- Basic Hero gear
+
 
 ## Martial Styles
 The Ninja will gain attribute bonuses and abilities according to which martial style he is using during each battle.  He can only switch between them outside of combat.  The Ninja has a unique situation because he must choose which style to power up with every levelup.  His capstone ability will depend upon which style he mastered the most.  If two or more styles were trained equally, he can choose from amongst them for his capstone ability.
