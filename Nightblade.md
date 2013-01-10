@@ -33,13 +33,13 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 - MP Gained (secondary): 5 MP (not including Piety bonuses)
 
 # Starting Equipment
-- 1x Magical Dagger (Random bonus -- 0 + 5 IP)
+- 1x Magical Dagger (+2-4 Shadow Damage, +1 dodge)
 - 1x Leather Breastplate
 - 1x Leather Helm
 - 1x Leather Pants
 - 1x Leather Boots
 - 1x [[Basic Hero gear]]
-- 120x [[Gold]] pieces
+- 40x bonus [[Gold]]
 
 ## Spells
 Nightblades learn one spell each level.  They can choose to learn a spell from their unique Bane school of magic or from the common schools (Mystic, Natural, Illusion, Primal).  As they are Thief primary classes, they tend to benefit from the Illusion and Bane schools the most.
