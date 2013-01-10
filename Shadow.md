@@ -36,7 +36,7 @@ Shadows are legends.  No one has ever seen one in action; no one has ever learne
 
 # Starting Equipment
 
-- Robes, cloth boots, gloves
+- Leather breastplate, cloth boots, gloves
 - 2 Stilletos
 - 1 Sling (+4 Ranged Accuracy)
 - 2 basic healing potions
