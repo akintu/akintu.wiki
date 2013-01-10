@@ -1,6 +1,8 @@
 Joshua Belcher  
 801-864-5943  
 jabelch@gmail.com
+2311 W 4195 S
+Taylorsville, UT 84129
 
 Colton Myers  
 801-999-8328  
