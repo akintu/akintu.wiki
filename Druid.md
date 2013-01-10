@@ -31,6 +31,15 @@ Ancient Druids used Natural magic to summon wildlife and commune with the animal
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 
+# Starting Equipment
+
+- Leather Breastplate, boots, gauntlets
+- Shortbow
+- Flail
+- 6 basic poisons
+- 2 numbing poisons
+- [[basic hero gear]]
+
 # Abilities
 
 Druids learn an ability every even level of their choice from the Ranger and Thief skill sets.  They learn a passive ability each level from the same.  They learn no magic.
