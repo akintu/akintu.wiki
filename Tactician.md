@@ -37,6 +37,15 @@ Tacticians are rare practitioners of combat strategy.  While most Tacticians are
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 - MP Gained: 5 MP (not including Piety Bonuses)
 
+# Starting Equipment
+
+- Leather Breastplate, boots, gauntlets
+- Crossbow
+- Staff
+- 1 basic healing potions
+- 1 basic mana potion
+- [[basic hero gear]]
+
 # Abilities/Spells
 
 Tacticians start with the spell *Stutter*.  They learn one spell each following level of their choice from those four schools and Mental.
