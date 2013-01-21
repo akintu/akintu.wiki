@@ -56,12 +56,9 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 - **Lockpicking** (Out of Combat)
   - Effect: Attempt to unlock a locked door or treasure chest without a key.  Chance of success is dependent on [[Cunning]].
 
-- **Swipe Potion** (Active)
-  - Flavor Text: *Steal from the rich and give to the... thirsty.*
-  - Cost: 3 AP
-  - Effect: Theft; If the target is carrying a potion of any kind, attempt to steal it and add it to your inventory.  Typically only works on humanoids.  Does not immediately consume potion.  Chance of success = (Player Cunning - Target Cunning) * 9%.
-  - Range: Melee
-  - Cooldown: 1 Turn
+- **Chain Grasp**
+  - Cost: 6AP
+  - Effect: Debuff; Throw a chain to wrap around and otherwise distract your foe. If successful, will slow movement speed by 25%, give a 5% chance to fail casting spells, and lower dodge by 5. Huge enemies are immune. Chance of success = (Player Cunning - Target Cunning) * 9%, maximum = 90%.
 
 ## Skills
 
