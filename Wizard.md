@@ -71,8 +71,8 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 - **Reverse Hex**
   - Cost: 10 AP
-  - Effect: Dispel; Remove one random negative status effect from an ally or yourself if it is Magical in nature.
-  - Cooldown: 2 Turns (3 turns in program code.)
+  - Effect: Dispel; Remove one random negative status effect from an ally or yourself.
+  - Cooldown: 4 Turns (5 turns in program code.)
   - Range: 1 tile (melee)
 
 ### Level 4
