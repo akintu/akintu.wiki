@@ -59,6 +59,9 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 - **Chain Grasp**
   - Cost: 6AP
   - Effect: Debuff; Throw a chain to wrap around and otherwise distract your foe. If successful, will slow movement speed by 25%, give a 5% chance to fail casting spells, and lower dodge by 5. Huge enemies are immune. Chance of success = (Player Cunning - Target Cunning) * 9%, maximum = 90%.
+  - Cooldown: 6 Turns (7 turns in program code)
+  - Range: 4 tiles
+  - Duration: 3 Turns
 
 ## Skills
 
