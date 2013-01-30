@@ -33,3 +33,32 @@ While we will have a non-linear scaling, it will not be so tedious as to make le
 </table>
 
 Other values omitted until post-Beta.
+
+# Demo Experience Chart
+
+<table>
+<tr>
+<th>Level</th>
+<th>Experience Required</th>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>25</td>
+</tr>
+<tr>
+<td>3</td>
+<td>50</td>
+</tr>
+<tr>
+<td>4</td>
+<td>90</td>
+</tr>
+<tr>
+<td>5</td>
+<td>170</td>
+</tr>
+</table>
