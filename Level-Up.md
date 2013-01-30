@@ -1,7 +1,13 @@
 # Overview
-The level cap for this game is level 20.  Each character starts the game at level 1.  Leveling up is a relatively slow process; achieving level 20 should take a substantial amount of time.  However, earlier levels are easier to reach that later ones.  Reaching level 5 shouldn't take an enormous amount of time.  
+The level cap for this game is level 20.  Each character starts the game at level 1.  Leveling up is a relatively slow process; achieving level 20 should take a substantial amount of time.  However, earlier levels are easier to reach that later ones.  
 
-While we will have a non-linear scaling, it will not be so tedious as to make level 20 nearly impossible to reach.
+## Reduced Experience
+
+Against monsters your same level or higher, you gain 100% experience.  However, if a monster is between 1 and 2 levels below yours, you gain 75% of the normal experience for defeating it.  If a monster is 3 or more levels below yours, you gain only 15% of normal experience for defeating it.
+
+## Alternate Ways to Gain Experience
+
+Other than defeating monsters, experience may be gained by picking locks successfully, and bashing locks successfully.
 
 # Normal Experience Chart
 
