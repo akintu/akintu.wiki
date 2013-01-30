@@ -3,6 +3,37 @@ The level cap for this game is level 20.  Each character starts the game at leve
 
 While we will have a non-linear scaling, it will not be so tedious as to make level 20 nearly impossible to reach.
 
+# Normal Experience Chart
+
+<table>
+<tr>
+<th>Level</th>
+<th>Experience Required</th>
+</tr>
+<tr>
+<td>1</td>
+<td>100</td>
+</tr>
+<tr>
+<td>2</td>
+<td>250</td>
+</tr>
+<tr>
+<td>3</td>
+<td>500</td>
+</tr>
+<tr>
+<td>4</td>
+<td>900</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1700</td>
+</tr>
+
+Other values omitted until post-Beta.
+
+
 # Discussion
 
 6. Where should we set the level cap?  
