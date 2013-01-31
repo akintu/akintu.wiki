@@ -1,8 +1,8 @@
 # Overview
 
-Armor tolerance (AT) determines how heavy of armor you can use without any penalty.  If you are equipped with armor beyond your tolerance, you will suffer a -1/2 maximum AP per point of armor grade beyond your tolerance.  Thus, somone with 0 AT equipping full Heavy armor would have 20 - (24 / 2) = 8 maximum AP.  If they had the maximum AP bonus of +5 they would have 13 AP, which might be feasible, but certainly not optimal. 
+Armor tolerance (AT) determines how heavy of armor you can use without any penalty.  If you are equipped with armor beyond your tolerance, you will suffer a -1/2 maximum AP per point of armor grade beyond your tolerance.  Thus, somone with 0 AT equipping full Heavy armor (but no shield) would have 20 - (24 / 2) = 8 maximum AP.  If they had the maximum AP bonus of +5 they would have 13 AP, which might be feasible, but certainly not optimal. 
 
-Every "level" of armor tolerance gives 8 AT which is used to offset the **armor grade (AG)** of the armor you are equipping.  Certain pieces of armor will have a higher AG than others even if they are both the same "weight" of armor:
+Every "level" of armor tolerance gives a set amount of AT which is used to offset the **armor grade (AG)** of the armor you are equipping.  Certain pieces of armor will have a higher AG than others even if they are both the same "weight" of armor:
 
 ## Armor Grade (AG)
 
@@ -10,7 +10,7 @@ Every "level" of armor tolerance gives 8 AT which is used to offset the **armor 
  * Light: 1 AG
  * Medium: 2 AG
  * Heavy: 3 AG
-* Legs
+* Legs / Shield
  * Light: 2 AG
  * Medium: 4 AG
  * Heavy: 6 AG
@@ -27,14 +27,14 @@ Note that simply because a class can wear a piece of armor from a heavier grade 
 
 Each class has its own Armor Tolerance.  
 
-### Heavy Armor Tolerance (24 AT)
+### Heavy Armor Tolerance (30 AT)
 
 - Barbarian (Fighter/Fighter)
 - Dragoon (Fighter/Ranger)
 - Spellsword (Fighter/Wizard)
 - Weapon Master (Fighter/Thief)
 
-### Medium Armor Tolerance (16 AT)
+### Medium Armor Tolerance (20 AT)
 
 - Battle Mage (Wizard/Fighter)
 - Chaos (Ranger/Fighter)
