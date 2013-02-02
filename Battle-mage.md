@@ -67,7 +67,7 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
   - Effect: +7 spellpower with all spells having a range of 3 or less.
 
 - **Mana Attack** (Passive)
-  - Effect: +10 Mana for every successful melee attack costing at least 5 AP; melee attacks costing less than 5 AP recover +6 Mana.
+  - Effect: +9 Mana for every successful melee attack.
 
 - **Dire Mana** (Passive)
   - Effect: Recover 10% of Maximum Mana when receiving damage from any source dealing at least 15% of maximum HP.
