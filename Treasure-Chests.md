@@ -10,7 +10,7 @@ The occurrence of treasure chests in general is not discussed here.
 
 ## Small Chests
 
-Commonly found in dungeons; they don't have a ton of IP.
+Commonly found in dungeons and after defeating monsters; they don't have a ton of IP.
 
 - 20% One piece of gear
 - 20% Only gold is found
