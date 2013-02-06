@@ -285,13 +285,6 @@ If something says "1H" it means that it is NOT doubled on a two-handed weapon.  
   - Effect: +2 Maximum Mana
   - Categories: Wizard Bonuses 
 
-- Mana on Impact
-  - Weight: 8
-  - Cost: 2 pts.
-  - Effect: +1 MP recovered when hit.
-  - Categories: Wizard Bonuses
-  - Armor Only
-
 - Melee Accuracy
   - Weight: 10
   - Effect: +1 Melee Accuracy
