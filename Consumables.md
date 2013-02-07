@@ -6,9 +6,9 @@ Consumables are items that have a limited number of uses before they are gone (t
 
 ## Healing and Mana Potions
 
-Potions may be used in combat at a cost of 7AP per potion.  Some potions trigger a potion cooldown that prevents you from consuming another one of them in the same turn.  This is true of all healing and mana potions.  Wizards may learn an ability to apply some potions to adjacent allies as a salve.  If this ability is not known, potions may only be used on yourself.
+Potions may be used in combat at a cost of 7AP per potion.  All of these potions etc. trigger a 3 turn cooldown.  Buffing potions, healing/mana potions, and status removal potions all share one cooldown.  Effusions and Oils share a separate cooldown.  Applied poisons all share a cooldown of their own.
 
-All potions in the category weigh 0.5 lbs.
+All of these consumables weigh 1 pound.
 
 ### Healing Potions
 
@@ -100,10 +100,6 @@ All potions in the category weigh 0.5 lbs.
 
 ## Status Recovery Potions
 
-These potions do not share a cooldown with any other potions.  Their purpose is to remove a harmful effect (typically caused by an enemy.) They are not usually very expensive but weigh a bit more than healing and mana potions.  They are also usually specific to a particular ailment and while not individually expensive, it can become costly to always have your own personal pharmacy on hand.
-
-All potions in this category weigh 2.0 lbs. (thick glass?)
-
 - **Antidote**
   - Effect: Remove a single poison effect of poison.
   - Item Level: 1
@@ -138,9 +134,7 @@ All potions in this category weigh 2.0 lbs. (thick glass?)
 
 ## Buffing Potions
 
-These potions are used to grant beneficial effects in combat.  They share a cooldown separate from healing/mana potions but it has the same duration of 1 buffing potion each turn.  Buffing potions are somewhat expensive, but definitely more rare than healing or mana potions.  Buffing potions last 8 Turns unless otherwise stated.
-
-All buffing potions weigh 1.0 pound.
+Buffing potions last 8 Turns unless otherwise stated.
 
 - **Rock Potion**
   - Effect: Grant +10% DR (does not stack with other "stone" effects.)
@@ -206,7 +200,7 @@ All buffing potions weigh 1.0 pound.
 
 ### Effusions
 
-Effusions are buffing potions that increase elemental damage of any kind (weapon property, spell, special ability etc.)  They all last 8 Turns and, like all buffing potions, two effusions of the same type do not stack.  Effusions all have an item level of 10 and a rarity of 7/10.  They all cost 300 gold unless otherwise stated.
+Effusions are buffing potions that increase elemental damage of any kind (weapon property, spell, special ability etc.)  They all last 8 Turns and, like all buffing potions, two effusions of the same type do not stack.  Effusions all have an item level of 10.  They all cost 300 gold unless otherwise stated.
 
 - **Fire Effusion**
   - Effect: +20% Fire damage
@@ -234,7 +228,8 @@ Effusions are buffing potions that increase elemental damage of any kind (weapon
 # Weapon Modifying Items
 
 ## Oils
-Oils are applied to a weapon to enhance its effects.  They last an entire battle, but are hard to come by.  Applying an oil takes 4 AP.  You can only have one oil on a weapon at a time.
+Oils are applied to a weapon to enhance its effects.  They last an entire battle, but are hard to come by. You can only have one oil on a weapon at a time.
+
 - **Fire Oil**
   - Effect: +20% weapon damage as fire
   - Rarity: 8/10
@@ -246,7 +241,7 @@ Oils are applied to a weapon to enhance its effects.  They last an entire battle
   - Gold Cost: 120
 
 ## Poisons
-Poisons are applied to a weapon to add a possible chance to deal more damage, or apply a debuff on hitting.  The chance of this succeeding is dependent on the poison rating of the poison and the poison resist of the enemy.  Poisons last an entire battle.  Applying poisons takes 15 AP for classes without either a Ranger or Thief component as they must be very cautious to not poison themselves.  Rangers and Thieves need only spend 4 AP as though they were applying an oil.  Only one kind of poison can exist on a weapon at a time.
+Poisons are applied to a weapon to add a possible chance to deal more damage, or apply a debuff on hitting.  The chance of this succeeding is dependent on the poison rating of the poison and the poison resist of the enemy.  Poisons last an entire battle. Only one kind of poison can exist on a weapon at a time.
 
 - **Basic Poison**
   - Effect: +20% weapon damage as poison
@@ -304,6 +299,5 @@ Scrolls are used out of combat, only.
   - Rarity: 10/10
   - Gold Cost: 1 (cannot be purchased)
 
-# Any things I missed?
 
   
