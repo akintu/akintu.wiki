@@ -68,7 +68,7 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 
 - **Martial Mode** (Active)
   - Cost: 1 AP
-  - Effect: Self-buff; When at less than 15% MP, your fighting style returns to that of a warrior.  +5 Might and +3% DR if using a shield.
+  - Effect: Self-buff; When at less than 15% MP, your fighting style returns to that of a warrior.  +5 Might and +3% DR.
   - Duration: Rest of battle unless MP raises to at least 15% of maximum
 
 ### Level 3 Abilities
