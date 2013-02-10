@@ -87,8 +87,8 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 ### Level 4
 
 - **Feint**
-  - Cost: 5 AP
-  - Effect: Melee Debuff; Lowers enemy dodge rating by 10. Success chance = Your cunning - Their cunning * 8% (Max 72%); mindless enemies are immune.
+  - Cost: 4 AP
+  - Effect: Melee Debuff; Lowers enemy dodge rating by 10. Success chance = Your cunning - Their cunning * 8% (Max 72%).
   - Duration: 2 Turns (does not stack)
   - Flavor Text: *Some of the time they fall for it every time.*
 
