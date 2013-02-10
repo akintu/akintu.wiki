@@ -94,7 +94,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Far-Sighted Focus**
   - Cost: 8 AP
-  - Effect: Self-Buff; Select an enemy.  +5 Ranged Accuracy against that enemy, +7 Dodge vs. Ranged attacks from that enemy.  -2 Dodge overall.  (Note: +7 - 2 = +5 Dodge vs. ranged from target.)
+  - Effect: Self-Buff; +5 Ranged Accuracy, +7 Dodge vs. Ranged attacks.  -5 Dodge overall.  (Note: +7 - 2 = +5 Dodge vs. ranged.)
   - Duration: 3 Turns
   - Cooldown: 1x per turn
 
