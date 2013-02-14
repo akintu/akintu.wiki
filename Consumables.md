@@ -245,7 +245,7 @@ Poisons are applied to a weapon to add a possible chance to deal more damage, or
 
 - **Basic Poison**
   - Effect: +20% weapon damage as poison
-  - Rating: 10
+  - Rating: User level * 3 + 7
   - Rarity: 2/10
   - Gold Cost: 10
 
@@ -266,18 +266,6 @@ Poisons are applied to a weapon to add a possible chance to deal more damage, or
   - Rating: 24
   - Rarity: 6/10
   - Gold Cost: 40
- 
-- **Advanced Poison**
-  - Effect: +20% weapon damage as poison (higher rating)
-  - Rating: 30
-  - Rarity: 3/10
-  - Gold Cost: 60
-
-- **Killer Poison**
-  - Effect: +20% weapon damage as poison (very high rating)
-  - Rating: 55
-  - Rarity: 9/10
-  - Gold Cost: 250
 
 # Scrolls
 Scrolls are used out of combat, only.
