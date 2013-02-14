@@ -149,9 +149,9 @@ Buffing potions last 8 Turns unless otherwise stated.
   - Gold Cost: 150
 
 - **Vaccine**
-  - Effect: Raise poison tolerance by 10.
+  - Effect: Raise poison tolerance by 18.
   - Secondary Effect: Inflict 1-8 poison damage to yourself.
-  - Duration: Battle
+  - Duration: 99
   - Item Level: 5
   - Rarity: Rare (6 of 10)
   - Gold Cost: 100
