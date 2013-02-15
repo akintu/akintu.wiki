@@ -56,7 +56,7 @@ Much easier in combat...
 Ninja and Shadows have special abilities that replace Stealth.  
 
 ### Conceal
-Ninjas gain *Conceal* which performs the same out of combat but in combat does not hide the character from monsters.  Instead it gives a larger chance for enemies to miss the ninja outright (35% instead of 15%.)  Furthermore, Ninja attacks break Conceal only 50% of the time (instead of 100%.)
+Ninjas gain *Conceal* which performs the same out of combat but in combat does not hide the character from monsters.  Instead it gives a larger chance for enemies to miss the ninja outright (40% instead of 15%.)  Furthermore, Ninja attacks break Conceal only 40% of the time (instead of 100%.)
 
 ### Shadow Walk
 Shadows learn *Shadow Walk* which is an enhanced version of stealth that is harder to detect both in and out of combat.  Also, unlike Stealth, it does not have a cooldown and costs 1 less AP.  Shadow Walk gains double the benefit from Cunning when determining detection.
