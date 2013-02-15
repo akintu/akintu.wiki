@@ -8,7 +8,7 @@ Stealth may be used inside or out of combat.  Out of combat, it may be used to a
 
 If you can see a monster, it can see, hear, or smell you.  As soon as you can see a monster on the map, every time you move or perform certain "noisy" actions, it has a chance to detect you.  Once a monster is aware of you, you will need to leave the room you are in and re-enter (in stealth) to again avoid detection.  The chance to be detected is based on your [[Cunning]] attribute, and stealth modifiers granted by your equipment, buffing potions/spells, and the monster's [[awareness]].  How noisy your activity is and whether the monster is considered [Infamous](https://github.com/basepi/akintu/wiki/Infamous-Monsters) or a [[Boss]] monster will also impact it.
 
-There is a minimum chance of being detected, no matter how sneaky you are (unless aided by powerful magic) of 0.5% per activity.
+There is a minimum chance of being detected, no matter how sneaky you are (unless aided by powerful magic) of 1% per activity.
 
 - Chance of detection = (Base 15%) - ([[Cunning]] - 10) - (Stealth modifiers) + (Monster Awareness) + ([[Noise]]) + (15 if infamous OR 10*Monster Level if Boss)      
 
@@ -18,7 +18,7 @@ There is a minimum chance of being detected, no matter how sneaky you are (unles
 - Cunning Thief: Cunning = 25
 - Dark Clothing: Stealth + 5
 - Just walking: Noise = 0
-- Total = 15% - (25 - 10) - (5) + (5) + 0 + 0 = 0.5% chance of detection per move.
+- Total = 15% - (25 - 10) - (5) + (5) + 0 + 0 = 1% chance of detection per move.
 
 ***
 
