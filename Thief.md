@@ -53,7 +53,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Effect: Melee Attack; Attack from stealth from directly behind, or on either rear diagonal.  If using a knife-type weapon you have +50% critical chance, +100% critical magnitude, and +5 accuracy (unless dual wielding.)  If using a sword-type weapon (one handed), +25% critical chance, +50% critical magnitude, and +9 accuracy (unless dual wielding.)  No other weapons can perform a backstab.  Breaks stealth.
   - Cooldown: 1 Turn
 
-- **Lockpicking** (Out of Combat)
+- **Lockpicking** (Out of Combat -- Thief primary only)
   - Effect: Attempt to unlock a locked door or treasure chest without a key.  Chance of success is dependent on [[Cunning]].
 
 - **Chain Grasp**
