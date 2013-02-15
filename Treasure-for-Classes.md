@@ -155,13 +155,6 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
   <td>300%</td>
  </tr>
  <tr>
-  <th>Mana on Impact</th>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>300%</td>
- </tr>
- <tr>
   <th>Melee Accuracy</th>
   <td>150%</td>
   <td>150%</td>
@@ -413,13 +406,6 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
  </tr>
  <tr>
   <th>Mana Maximum</th>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>300%</td>
- </tr>
- <tr>
-  <th>Mana on Impact</th>
   <td>NONE</td>
   <td>NONE</td>
   <td>NONE</td>
@@ -683,13 +669,6 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
   <td>300%</td>
  </tr>
  <tr>
-  <th>Mana on Impact</th>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>NONE</td>
-  <td>300%</td>
- </tr>
- <tr>
   <th>Melee Accuracy</th>
   <td>150%</td>
   <td>NONE</td>
@@ -946,13 +925,6 @@ Treasure found in "Gilded Treasure Chests" will have gear aimed toward the chara
   <td>200%</td>
   <td>200%</td>
   <td>300%</td>
- </tr>
- <tr>
-  <th>Mana on Impact</th>
-  <td>200%</td>
-  <td>200%</td>
-  <td>200%</td>
-  <td>50%</td>
  </tr>
  <tr>
   <th>Melee Accuracy</th>
