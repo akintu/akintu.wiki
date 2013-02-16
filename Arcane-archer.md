@@ -94,7 +94,7 @@ Arcane archers are primarily casters.  They only select one active ability every
 
 - **Warp Shot** (Active)
   - Cost: 10 AP
-  - Effect: Ranged Attack; -2 Accuracy, attack knocks back target 1 tile and slows movement speed by 50%. Huge creatures are immune.
+  - Effect: Ranged Attack; -2 Accuracy, attack knocks back target 1 tile and slows movement speed by 3 tiles/move. Huge creatures are immune.
   - Duration: 2 Turns
   - Cooldown: 1 Turn
 
