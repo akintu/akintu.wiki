@@ -111,7 +111,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 
 - **Sudden Flurry** (Active)
   - Cost: 6 AP
-  - Effect: Melee Attack; -4 Accuracy, -15% overall damage.  If you have used a sudden flurry earlier in this turn, +25% overall damage instead.  If any of your sudden flurries were performed from stealth (including this one), +15% critical chance.  Has an **occasional** chance to cause an enemy to be unable to move during their next turn and have their dodge reduced by 4 for the remainder of *this* turn.  More effective against smaller enemies.
+  - Effect: Melee Attack; -4 Accuracy, -15% overall damage.  If you have used a sudden flurry earlier in this turn, +25% overall damage instead.  If any of your sudden flurries were performed from stealth (including this one), +15% critical chance.  Has an **occasional** chance to cause an enemy to lose 5 movement tiles/move during their next turn and have their dodge reduced by 4 for the remainder of *this* turn.  More effective against smaller enemies.
   - Duration: next monster turn and present turn.
 
 - **Shadow-Melder** (Passive)
