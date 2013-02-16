@@ -103,7 +103,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Lethargic Shot** (Active)
   - Cost: 8 AP
-  - Effect: Ranged Attack; Attack has Force * 1.10 and applies a slowing poison that lowers movement speed by 25% and dodge by 5 points and accuracy by 2 points.  Poison rating = 25 + 1 per 5 cunning.
+  - Effect: Ranged Attack; Attack has Force * 1.10 and applies a slowing poison that lowers movement speed by 1 tile/move and dodge by 5 points and accuracy by 2 points.  Poison rating = 25 + 1 per 5 cunning.
   - Duration: 3 Turns
 
 ### Level 6
