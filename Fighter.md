@@ -91,7 +91,7 @@ Hit points are determined purely by your primary class.
 
 - **Wound Leg**
   - Cost: 9 AP
-  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 15 and may decrease movement speed by 50%.
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 15 and may decrease movement speed by 2 tiles/move.
   - Duration: 3 Turns
   - Flavor Text: *It is surprisingly difficult to run with a broken leg.*
 
