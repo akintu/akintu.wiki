@@ -96,7 +96,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Pin** (Active)
   - Cost: 3 AP
-  - Effect: Ranged Attack; Deal 30% overall damage with a ranged attack at -5 Accuracy.  If you hit, the target will have a 20% chance of not moving next turn (but it will attack.)  Will not affect large or huge enemies.
+  - Effect: Ranged Attack; Deal 30% overall damage with a ranged attack at -5 Accuracy.  If you hit, the target will have a 20% chance of moving at -5 tiles/move next turn.   Will not affect large or huge enemies.
   - Duration: next turn (chance does not stack)
 
 ### Level 3
