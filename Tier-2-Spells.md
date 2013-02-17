@@ -27,7 +27,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Fright** (Bane)
   - Cost: 6 MP & 3 AP
-  - Effect: Debuff; If the enemy has any shadow resistance, it is reduced by 20%.  If the enemy has no shadow resistance, they take an additional 20% damage from all shadow damage.  Additionally, attack power is reduced by 5%. 
+  - Effect: Debuff; -20% Shadow Resistance.  Additionally, attack power is reduced by 5%. 
   - Duration: 4 Turns
   - Cooldown: 1x per turn
   - Range: 6
