@@ -76,7 +76,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Cooldown: 1x per turn
 
 - **Camouflage** (Passive)
-  - Effect: If invisible (via magical spells or potions), +8 Sneak.
+  - Effect: If invisible (via magical spells or potions), +8 Sneak. +2 Dodge (always)
 
 ### Level 3
 
@@ -113,6 +113,6 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Beacon Trap** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; If an enemy triggers this trap, it lights them up with a special signal that decreases the effective dodge rating of the target against any Marksmen that choose to attack it with a ranged attack.  Effective Dodge - 15.  Trap Rating: 27 + 1% per point Cunning.
+  - Effect: Tactical; If an enemy triggers this trap, it lights them up with a special signal that decreases the effective dodge rating versus ranged attacks, and slightly lowers magical resist.  Effective Dodge - 15, magic resist - 3.  Trap Rating: 27 + 1% per point Cunning.
   - Duration (debuff): 3 Turns
   - Cooldown: 1x per turn  
