@@ -58,7 +58,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Effect: +2 range with all ranged weapons.  +2 Awareness.
 
 - **Laying in Wait** (Passive)
-  - Effect: If the marksman did not move last turn, +2 Accuracy (does not stack).
+  - Effect: If the marksman did not move last turn, +2 Accuracy (stacks until the next attack performed).
 
 - **Cusp of Escape** (Active)
   - Cost: 10 AP
