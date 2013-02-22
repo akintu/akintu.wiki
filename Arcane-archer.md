@@ -77,7 +77,7 @@ Arcane archers are primarily casters.  They only select one active ability every
 
 - **Triple-charged arrow** (Active)
   - Cost: 5 AP
-  - Effect: Ranged Attack; This ranged attack recovers triple the mana it otherwise would.
+  - Effect: Ranged Attack; This ranged attack recovers 12 bonus mana (in addition to the regular amount.)
   - Cooldown: 2 Turns
 
 ### Level 4
