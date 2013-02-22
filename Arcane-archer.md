@@ -61,7 +61,7 @@ Arcane archers are primarily casters.  They only select one active ability every
 ### Level 1 (Starting)
 
 - **Mana Arrows** (Passive)
-  - Effect: All ranged attacks performed with either bows or crossbows will generate 6 MP.  If the attack costs less than 6 AP, it instead recovers 4 MP; if it costs more, it recovers 7 MP.  This is regardless of whether the attack hits or not.
+  - Effect: All ranged attacks performed with either bows or crossbows will generate 6 MP.  This is regardless of whether the attack hits or not.
 
 - **Arcane Threading** (Active)
   - Cost: 1 AP
