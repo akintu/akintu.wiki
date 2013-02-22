@@ -76,7 +76,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Cooldown: 1x per turn
 
 - **Camouflage** (Passive)
-  - Effect: If invisible (via magical spells or potions), +8 Sneak. +2 Dodge (always)
+  - Effect: If invisible (via magical spells or potions), +8 Sneak. +2 Dodge, +2 Ranged Accuracy (always.)
 
 ### Level 3
 
