@@ -87,7 +87,7 @@ Arcane archers are primarily casters.  They only select one active ability every
 
 - **Electric Threading** (Active)
   - Cost: 1 AP
-  - Effect: self-buff; All ranged attacks performed with either bows or crossbows will deal +1-8 electric damage.  
+  - Effect: self-buff; All ranged attacks performed with either bows or crossbows will deal +6 electric damage.  
   - Duration: Entire battle unless replaced by another threading.
 
 ### Level 5
