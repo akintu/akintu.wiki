@@ -100,7 +100,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Effect: Any "successful" stun attack against the Marksman has a 75% chance to fail anyway.  
 
 - **Superior Training** (Passive)
-  - If the Marksman is hit with a ranged physical attack, his accuracy increases by 2 for the next turn. (does not stack)
+  - If the Marksman is hit with a ranged physical attack, his accuracy increases by 3 for the next turn. (does not stack)
 
 ### Level 5
 
