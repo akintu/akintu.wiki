@@ -92,7 +92,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Suppressing Fire** (Active)
   - Cost: 5 AP
-  - Effect: Self-Buff; While active, successful ranged attacks reduce enemy accuracy by 5 and all attack power by 5% but deal only 85% overall damage.  If a short-bow, sling, or crossbow is being used, attacks also have a **rare** chance to cripple movement by 25%.
+  - Effect: Self-Buff; While active, successful ranged attacks reduce enemy accuracy by 5 and all attack power by 5% but have a -10% critical chance penalty.  If a short-bow, sling, or crossbow is being used, attacks also have a **rare** chance to cripple movement by 25%.
   - Duration (self-buff): 4 Turns
   - Duration (all debuffs): 2 Turns (does not stack)
 
