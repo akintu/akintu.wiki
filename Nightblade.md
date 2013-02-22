@@ -77,7 +77,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 - Shadowstep: (Active)
   - Flavor Text: *The Nightblade has discovered the shortest distance between any two points isn't always a straight line.*
   - Cost: 6 AP
-  - Effect: Perform a double movement in stealth.
+  - Effect: Perform a double movement in stealth. (Move up to 4 tiles via this move.)
   - Cooldown: 1 Turn
 
 ### Level 5
