@@ -97,7 +97,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 - **Stealth Recovery** (Active)
   - Cost: 2 AP
   - Effect: Recover 3% of max HP, but must be in stealth (does not break stealth.)
-  - Cooldown: 2 Turns
+  - Cooldown: 1 Turn
 
 - **Hide in Peril** (Passive)
   - Effect: When hit by a melee or ranged attack that deals at least 40% of your maximum HP in damage to you, you have a 75% chance to immediately enter stealth if you aren't in stealth already.
