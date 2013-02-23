@@ -59,7 +59,7 @@ Assassin's select one active ability from the Thief or Ranger skill sets every e
   - Effect: Assassin's can use the [[Thief]]'s backstab ability with ranged or melee attacks.  They can use any ranged weapon to do so other than the longbow.  Backstabs with ranged weapons count as though you are using a knife weapon (one-handed only so you get the accuracy bonus.)
 
 - **Anatomy** (Passive)
-  - Effect: +10% Critical chance for all melee and ranged attacks other than ranged or melee backstabs.
+  - Effect: +10% Critical chance for all melee and ranged attacks other than ranged backstabs.
 
 - **Hidden Shot** (Active)
   - Cost: 5 AP
