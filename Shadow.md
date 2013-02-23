@@ -100,7 +100,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
   - Cooldown: 1 Turn
 
 - **Hide in Peril** (Passive)
-  - Effect: When hit by a melee or ranged attack that deals at least 40% of your maximum HP in damage to you, you have a 75% chance to immediately enter stealth if you aren't in stealth already.
+  - Effect: When harmed by anything that deals at least 40% of your maximum HP in damage to you, you have a 75% chance to immediately enter stealth if you aren't in stealth already.
 
 ### Level 5 Abilities
 
