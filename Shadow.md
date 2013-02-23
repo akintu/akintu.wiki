@@ -81,7 +81,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 
 - **Rear Assault** (Active)
   - Cost: 9 AP
-  - Effect: Melee Attack; Attempt a Backstab (with all of its benefits) outside of stealth at -14 Accuracy, as long as you are directly behind your target.
+  - Effect: Melee Attack; Attempt a Backstab (with all of its benefits including bleeding) outside of stealth at -14 Accuracy, as long as you are directly behind your target.
   - Cooldown: 1x per turn
 
 - **Quick with a Crossbow** (Active)
