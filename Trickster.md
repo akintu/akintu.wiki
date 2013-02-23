@@ -75,8 +75,8 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
 ### Level 2
 
 - **Double Dodge** (Passive)
-  - Effect: If you successfully dodge an attack during a monster phase (not a counter attack), +5 Dodge for the rest of the phase.  Stacks twice to a total of +15 Dodge.
-  - Duration: Rest of monster turn.
+  - Effect: If you successfully dodge an attack, +5 Dodge for the rest of the turn.  Stacks twice to a total of +15 Dodge.
+  - Duration: Rest of turn.
 
 - **Risky Focus** (Active)
   - Cost: 2 AP
