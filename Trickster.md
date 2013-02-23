@@ -65,7 +65,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
   - Effect: Regain 18 + Level * 2 MP every time you dodge.
 
 - **Infuriating Blows** (Passive)
-  - Effect: Regain 2 MP for every successful melee or ranged attack.  If dual wielding regain 3 MP instead.
+  - Effect: Regain 2 MP for every successful melee or ranged attack.
 
 - **Sidestep** (Active)
   - Cost: 4 AP ~Ends Turn~
