@@ -91,7 +91,7 @@ Assassin's select one active ability from the Thief or Ranger skill sets every e
 
 - **Massive Shot** (Active)
   - Cost: 20 AP
-  - Effect: Ranged Attack; Requires Stealth.  Breaks Stealth.  Attack with +2 Accuracy, Force * 1.30 and +350% Critical Magnitude.  Lowers your sneak by 5 for a while as enemies are more focused on you.
+  - Effect: Ranged Attack; Requires Stealth.  Breaks Stealth.  Attack with +2 Accuracy, Force * 1.30, Overall damage +30%, and +350% Critical Magnitude.  Lowers your sneak by 5 for a while as enemies are more focused on you.
   - Duration (self-debuff): 8 Turns (does not stack)
   - Cooldown: 3 Turns
 
