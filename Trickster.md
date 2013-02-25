@@ -103,7 +103,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
   - Cooldown: 1x per turn
 
 - **Slightly Smugger** (Passive)
-  - Effect: If the trickster successfully dodges an attack the previous turn, +3 Spellpower for the next turn.
+  - Effect: If the trickster successfully dodges an attack, +3 Spellpower for the next turn.
 
 ### Level 5
 
