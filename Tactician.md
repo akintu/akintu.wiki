@@ -81,7 +81,7 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
 - **Magical Dampening Trap** (Active)
   - Cost: 5 AP
   - Effect: Tactical; Trap lowers the spellpower of the enemy that walks over it by 6 +1 per 12 spellpower.  
-  - Duration (debuff): 2 Turns (does not stack) Trap rating 30 + 1 per 4 Cunning.
+  - Duration (debuff): 4 Turns (does not stack) Trap rating 30 + 1 per 4 Cunning.
 
 ### Level 3
 
