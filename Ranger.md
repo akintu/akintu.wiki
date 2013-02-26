@@ -70,7 +70,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Sticky** (Ranger Primary Only)
   - Cost: 3 AP
-  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 1 tile per movement action. Trap rating = 20 + 1 per 7 cunning.
+  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 1 tile per movement action. Trap rating = 20 + 1 per 7 cunning. Has two charges.
   - Duration (debuff): Two Turns
   - Cooldown: 1x per turn
   - Flavor Text: *It's so sticky I'm gonna die!*
