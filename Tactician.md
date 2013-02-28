@@ -87,7 +87,7 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
 
 - **Nearsighted Trap** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; Trap reduces the maximum range of non-magical ranged attacks of the enemy that walks over it by 2 tiles permanently (down to a minimum of 4 tiles.) Trap rating 30 + 1 per 4 Cunning.
+  - Effect: Tactical; Trap reduces the maximum range of ranged basic attacks of the enemy that walks over it by 2 tiles permanently (down to a minimum of 4 tiles.) Trap rating 30 + 1 per 4 Cunning.
   - Duration: Battle
   - Cooldown: 1 Turn
 
