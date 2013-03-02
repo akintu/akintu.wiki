@@ -22,6 +22,8 @@ Welcome to the akintu wiki!
 
 [[Character Creation]]
 
+[[Controls]]
+
 [[Curses]]
 
 [[Death Penalty (Softcore)]]
