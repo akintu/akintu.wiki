@@ -2,11 +2,11 @@
 
 ## Overworld
 
+UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
+
 G --> Pick up item/Open chest (pending...)
 
 ## Combat
-
-UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
 
 F --> Toggle "selection mode" (combat)
 
