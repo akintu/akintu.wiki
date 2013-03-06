@@ -45,8 +45,8 @@ Hit points are determined purely by your primary class.
 ## Starting Abilities
 
 - **Mighty Blow** (Active)
-  - Cost: 9 AP
-  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.50
+  - Cost: 8 AP
+  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.70
   - Flavor Text: *Hit a little harder, and hope they don't move.*
 
 - **Brace** (Active)
