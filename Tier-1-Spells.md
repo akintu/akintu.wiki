@@ -10,7 +10,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Cost: 2 MP & 5 AP
   - Effect: Deals 2-4 + 3% arcane damage per 1 spellpower.
   - Critical: +20% Damage
-  - Range: 8 Tiles
+  - Range: 11 Tiles
   - *Why should I choose this spell?* Arcane Dart deals modest damage, but it is arcane damage which is rarely defended against.  Furthermore, it has a low mana and AP cost making it perfect for filling out your turn after casting more costly spells.  Additionally, against enemies with much weaker magic resistance, such as you will encounter at early levels, you will benefit from the critical bonus.
 
 - **Arcane Ward** (Mystical)
