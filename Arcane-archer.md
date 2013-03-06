@@ -19,7 +19,7 @@ Arcane Archers are wizards by profession and archers by necessity.  Many of the 
 - Constitution: 7
 
 - Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
-- Starting MP: Base 60 + 4 * 4 Piety = 76 MP
+- Starting MP: Base 50 + 4 * 4 Piety = 66 MP
 - Armor Tolerance: None
 
 ## Levelup Stats
