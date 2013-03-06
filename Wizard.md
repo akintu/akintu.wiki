@@ -17,7 +17,7 @@ All starting statistics are modified by which race and secondary class is chosen
 - Constitution: 7
 
 - Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
-- Starting MP(Primary): Base 60 + 4 * 4 Piety = 76 MP
+- Starting MP(Primary): Base 50 + 4 * 4 Piety = 66 MP
 
 ## Starting as a secondary
 Characters with Wizard as a secondary class gain the following bonuses:
