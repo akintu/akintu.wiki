@@ -23,7 +23,7 @@ Sorcerers are the most elite and prestigious of Wizards.  They are the ones that
 - Constitution: 7
 
 - Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
-- Starting MP(Primary): Base 60 + 4 * 6 Piety = 84 MP
+- Starting MP(Primary): Base 50 + 4 * 6 Piety = 74 MP
 - Armor Tolerance: None
 
 ## Level up Stats
