@@ -20,7 +20,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - *Why should I choose this spell?* Arcane Warding provides well-rounded defenses that last for a moderate duration.  The mana cost is low, making it easy to re-cast in longer battles if needed.
 
 - **Mystic Shield** (Mystical)
-  - Cost: 15 MP & 12 AP
+  - Cost: 16 MP & 12 AP
   - Effect: Self-buff; grants 8 + 6% Bonus HP per 1 spellpower.
   - Duration: 5 Turns
   - Cooldown: 3 Turns
