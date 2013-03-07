@@ -85,6 +85,9 @@ Sorcerers gain one active ability of their choice from the Wizard skill set ever
 
 ### Level 2 
 
+- **Ethereal Soul** (Passive)
+  - Effect: +1 Magic Resist, +5% chance to avoid physical attacks
+
 - **Transfer Essence** (Active)
   - Cost: 3 AP & 5 HP
   - Effect: Healing; Heal your active guardian for 15 HP in exchange for 5 of your HP.
