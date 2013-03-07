@@ -68,6 +68,9 @@ Arcane archers are primarily casters.  They only select one active ability every
   - Effect: self-buff; All ranged attacks performed with either bows or crossbows will deal +4 arcane damage.  
   - Duration: Entire battle unless replaced by another threading.
 
+- **Conduit** (Passive)
+  - Effect: +15% All Arcane Damage, +5% critical magnitude
+
 ### Level 2
 
 - **Mystical Research** (Passive)
