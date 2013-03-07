@@ -14,7 +14,7 @@ E --> Cycle through targets (combat)
 
 W --> Cycle through targets in reverse (combat)
 
-A --> Attack target (combat)
+A --> Attack target\Activate Ability or Spell (combat)
 
 N --> End turn (combat)
 
