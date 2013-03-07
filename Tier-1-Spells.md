@@ -29,7 +29,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 - **Flicker of Life** (Natural)
   - Cost: 15 MP & 9 AP
   - Effect: Healing; restores 10-20 + 2% per 1 spellpower.
-  - Range: 6 Tiles
+  - Range: 7 Tiles
   - *Why should I choose this spell?* Flicker of Life has the longest range of any healing spell, making it an ideal choice for a healer that wishes to stay out of the fray of combat.
 
 - **Stone Guard** (Natural)
@@ -59,7 +59,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Effect: Damage; Deals 15-22 + 1.4% per 1 spellpower electric damage to the target.
   - Partial: 1/2 Damage
   - Cooldown: 1x/Turn
-  - Range: 2 Tiles
+  - Range: 3 Tiles
   - *Why should I choose this spell?* Shock deals a large amount of electric damage all at once.  It does have several issues though.  It has very poor range, it can be partially resisted, and it can only be cast once a turn.  All the same, it does have its uses for a non-melee wizard.  If an enemy closes the distance with you, on your turn you might Shock them for a large amount of damage before retreating.
 
 - **Suggest: Laziness** (Mental)
@@ -73,16 +73,16 @@ As with every tier, once you levelup past the maximum level for this tier (level
 - **Stutter** (Mental)
   - Cost: 14 MP & 9 AP
   - Effect: Debuff; Target has a 10% chance to fail when casting a spell and has -5 spellpower (-2% per 1 spellpower.)
-  - Range: 6 Tiles
+  - Range: 7 Tiles
   - Duration: 5 Turns
   - *Why should I choose this spell?* This is a good anti-caster spell but it has no use against non-spellcasting monsters.  While the percentage chance to fail is nice, the penalty to spellpower makes it easier to resist the 90% of the spells that still are cast.  Because this is a debuff, it benefits the entire party instead of one person that you might suspect will be the target of a magical attack.  Notice that this spell has no partial resistance -- this is good as many monsters that cast spells will have some magical resistance.
 
 - **Cloud Vision** (Bane)
-  - Cost: 9 MP & 9 AP
+  - Cost: 9 MP & 5 AP
   - Effect: Debuff; Causes the enemy to have a -5 (-1.2% per 1 spellpower) to their accuracy.
   - Duration: 5 Turns +1 per 10 spellpower
   - Partial: 1/2 accuracy penalty
-  - Range: 6 Tiles
+  - Range: 7 Tiles
   - *Why should I choose this spell?*  Cloud Vision has a 100% chance of inflicting its status on enemies.  Its duration is not capped and will last a very long time.  Its mana cost is not too extreme, given this spell always affects enemies that do not magically resist its effects.
 
 - **Haunt** (Bane)
@@ -97,7 +97,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 - **Zone of Silence** (Illusion)
   - Cost: 20 MP & 6 AP
   - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Characters in the region have their sneak increased by 10.  Additionally, characters wishing to enter stealth in the area may do so with the AP cost reduced by 5.
-  - Range: 3 Tiles to center of 3x3 region.
+  - Range: 4 Tiles to center of 3x3 region.
   - Duration: 3 Turns + 1 per 30 spellpower cap 6 turns
   - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
 
@@ -111,12 +111,12 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Cost: 9 MP & 5 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to become more accurate and deal more damage on a critical hit.  +3 Accuracy, +5% critical damage, +3% Armor Penetration, +1% Critical Chance.  (+7%, +7%, +5%, +3.5% per 1 spellpower)
   - Duration: 3 Turns + 1 per 10 spellpower cap 7 turns
-  - Range: 3 Tiles
+  - Range: 4 Tiles
   - *Why should I choose this spell?*  Lesser Weapon Enhance is a fast enchant that grants several "physical" buffs, perfect for dealing with foes when elemental bonuses would not be as helpful.  Its mana and AP costs are lower than other Enchantment spells.
 
 - **Flaming Weapon** (Enchantment)
   - Cost: 12 MP & 8 AP
   - Effect: Buff; Enhance the effect of your, or your ally's, weapon(s) to deal 1-8 +1% per 1 spellpower bonus fire damage.  
   - Duration: 3 Turns + 1 per 10 spellpower cap 7 turns.
-  - Range: 3 Tiles
+  - Range: 4 Tiles
   - *Why should I choose this spell?*  Lesser Flaming Weapon costs more MP and AP than Enhance Weapon.  However, it adds an elemental effect to a physical attack which may help against enemies with high DR.  Furthermore, because it affects all equipped weapons, dual-wielding allies will gain double the benefit.
