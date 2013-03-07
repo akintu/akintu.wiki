@@ -46,7 +46,7 @@ Hit points are determined purely by your primary class.
 
 - **Mighty Blow** (Active)
   - Cost: 8 AP
-  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.60, +2 Might
+  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.60, +3 Might
   - Flavor Text: *Hit a little harder, and hope they don't move.*
 
 - **Brace** (Active)
