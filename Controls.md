@@ -8,15 +8,21 @@ G --> Pick up item/Open chest (pending...)
 
 ## Combat
 
-F --> Toggle "selection mode" (combat)
+F --> Toggle selection modes
 
-E --> Cycle through targets (combat)
+E --> Cycle through targets
 
-W --> Cycle through targets in reverse (combat)
+W --> Cycle through targets in reverse
 
-A --> Attack target\Activate Ability or Spell (combat)
+A --> Attack target\Activate Ability or Spell
 
-N --> End turn (combat)
+N --> End turn
+
+S --> Select self as target (ignores selection mode)
+
+PERIOD --> Display weaknesses and strengths of target
+
+SLASH --> Toggle size/level display of all monsters (pending...)
 
 ## Scrolling
 
