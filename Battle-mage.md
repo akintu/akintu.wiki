@@ -64,16 +64,16 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
 ### Level 1 (Starting)
 
 - **Close-Ranged Magic** (Passive)
-  - Effect: +7 spellpower with all spells having a range of 3 or less.
+  - Effect: +6 spellpower with all spells having a range of 3 or less.
 
 - **Mana Attack** (Passive)
-  - Effect: +9 Mana for every successful melee attack.
+  - Effect: +8 Mana for every successful melee attack.
 
 - **Dire Mana** (Passive)
   - Effect: Recover 10% of Maximum Mana when receiving damage from any source dealing at least 15% of maximum HP.
 
 - **Mystical Accuracy** (Passive)
-  - Effect: +3 Melee Accuracy
+  - Effect: +2 Melee Accuracy
 
 - **Mystical Shield Use** (Passive)
   - Effect: +3% DR when using any shield
