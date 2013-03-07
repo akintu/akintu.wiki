@@ -58,15 +58,25 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 ### Level 1
 
-- Low-light advantage: (Passive)
-  - Flavor Text: *Nightblades are trained in the darkness where no sun nor moonlight can reach them.* 
-  - Effect: +2 Melee accuracy indoors, -2 Melee attack accuracy in outdoor areas.  +1 Awareness.
+- Forbidden Studies: (Passive)
+  - Effect: +5% Shadow Damage
+
+- Shroud: (Active)
+  - AP: 6
+  - Effect: Deal 4-12 Shadow Damage + 3% per Spellpower to all foes in melee range and activates a protective shroud for the next turn to give a 10% chance to avoid physical attacks.  Requires the Nightblade to have at least 50% of its mana remaining (but does not consume any.)
+  - Duration (buff) : 1 Turn
+  - Cooldown: 4 Turns
 
 ### Level 2
 
 - Single blade: (Passive)
   - Flavor Text: *Nightblades only need one knife to kill their mark.*
   - Effect: +3 Melee accuracy, +5% critical chance when using only one one-handed weapon and no shield.
+
+### Level 3
+ 
+- Magical Darkness: (Passive)
+  - Effect: +5% Shadow damage and +4 spellpower while in Stealth.
 
 ### Level 4
 
@@ -89,7 +99,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 - Dark Intent:  (Active)
   - Flavor Text: *A Nightblade can almost kill you with a thought.*
   - Cost: 1 AP
-  - Effect: The main-hand weapon of the Nightblade gains +3 shadow damage per hit, +1 per every 2 levels above 4.
+  - Effect: The main-hand weapon of the Nightblade gains +5 shadow damage per hit, +1 per every 2 levels above 4.
   - Duration: That turn only
 
 ### Level 7
