@@ -4,7 +4,7 @@
 
 UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
 
-G --> Pick up item/Open chest (pending...)
+G --> Pick up item/Open chest
 
 C --> Display Character Sheet
 
