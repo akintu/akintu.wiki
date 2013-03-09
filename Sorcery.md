@@ -8,5 +8,3 @@ Sorcery is most important for Wizard-primary classes as it gives their spells th
 - Positive magical effect of most rings and amulets increased by 5% per point Sorcery above 10.  Sorcery below 10 does not reduce their effects.
 - Healing and Mana Potions recover 5% more health or mana per point Sorcery above 10.
 - Buffing potions last one extra turn if Sorcery is at or above 50.
-- Allows for the identification of unidentified (possibly cursed) potions according to the specific kind of potion found.
-- Allows for the curse removal of cursed potions leading to the potion randomly converting into one of a set of buffing potions.
