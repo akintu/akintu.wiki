@@ -6,6 +6,8 @@ UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
 
 G --> Pick up item/Open chest (pending...)
 
+C --> Display Character Sheet
+
 ## Combat
 
 F --> Toggle selection modes
@@ -21,8 +23,6 @@ N --> End turn
 S --> Select self as target (ignores selection mode)
 
 PERIOD --> Display weaknesses and strengths of target
-
-SLASH --> Toggle size/level display of all monsters (pending...)
 
 ## Scrolling
 
