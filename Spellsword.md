@@ -59,7 +59,7 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
   - +6 spellpower when casting Enchantment spells
 
 - **Duality** (Passive)
-  - +1% DR and +1 magic resistance
+  - +2% DR and +1 magic resistance
 
 ### Level 2 Abilities
 
