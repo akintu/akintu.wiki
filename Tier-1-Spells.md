@@ -79,7 +79,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Cloud Vision** (Bane)
   - Cost: 9 MP & 5 AP
-  - Effect: Debuff; Causes the enemy to have a -5 (-1.2% per 1 spellpower) to their accuracy.
+  - Effect: Debuff; Causes the enemy to have a -10 (-1.2% per 1 spellpower) to their accuracy.
   - Duration: 5 Turns +1 per 10 spellpower
   - Partial: 1/2 accuracy penalty
   - Range: 7 Tiles
