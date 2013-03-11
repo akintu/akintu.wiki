@@ -10,13 +10,15 @@ C --> Display Character Sheet
 
 ## Combat
 
-F --> Toggle selection modes
+SPACE --> Open ability selection, Select ability
+
+B --> Open Spellbook
 
 E --> Cycle through targets
 
 W --> Cycle through targets in reverse
 
-A --> Attack target\Activate Ability or Spell
+A --> Attack target\Activate Ability or Spell, Select ability/spell
 
 N --> End turn
 
