@@ -58,7 +58,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 - **Torrent** (Primal)
   - Cost: 25 MP & 14 AP
   - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first monster it encounters while travelling toward its destination. The enemy hit will receive 10-35 +7% per 5 spellpower cold damage and will be knocked back up to 5 tiles. Cannot knockback huge enemies.
-  - Range: 14
+  - Range: 16
   - Cooldown: 1 Turn
   - Partial: No knockback
   - *Why should I choose this spell?* Torrent costs a lot of mana and has a very high AP cost. However, it has some excellent uses in addition to good damage. It can be used to push back enemies that are closing in on the Wizard, knock enemies onto hazardous tiles, or just attack from an extreme distance.
@@ -69,7 +69,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Partial: 1/2 Damage
   - Critical: +30% damage
   - Cooldown: 1x per turn
-  - Range: 6
+  - Range: 8
   - *Why should I choose this spell?* Lightning Bolt deals excellent damage to multiple targets. It is a huge mana liability. It has moderate range which allows you to hit a few targets along the way to your final destination, if you can line them up. It is sensitive to magic resistance but can also deal a good amount of critical damage if your spellpower is high enough.
 
 - **Suggest: Cowardice** (Mental)
