@@ -140,8 +140,8 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
   - Gives various benefits to casting Mystic Spells (Benefits only apply to Mystic spells.)
   - Rank I: +2 Spellpower, +1 Magic resist vs. mystic
   - Rank II: +4 Spellpower, +2 Magic resist vs. mystic
-  - Rank III: +6 Spellpower, +3 Magic resist vs. mystic, -1 AP cost (minimum 5)
-  - Rank IV: +8 Spellpower, +4 Magic resist vs. mystic, -1 AP cost (minimum 5)
+  - Rank III: +6 Spellpower, +3 Magic resist vs. mystic
+  - Rank IV: +8 Spellpower, +4 Magic resist vs. mystic
 
 - **Spell Focus: Bane**:
   - Gives various benefits to casting Bane spells (benefits other than +elemental damage apply only to Bane spells.)
@@ -152,10 +152,10 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 - **Spell Focus: Enchantment**:
   - Gives various benefits to casting Enchantment spells (benefits apply only to Enchantment spells.)
-  - Rank I: +1 Spellpower, -1 MP Cost (min 5)
-  - Rank II: +2 Spellpower, -2 MP Cost (min 5)
-  - Rank III: +4 Spellpower, -2 MP Cost (min 5)
-  - Rank IV: +5 Spellpower, -3 MP Cost (min 5)
+  - Rank I: +1 Spellpower, -1 MP Cost
+  - Rank II: +2 Spellpower, -2 MP Cost
+  - Rank III: +4 Spellpower, -2 MP Cost
+  - Rank IV: +5 Spellpower, -3 MP Cost
 
 - **Spell Focus: Mental**:
   - Gives various benefits to casting Mental spells (benefits other than Max HP apply only to Mental spells.)
