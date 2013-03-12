@@ -117,10 +117,10 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 - **Spell Focus: Illusion**:
   - Give various benefits to casting Illusion spells. (Benefits only apply to illusion spells.)
-  - Rank I: -1 Mana cost (minimum 5 MP), +1 Spellpower.
-  - Rank II: -1 Mana cost, +2 Spellpower, +1 Magic Resist vs. illusion
-  - Rank III: -2 Mana cost, +3 Spellpower, +2 Magic Resist vs. illusion
-  - Rank IV: -2 Mana cost, +5 Spellpower, +4 Magic Resist vs. illusion
+  - Rank I: Illusion spells Refund 1 MP, +1 Spellpower.
+  - Rank II: Illusion spells Refund 1 MP, +2 Spellpower, +1 Magic Resist vs. illusion
+  - Rank III: Illusion spells Refund 2 MP, +3 Spellpower, +2 Magic Resist vs. illusion
+  - Rank IV: Illusion spells Refund 2 MP, +5 Spellpower, +4 Magic Resist vs. illusion
 
 - **Spell Focus: Primal**:
   - Give various benefits to casting Primal Spells (Benefits other than max MP only apply to primal spells.)
@@ -152,10 +152,10 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 - **Spell Focus: Enchantment**:
   - Gives various benefits to casting Enchantment spells (benefits apply only to Enchantment spells.)
-  - Rank I: +1 Spellpower, -1 MP Cost
-  - Rank II: +2 Spellpower, -2 MP Cost
-  - Rank III: +4 Spellpower, -2 MP Cost
-  - Rank IV: +5 Spellpower, -3 MP Cost
+  - Rank I: +1 Spellpower, Enchantment spells Refund 1 MP
+  - Rank II: +2 Spellpower, Enchantment spells Refund 2 MP
+  - Rank III: +4 Spellpower, Enchantment spells Refund 2 MP
+  - Rank IV: +5 Spellpower, Enchantment spells Refund 3 MP
 
 - **Spell Focus: Mental**:
   - Gives various benefits to casting Mental spells (benefits other than Max HP apply only to Mental spells.)
