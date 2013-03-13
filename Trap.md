@@ -73,13 +73,3 @@ A trap can be disarmed by a [[Thief]] skill *Disarm Trap* after the Thief has be
 
 - Chance of Success: 15% + (5 * (Thief Level - Trap Level)) + (2 * (Cunning - Trap Rating))
 - Maximum chance of success: 95%    
-
-***
-
-I assume "can be partially resisted" is okay to be removed as player elemental resistances cannot pass 80% so they won't be immune, but they won't resist it at all if they don't have that kind of resistance.  
-
-That said, should the physical damage ignore armor's damage resistance?
-
-Oh, and trap evade is composed by Dexterity and Cunning, so I think it fits the role you were thinking of for Dart Traps, but we'll roll it five times instead of one.
-
-Kyle: Yeah, I don't have a firm grasp on all the stats we have and how they all interact yet, so your pass over these is exactly what I was counting on.  But I got some ideas down, and apparently was able to communicate them well enough for you to flesh them out accurately.  Thank you!  I wasn't sure about the possibility for partial resistance or not (or full resistance), so yes that's OK to remove.  I wouldn't have physical traps ignore armor.  (Damage resistance = armor, just as Damage reduction reduction = Armor penetration)  After all, the bear trap would hurt a mage wearing a fancy robe a lot more than a Spellsword in full plate.  And yes, I should've just said Trap Evade instead of specifying Cunning and Dex.
