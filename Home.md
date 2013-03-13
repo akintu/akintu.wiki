@@ -2,13 +2,6 @@
 
 Welcome to the akintu wiki!
 
-[[Contact Info]]
-
-[[Git Tutorial]]
-
-[[General Resources]]
-
-
 # Game Mechanics
 
 ## General Mechanics
