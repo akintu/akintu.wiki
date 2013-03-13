@@ -45,7 +45,7 @@ The theme of the Nightblade is a person that dedicated themselves to battling da
 Nightblades learn one spell each level.  They can choose to learn a spell from their unique Bane school of magic or from the common schools (Mystic, Natural, Illusion, Primal).  As they are Thief primary classes, they tend to benefit from the Illusion and Bane schools the most.
 
 ### Starting Spell
-Nightblades start the game with the *Cloud Vision* spell.
+Nightblades start the game with the *Haunt* spell.
 
 ## Abilities
 Nightblades learn one optional active ability every 3rd level, as well as their choice of capstone ability at level 20.  They may choose their optional abilities from either the Thief or Wizard base classes. This is in addition to the passive ability they will choose or upgrade each level.
