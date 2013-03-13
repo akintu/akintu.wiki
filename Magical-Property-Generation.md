@@ -18,19 +18,15 @@ What those two would mean is, if physical weapon damage is rolled for that weapo
 
 ## Bonus Tendency Mechanics
 
-If an item has a +X% bonus to tendency of getting magical property Y, and Y has a normal rate of selection of Z%, the chance that Y is selected as a magical property is (Z * (100 + X)%).  So if Z is 5%, and X is 100% the chance of that magical property being selected is (5% * (100 + 100)%) = 10%.
-
-However the math is slightly more complicated because you can have multiple magical property tendencies on a piece of equipment.  To compensate, all magical properties have a weight instead of a flat percentage.  It is this weight that is increased by X%, and the RNG rolls across all of the weights to determine which property is selected.
+Bonus Tendencies are not currently implemented and may be dropped from Akintu by release.
 
 ### Groupings of Bonus Tendencies
 
-Most magical tendencies come in categories, not individual bonuses.  Things like *Fighter Bonuses* will be the tendency of equipment, which will include a number of stats to be more likely, such as Strength and Constitution.  When this happens, every member of that category has its weight adjusted by the amount specified.  
-
-If there is overlap in two categories to be increased, the increase is added together for that stat before it is applied.  This will keep the weights from being multiplied to an unintended large number.
+Bonus Tendencies are not currently implemented and may be dropped from Akintu by release.
 
 ## Magical Property Selection Mechanics
 
-So each property has a weight.  The amount granted by each property is predetermined but for two-handed weapons may be doubled.  
+Each property has a weight.  The amount granted by each property is predetermined but for two-handed weapons may be doubled.  
 
 Some magical properties have an IP cost that is greater than 1 point.  That is, there must be at least X points left to distribute in order for that property to be chosen.  If there are that many points left, that is how many points are deducted in order to get that property.  AP, Weapon Base Damage, and Damage Resistance are three examples of properties that require more than 1 IP to upgrade.
 
