@@ -34,8 +34,6 @@ Welcome to the akintu wiki!
 
 ## Combat Mechanics
 
-[[Common Statuses]]
-
 [[Cooldown]]
 
 [[Dodge]]
