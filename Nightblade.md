@@ -67,6 +67,9 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Duration (buff) : 2 Turn
   - Cooldown: 4 Turns
 
+- Night Armor: (Passive)
+  - Effect: +3% DR, 3% Base avoidance, 3% Shadow Resistance
+
 ### Level 2
 
 - Single blade: (Passive)
