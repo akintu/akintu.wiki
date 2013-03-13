@@ -63,8 +63,8 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 - Shroud: (Active)
   - AP: 6
-  - Effect: Deal 4-12 Shadow Damage + 3% per Spellpower to all foes in melee range and activates a protective shroud for the next turn to give a 10% chance to avoid physical attacks.  Requires the Nightblade to have at least 50% of its mana remaining (but does not consume any.)
-  - Duration (buff) : 1 Turn
+  - Effect: Deal 4-12 Shadow Damage + 3% per Spellpower to all foes in melee range and activates a protective shroud for the next turn to give a 20% chance to avoid physical attacks.  Requires the Nightblade to have at least 50% of its mana remaining (but does not consume any.)
+  - Duration (buff) : 2 Turn
   - Cooldown: 4 Turns
 
 ### Level 2
