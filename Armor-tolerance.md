@@ -37,8 +37,8 @@ Each class has its own Armor Tolerance.
 ### Medium Armor Tolerance (20 AT)
 
 - Battle Mage (Wizard/Fighter)
-- Chaos (Ranger/Fighter)
-- Sniper (Ranger/Ranger)
+- Anarchist (Ranger/Fighter)
+- Marksman (Ranger/Ranger)
 
 ### Light Armor Tolerance (8 AT)
 
