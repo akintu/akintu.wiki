@@ -1,5 +1,9 @@
 # Overview
 
+## Note:
+
+The statistics on this page are not likely to be up to date until release.  In general, they behave as listed but with variance of +/- 30% damage.  Most weapons have had their damage increased by about 20% from the listing here.  The weapon ranges for ranged weapons are not accurate either (they have more range in-game.)
+
 # Explanation of Weapon Stats
 
 In order to make weapons of various types appealing, each weapon subcategory has its own attribute tendency.  It is used to determine the kinds of bonus statistics found on magical versions of the weapons.  Additionally, to make weapons that deal less base damage more appealing, some powerful weapons have a modifier to the [[item points]] used to automatically create them.  Thus, if you found a treasure chest containing a random 15 point item but the item was a Great-Axe with a -3 IP modifier, it would be reduced by 3 points to have only 12 points to distribute (to compensate for its powerful base statistics.) 
