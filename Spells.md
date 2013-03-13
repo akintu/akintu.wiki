@@ -9,6 +9,7 @@ Spells cost AP and mana in combat.  Typically, multiple spells may be cast a tur
 ### Preserved Spells
   - These spells will last indefinitely but will reduce your maximum AP for each turn it is active.  
   - These are typically powerful buffing spells but they may also be powerful AoE DoT attacks that leave you personally vulnerable but if left unchecked will destroy all foes quickly.
+  - As of Beta, there are no preserved spells.
 
 ## Spellpower vs. Magic Resistance
 
