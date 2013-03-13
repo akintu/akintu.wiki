@@ -14,13 +14,9 @@ Welcome to the akintu wiki!
 
 [[Controls]]
 
-[[Curses]]
-
 [[Death Penalty (Softcore)]]
 
 [[Elements]]
-
-[[Gold]]
 
 [[Level Up]]
 
@@ -55,10 +51,6 @@ Welcome to the akintu wiki!
 [[Armor Properties]]
 
 [[Consumables]]
-
-[[Crafting Socketing]]
-
-[[Cursed Items]]
 
 [[Magical Property Generation]]
 
