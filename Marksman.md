@@ -106,7 +106,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Smoking Projectile** (Active)
   - Cost: 12 AP
-  - Effect: Ranged Attack; Attack deals 0% overall damage but has +5 accuracy.  If it hits, it ignites the feet (or lower extremity) of the target dealing 2-10 +5% per 5 cunning fire damage each turn.  The smoke from the flames cause a 10 point decrease in accuracy for the duration as well.
+  - Effect: Ranged Attack; Attack deals 0% overall damage but has +5 accuracy.  If it hits, it ignites the feet (or lower extremity) of the target dealing 2-10 +3% per point of Cunning fire damage each turn.  The smoke from the flames cause a 10 point decrease in accuracy for the duration as well.
   - Duration: 4 Turns
 
 ### Level 6
