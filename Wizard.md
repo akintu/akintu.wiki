@@ -66,7 +66,7 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
 
 - **Gather**
   - Cost: 7 AP
-  - Effect: Self-buff; Gather magical energy in the environment.  +5 Spellpower
+  - Effect: Self-buff; Gather magical energy in the environment.  +5 Spellpower, +10% Arcane and Divine Damage.
   - Duration: Remainder of this turn
 
 - **Reverse Hex**
