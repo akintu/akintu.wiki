@@ -69,7 +69,7 @@ Barbarians select one ability every even level from the Fighter skill set as wel
 
 - **Sacrificial Strike** (Active)
   - Cost: 5 AP & 5% max HP
-  - Effect: Melee Attack; Blow that harms you and your target.  Force Modifier * 1.75, +2% Critical chance.
+  - Effect: Melee Attack; Blow that harms you and your target.  Might + 8, Force Modifier * 1.75, +2% Critical chance.
 
 - **Mighty Weapon** (Passive)
   - Effect: +6 Might while wielding a two-handed weapon.
