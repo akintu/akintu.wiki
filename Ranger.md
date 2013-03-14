@@ -63,7 +63,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Tunnel Vision**
   - Cost: 10 AP
-  - Effect: Self-buff; Increase your ranged accuracy by 10 but movement costs 1 more AP and melee accuracy and dodge rating both fall by 8.
+  - Effect: Self-buff; Increase your ranged accuracy by 10 but movement tiles drop by 1.
   - Duration: 4 Turns
   - Cooldown: 4 Turns
   - Flavor Text: *Sometimes you have to focus on what really matters in life.*
