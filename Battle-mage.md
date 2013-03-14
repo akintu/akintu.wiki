@@ -99,7 +99,7 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
 - **Inner Might** (Active)
   - Cost: 4 AP
   - Effect: Self-buff; +3 Might + 1 per 5 spellpower as long as mana remains above 75% of maximum.
-  - Duration: 2 Turns (unless mana falls to 75% or lower)
+  - Duration: 3 Turns (unless mana falls to 75% or lower)
   - Cooldown: 3 Turns
 
 ### Level 5
