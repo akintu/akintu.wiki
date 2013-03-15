@@ -103,6 +103,6 @@ Dragoons gets to select an active ability every even level, and an extra ability
 ### Level 6
 
 - **Restful Jump Attack** (Passive-Upgrade)
-  - Effect: The time spent in midair refreshes the Dragoon's resolve.  After a jump attack, a +10% DR buff is given and all DR reduction debuffs on the Dragoon are removed.
+  - Effect: The time spent in midair refreshes the Dragoon's resolve.  After a jump attack, a +10% DR buff is given and a random Debuff on the Dragoon is removed.
   - Duration (buff): 1 Turn (next enemy turn)
 
