@@ -21,7 +21,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Mystic Shield** (Mystical)
   - Cost: 16 MP & 12 AP
-  - Effect: Self-buff; grants 8 + 6% Bonus HP per 1 spellpower.
+  - Effect: Self-buff; grants 7 + 6% Bonus HP per 1 spellpower.
   - Duration: 5 Turns
   - Cooldown: 3 Turns
   - *Why should I choose this spell?* Mystic Shield gives you a buffer against any damage and doesn't rely on chance to provide the protection.  While its mana cost is steep for a lower tier spell, at later levels it will not be as big of an issue.
