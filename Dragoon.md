@@ -50,7 +50,7 @@ Dragoons gets to select an active ability every even level, and an extra ability
 
 - **Jump Attack** (Active)
   - Cost: 15 AP
-  - Effect: Leaping Melee Attack; Jump from your current location to immediately next to a selected enemy.  You cannot select which tile immediately adjacent to your target you will land on, but there must be at least one such tile available.  You must be equipped with a two-handed melee weapon.  You deal 200% overall attack damage to your target if you hit.  You also deal 15% of overall weapon damage to all targets adjacent to your landing location (including the primary target) as bludgeoning damage.
+  - Effect: Leaping Melee Attack; Jump from your current location to immediately next to a selected enemy.  You cannot select which tile immediately adjacent to your target you will land on, but there must be at least one such tile available.  You must be equipped with a two-handed melee weapon.  You deal 200% overall attack damage to your target if you hit.  You also deal 25% of overall weapon damage to all targets adjacent to your landing location (including the primary target) as bludgeoning damage.
   - Range: 8 Tiles
   - Cooldown: 1 Turn
   - Flavor Text: *It is the humble jump attack that begins the training of a Dragoon.*
@@ -93,7 +93,7 @@ Dragoons gets to select an active ability every even level, and an extra ability
 ### Level 5
 
 - **Crushing Jump Attack** (Passive-Upgrade)
-  - Effect: Jump attack now deals 250% overall damage, and 20% AOE damage and has a **rare** chance of stunning the target.  Huge monsters are immune to the stun.
+  - Effect: Jump attack now deals 250% overall damage, and 30% AOE damage and has a **rare** chance of stunning the target.  Huge monsters are immune to the stun.
 
 - **Spear-Pierce** (Active)
   - Cost: 10 AP
