@@ -105,7 +105,7 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
 ### Level 5
 
 - **Refraction** (Passive)
-  - Effect: After casting a spell with range of 3 or less, gain +5% DR for the next turn. Does not stack.
+  - Effect: After casting a spell with range of 4 or less, gain +5% DR for the next turn. Does not stack.
 
 ### Level 6
 
