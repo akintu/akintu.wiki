@@ -69,7 +69,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 ### Level 2 Abilities
 
 - **Bleeding Back** (Passive-Upgrade)
-  - Effect: Backstabs now additionally deal 3% of Current HP per turn for 2 turns as bleeding damage.
+  - Effect: Backstabs now additionally deal 5% of Current HP per turn for 2 turns as bleeding damage.
 
 - **Treasure Bag** (Passive)
   - Effect: Carrying stolen goods has taught you better ways to bear heavy loads.  +15 lbs. carrying capacity.
