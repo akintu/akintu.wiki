@@ -114,5 +114,5 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 - Seeping Darkness: (Active)
   - Flavor Text: *It takes strict discipline for Nightblades to contain vast quantities of negative energies without being torn apart.  Their foes do not share that discipline.*
   - Cost: 10 AP
-  - Effect: Standard Melee attack that deals 50% overall damage and 25% overall damage converted to shadow damage dealt each turn after the first.  Monsters immune to bleeding are also immune to this ability.
+  - Effect: Standard Melee attack that deals 75% overall damage and 30% overall damage converted to shadow damage dealt each turn after the first.
   - Duration: 7 turns (Does not stack)
