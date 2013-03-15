@@ -87,7 +87,7 @@ Like all primary Wizards, Battlemages select one spell on even levels and two on
   - Cooldown: 2 Turns
 
 - **Rapid Retreat** (Passive)
-  - Effect: If reduced to below 20% of maximum HP, movement only costs 2 AP for your entire turn.
+  - Effect: If reduced to below 20% of maximum HP, movement only costs 3 AP for your entire turn.
 
 ### Level 3
 
