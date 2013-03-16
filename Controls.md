@@ -8,6 +8,8 @@ G --> Pick up item/Open chest
 
 C --> Display Character Sheet
 
+I --> Open inventory
+
 ## Combat
 
 SPACE --> Open ability selection, Select ability
@@ -25,6 +27,18 @@ N --> End turn
 S --> Select self as target (ignores selection mode)
 
 PERIOD --> Display weaknesses and strengths of target
+
+## Inventory
+
+E --> Equip an item from your inventory
+
+U --> Unequip and item (or set of items) from your body
+
+O --> Equip an appropriate weapon in your off-hand
+
+D --> Destroy an item in your inventory
+
+SPACE --> Close Inventory
 
 ## Scrolling
 
