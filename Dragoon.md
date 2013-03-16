@@ -93,7 +93,7 @@ Dragoons gets to select an active ability every even level, and an extra ability
 ### Level 5
 
 - **Crushing Jump Attack** (Passive-Upgrade)
-  - Effect: Jump attack now deals 250% overall damage, and 30% AOE damage and has a **rare** chance of stunning the target.  Huge monsters are immune to the stun.
+  - Effect: Jump attack now deals 200% overall damage, and 30% AOE damage and has a **rare** chance of stunning the target.  Huge monsters are immune to the stun.
 
 - **Spear-Pierce** (Active)
   - Cost: 10 AP
