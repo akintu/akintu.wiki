@@ -20,11 +20,13 @@ E --> Cycle through targets
 
 W --> Cycle through targets in reverse
 
-A --> Attack target\Activate Ability or Spell, Select ability/spell
+A --> Attack target\Activate Ability or Spell, Select ability\spell\item, Use item
 
 N --> End turn
 
 S --> Select self as target (ignores selection mode)
+
+I --> Open consumable selection screen (a subset of your inventory.)
 
 PERIOD --> Display weaknesses and strengths of target
 
