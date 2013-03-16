@@ -59,7 +59,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
 ### Level 1 (Starting)
 
 - **Wild Survival** (Passive)
-  - Effect: +12 Dodge
+  - Effect: +14 Dodge
 
 - **Glee** (Passive)
   - Effect: Regain 18 + Level * 2 MP every time you dodge.
