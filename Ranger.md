@@ -49,6 +49,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 - **Expert Notch** (Active)
   - Cost: 7 AP
   - Effect: Ranged Attack; +6 Accuracy, must have short/longbow equipped.
+  - Cooldown : 1x\turn
   - Flavor Text: *Practice makes perfect; or dead, in this case.*
 
 - **Trap: Shrapnel** (Active -- Ranger Primary Only)
