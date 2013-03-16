@@ -48,6 +48,8 @@ Welcome to the akintu wiki!
 
 [[Armor Properties]]
 
+[[Burden]]
+
 [[Consumables]]
 
 [[Magical Property Generation]]
