@@ -68,7 +68,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
   - Effect: Regain 2 MP for every successful melee or ranged attack.
 
 - **Sidestep** (Active)
-  - Cost: 4 AP ~Ends Turn~
+  - Cost: 1 AP ~Ends Turn~
   - Effect: Defense; +3 Dodge during this next monster turn.
   - Duration: Next monster turn only.
 
