@@ -13,7 +13,7 @@ Your AP will never drop below 1, but battle will likely be impossible, all the s
 - Up to 100% Over capacity: -20 AP
 - Up to 150% Over capacity: -25 AP*
 
-* AP loss over 20 makes sense in the context of someone with full +AP gear that could have a total of 25 AP.  
+AP loss over 20 makes sense in the context of someone with full +AP gear that could have a total of 25 AP.  
 
 
 
