@@ -74,7 +74,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 - Single blade: (Passive)
   - Flavor Text: *Nightblades only need one knife to kill their mark.*
-  - Effect: +3 Melee accuracy, +5% critical chance when using only one one-handed weapon and no shield.
+  - Effect: +4 Melee accuracy, +6% critical chance when using only one one-handed weapon and no shield.
 
 ### Level 3
  
@@ -97,7 +97,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 - Single Blade 2: (Passive)
   - Flavor Text: *Nightblades only need one knife to kill their mark.*
-  - Effect (total): +6 Melee accuracy, +10% critical chance when using only one one-handed weapon and no shield.
+  - Effect (total): +8 Melee accuracy, +12% critical chance when using only one one-handed weapon and no shield.
 
 - Dark Intent:  (Active)
   - Flavor Text: *A Nightblade can almost kill you with a thought.*
@@ -109,7 +109,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 
 - Single Blade 3: (Passive)
   - Flavor Text: *Nightblades only need one knife to kill their mark.*
-  - Effect (total): +7 Melee accuracy, +10% critical chance, +30% to weapon Force when using only one one-handed weapon and no shield.
+  - Effect (total): +9 Melee accuracy, +13% critical chance, +30% to weapon Force when using only one one-handed weapon and no shield.
 
 - Seeping Darkness: (Active)
   - Flavor Text: *It takes strict discipline for Nightblades to contain vast quantities of negative energies without being torn apart.  Their foes do not share that discipline.*
