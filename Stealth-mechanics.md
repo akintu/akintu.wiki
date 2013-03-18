@@ -43,13 +43,6 @@ The stealth mechanics are very similar to out of combat stealth except your chan
 
 - Chance of detection = (Base 20%) - ([[Cunning]] - 10) - (Stealth modifiers) + (Monster Awareness) + (2*Monster Level)    
 
-- Just borrowing the third example...
-- Level 13 Boss monster: Awareness = 40
-- High Level Cunning Thief: Cunning = 45
-- Magically Silent Clothing: Stealth + 15
-- Total = 15% - (45 - 10) - (15) + (40) + (10*2) = 25% chance of detection per turn
-
-Much easier in combat...
 
 ## Replacement Abilities
 
@@ -59,7 +52,7 @@ Ninja and Shadows have special abilities that replace Stealth.
 Ninjas gain *Conceal* which performs the same out of combat but in combat does not hide the character from monsters.  Instead it gives a larger chance for enemies to miss the ninja outright (40% instead of 15%.)  Furthermore, Ninja attacks break Conceal only 40% of the time (instead of 100%.)
 
 ### Shadow Walk
-Shadows learn *Shadow Walk* which is an enhanced version of stealth that is harder to detect both in and out of combat.  Also, unlike Stealth, it does not have a cooldown and costs 1 less AP.  Shadow Walk gains double the benefit from Cunning when determining detection.
+Shadows learn *Shadow Walk* which is an enhanced version of stealth that is harder to detect both in and out of combat.  Also, unlike Stealth, it has a 1x/turn cooldown and costs 1 less AP.  Shadow Walk gains 1.5x the benefit from Cunning when determining detection.
 
 # Monster Stealth
 
