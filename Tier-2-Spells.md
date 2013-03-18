@@ -26,8 +26,8 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - *Why should I choose this spell?*  Hovering Shield helps wizard classes defend against ranged attacks, against which they are naturally very vulnerable.  It gives a large amount of dodge that scales as you level up.  It costs little by the way of MP and AP and lasts a moderately long time.  
 
 - **Fright** (Bane)
-  - Cost: 6 MP & 3 AP
-  - Effect: Debuff; -20% Shadow Resistance.  Additionally, attack power is reduced by 5%. 
+  - Cost: 6 MP & 2 AP
+  - Effect: Debuff; -30% Shadow Resistance.  Additionally, attack power is reduced by 10%. 
   - Duration: 4 Turns
   - Cooldown: 1x per turn
   - Range: 6
