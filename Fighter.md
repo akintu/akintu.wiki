@@ -83,8 +83,8 @@ Hit points are determined purely by your primary class.
   - Flavor Text: *Sometimes hack-n-slash isn't enough.*
 
 - **Clobber**
-  - Cost: 10 AP
-  - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +5% Armor penetration, 20% Chance to stun against some enemies.  Large and Huge monsters are immune.
+  - Cost: 8 AP
+  - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +10% Armor penetration, 25% Chance to stun.  Large and Huge monsters are immune.
   - Flavor Text: *Excessive impact to the head has never been recommended by the medical community.*
 
 ### Level 6
