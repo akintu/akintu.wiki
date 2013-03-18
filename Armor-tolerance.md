@@ -43,7 +43,7 @@ Each class has its own Armor Tolerance.
 
 - Assassin (Thief/Ranger)
 - Nightblade (Thief/Wizard)
-- Pickpocket (Thief/Thief)
+- Shadow (Thief/Thief)
 - Rogue (Ranger/Thief)
 - Tactician (Ranger/Wizard)
 - Marksman (Ranger/Ranger)
