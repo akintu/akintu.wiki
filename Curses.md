@@ -1,3 +1,9 @@
+# Overview
+
+# Tier 3.5
+
+This has been set as a tier 3.5 feature, meaning it will not be finished by May.
+
 # Curses
 
 Curses are primarily granted by equipping cursed equipment or drinking cursed potions.  Some magic and monsters may curse you as well, however.  Every type of curse may be applied with a different severity.  The stronger the severity, the shorter the curse will last and vice versa.
