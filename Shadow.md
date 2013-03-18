@@ -57,7 +57,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 
 - **Shadow Walk** (Active)
   - Cost: 6 AP
-  - Effect: Avoid detection by enemies on the world map and in combat.  Attacking while shadow walking will bring you out of stealth.  Movement cost is raised to 6 AP while shadow walking.  Particularly aware enemies may detect you despite your stealth.  If an enemy can detect you and attacks you physically, they have a 15% chance to miss you outright.  However, you gain no similar defensive bonus against spells.  Shadow Stealth benefits doubly from your Cunning attribute when determining detection. (See: [[Stealth Mechanics]])
+  - Effect: Avoid detection by enemies on the world map and in combat.  Attacking while shadow walking will bring you out of stealth.  Movement cost is raised to 6 AP while shadow walking.  Particularly aware enemies may detect you despite your stealth.  If an enemy can detect you and attacks you physically, they have a 15% chance to miss you outright.  However, you gain no similar defensive bonus against spells.  Shadow Stealth benefits a time and a half from your Cunning attribute when determining detection. (See: [[Stealth Mechanics]])
   - Cooldown: 1x per Turn
 
 - **Backflip** (Passive)
