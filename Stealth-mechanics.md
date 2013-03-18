@@ -39,9 +39,9 @@ Thus it is nearly impossible to sneak past a high level boss, but it is doable. 
 
 ### In combat Stealth
 
-The stealth mechanics are very similar to out of combat stealth except your chance of detection is not affected by noise.  Also, you can re-stealth later in combat and hide from the monster once more should you be detected.  Finally, the chance of detection is just rolled once per turn per monster.
+The stealth mechanics are very similar to out of combat stealth except your chance of detection is not affected by noise.  Detection only lasts for one turn, where the monster may choose to move toward you and/or attack.  The chance of detection is just rolled once per turn per monster.
 
-- Chance of detection = (Base 15%) - ([[Cunning]] - 10) - (Stealth modifiers) + (Monster Awareness) + (2*Monster Level)    
+- Chance of detection = (Base 20%) - ([[Cunning]] - 10) - (Stealth modifiers) + (Monster Awareness) + (2*Monster Level)    
 
 - Just borrowing the third example...
 - Level 13 Boss monster: Awareness = 40
