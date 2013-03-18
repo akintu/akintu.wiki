@@ -84,7 +84,7 @@ Hit points are determined purely by your primary class.
 
 - **Clobber**
   - Cost: 8 AP
-  - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +10% Armor penetration, 25% Chance to stun.  Large and Huge monsters are immune.
+  - Effect: Melee Attack; Must have a club equipped.  Accuracy - 3, +10% Armor penetration, +10% Overall Damage, 25% Chance to stun.  Large and Huge monsters are immune.
   - Flavor Text: *Excessive impact to the head has never been recommended by the medical community.*
 
 ### Level 6
