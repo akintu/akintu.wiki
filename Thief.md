@@ -142,10 +142,10 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank IV: +4 Accuracy with knives, +8 from stealth, +5% Overall Damage.
 
 - **Dueling**: Bonus to dodge, accuracy, and critical chance if wielding one weapon and no shield.
-  - Rank I: +1 Dodge, +1 Accuracy, +2% Critical chance
-  - Rank II: +2 Dodge, +2 Accuracy, +4% Critical chance
-  - Rank III: +3 Dodge, +3 Accuracy, +6% Critical chance
-  - Rank IV: +5 Dodge, +5 Accuracy, +8% Critical chance
+  - Rank I: +2 Dodge, +2 Accuracy, +3% Critical chance
+  - Rank II: +3 Dodge, +3 Accuracy, +6% Critical chance
+  - Rank III: +4 Dodge, +4 Accuracy, +9% Critical chance
+  - Rank IV: +6 Dodge, +6 Accuracy, +12% Critical chance
 
 - **Two-weapon Fighting**: Bonus to critical magnitude if wielding two weapons at once.
   - Rank I: +5% Critical magnitude
