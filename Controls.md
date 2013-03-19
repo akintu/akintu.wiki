@@ -1,5 +1,9 @@
 # List of Controls
 
+## All
+
+ESC --> SAVE and QUIT
+
 ## Overworld
 
 UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
