@@ -37,15 +37,3 @@ The awareness score of each player is rolled between 50% and 100% of its full va
 - Impossible: 120 Difficulty Rating (60 to 120 rolled)
 
 In order to *always* detect impossible difficulty objects, you would need 240 Awareness -- an impossible level to reach.  The minimum needed to detect impossible objects is 60 -- a very difficult but attainable level of awareness to reach for many classes (at level 20.)
-
-# Discussion
-
-A few questions here...
-
-Devin: Should we include any number of monsters that are capable of stealthing (at least in-combat)?
-
-
-***
-
-Devin: From how many tiles away should a player be able to have a chance of detecting a hidden object?
-Conclusion: Eyesight
