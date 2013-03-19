@@ -104,7 +104,7 @@ Assassin's select one active ability from the Thief or Ranger skill sets every e
 
 - **Risky Shot** (Active)
   - Cost: 6 AP
-  - Effect: Ranged Attack; Attack from within stealth that has a 20% chance to break stealth.  +15% Critical chance.  If it critically hits, **always** causes bleeding of 5% current hp/turn and reduces enemy attack power by 5%. Enemies immune to bleeding ignore both added effects.
+  - Effect: Ranged Attack; Attack from within stealth that has a 20% chance to break stealth.  +15% Critical chance.  If it critically hits, **always** causes bleeding of 5% current hp/turn and reduces enemy attack power by 5%.
   - Duration (both): 5 Turns
   - Cooldown: 1 Turn
 
