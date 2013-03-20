@@ -81,8 +81,8 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - *Why should I choose this spell?* Suggest Cowardice forces the monster to run away before attempting to attack.   If the monster has no melee attacks, this can frequently result in the monster wasting its turn out of range of attacking anyone.  Note, however, that it will fail if partially resisted and cannot affect large or huge monsters.
 
 - **Pit** (Illusion)
-  - Cost: 8 MP & 5 AP
-  - Effect: Tactical; Cause all enemies to believe a bottomless pit exists on a currently unoccupied tile.  Monsters will take less direct paths when trying to move around that location and will not consider it when choosing a point to attack from.  Some monsters may not be affected.  If a player ends his/her turn on that tile, the effect is dispelled.
+  - Cost: 6 MP & 3 AP
+  - Effect: Tactical; Cause all enemies to believe a bottomless pit exists on a currently unoccupied tile.  Monsters will take less direct paths when trying to move around that location and will not consider it when choosing a point to attack from.  If a player ends his/her turn on that tile, the effect is dispelled.
   - Cooldown: 1x per Turn
   - Range: 5 
   - Duration: 4 Turns
