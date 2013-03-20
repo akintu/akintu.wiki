@@ -1,6 +1,6 @@
 # Overview
 
-Consumables are items that have a limited number of uses before they are gone (typically that number is one.)  Some consumables require the ability to use magic in order to use them.  
+Consumables are items that have a limited number of uses before they are gone (typically that number is one.)
 
 # Potions
 
