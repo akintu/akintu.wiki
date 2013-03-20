@@ -2,6 +2,10 @@
 
 Here is a partial list of known issues.  Please check here for an issue before submitting an Issue in github or emailing me about it.  I'll try to update this frequently.
 
+## Starting
+
+- Starting gear is not given as recorded in the wiki.  The wiki is incorrect in this instance.
+
 ## Inventory
 
 - It is currently impossible to equip your left hand's ring.
