@@ -2,6 +2,8 @@
 
 Welcome to the akintu wiki!
 
+[[Getting Started]]
+
 [[Known Issues]]
 
 [[Coming Soon]]
