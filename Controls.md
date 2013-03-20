@@ -57,3 +57,7 @@ MINUS or PAGE DOWN --> Scroll down one
 PLUS --> Scroll to top
 
 UNDERSCORE --> Scroll to bottom
+
+# Alternate keys
+
+We are trying to support players that want to move around with the numpad keys as well as the VIM keybindings (hjkl) for the directional support.  Let me know if one of these set of keys isn't working for a particular interface.
