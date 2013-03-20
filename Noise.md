@@ -1,8 +1,8 @@
-#
+# Overview
 
 # Not yet implemented...
 
-# Overview
+# 
 
 Certain actions generate a set amount of noise.  These are only relevant for Thief primary classes trying to stealth and invisible characters also trying to avoid detection.  This only applies to overworld actions.
 
@@ -28,4 +28,3 @@ See [[Stealth Mechanics]] for more information on how noise plays a role in snea
 - Moderately Noisy: 40
 - Very Noisy: 60
 - Downright Loud: 100
-
