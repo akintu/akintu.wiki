@@ -96,4 +96,4 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 ### Level 6 Abilities
 
 - **Improved Martial Mode** (Passive-Upgrade)
-  - Effect:  Martial mode may be actived and sustained at 20% or less MP. Might gained is increased to +7.  Shield bonus is unchanged.
+  - Effect:  Martial mode may be actived and sustained at 20% or less MP. Might gained is increased to +7 and DR% increased to +5%.
