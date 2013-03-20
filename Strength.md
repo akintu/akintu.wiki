@@ -8,4 +8,4 @@ Characters with high Strength may be used as the "Pack Mules" of the party, but 
 
 - Strength gives +1/2 point melee [[Accuracy]] per point.  
 - Strength gives +1 [[Might]] per point above 10 Strength.  Strength below 10 does not give negative [[Might]].
-- Strength gives +8 lbs. of weight up until Strength 15 upon which it gives +12 lbs of weight per point.  (Thus a standard strength of 10 allows for 80 lbs. of gear, a strength of 15 allows for 120 lbs.  and Strength of 20 allows for 180 lbs. etc.)
+- Strength gives +6 lbs. of weight up until Strength 15 upon which it gives +9 lbs of weight per point.  (Thus a standard strength of 10 allows for 60 lbs. of gear, a strength of 15 allows for 90 lbs.  and Strength of 20 allows for 135 lbs. etc.)
