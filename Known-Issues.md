@@ -9,3 +9,14 @@ Here is a partial list of known issues.  Please check here for an issue before s
 - Sometimes, when attempting to destroy an item from your inventory, it will "jump" to the bottom of your inventory instead of being destroyed.  If you can figure out when/why it does this, let me know!
 
 - When unequipping a shield or weapon, both items are unequipped.  This is probably not a bug we're going to fix before release.
+
+- It is currently not possible to equip a one-handed exclusive weapon with a shield.  This is not intentional.
+
+- Items that add HP or MP do not correctly display their changes on the UI immediately and start you in combat with HP and MP levels below maximum.
+
+- AP losses due to armor tolerance penalties or burden are not correctly updating with the UI.
+
+## Combat
+
+- Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.)
+
