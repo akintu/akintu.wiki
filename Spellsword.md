@@ -81,6 +81,9 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 - **Focal Point** (Passive)
   - Effect: If using a two-handed weapon with an enchantment on it, +15 divine damage on critical hits.
 
+- **Keen Enchantment** (Passive) (Unimplemented)
+  - Effect: If using a two-handed weapon with an enchantment on it, +8% Critical hit chance.
+
 ### Level 4 Abilities
 
 - **Blades of Reduction** (Passive)
