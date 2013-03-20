@@ -20,8 +20,10 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.)
 
-- Monsters will often cast the same debuff spell on you repeatedly, even after you already have the debuff.  This is not intentional.
+- Monsters will often cast the same debuff spell on you repeatedly, even after you already have the debuff.  This is not intentional. (The blue ghosts do this all the time.)
 
 - Monsters stupidly walk in a straight line to reach you but will not walk around obstacles.
 
+## Overworld
 
+- Monsters cannot enter combat with players.
