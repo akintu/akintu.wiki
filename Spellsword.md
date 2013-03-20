@@ -75,7 +75,7 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 
 - **Splash Magic** (Active)
   - Cost: 10 AP
-  - Effect: Melee AoE; if this attack is successful, and you have an enchantment on your weapon, deal 3 damage + Spellpower / 3 to all enemy targets within 1 tile of your target in addition to normal damage to your primary target (it does not take the extra damage.)  Element of damage is dependent upon the most recent enchantment cast on you.  If that enchantment has no element, damage type is arcane.
+  - Effect: Melee AoE; if this attack is successful, and you have an enchantment on your weapon, deal 3 damage + Spellpower / 3 to all enemy targets within 1 tile of your target in addition to normal damage to your primary target (it also takes the extra damage.)  Element of damage is dependent upon the most recent enchantment cast on you.  If that enchantment has no element, damage type is arcane.
   - Cooldown: 1 Turn
 
 - **Focal Point** (Passive)
