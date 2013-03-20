@@ -68,7 +68,7 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 
 - **Martial Mode** (Active)
   - Cost: 1 AP
-  - Effect: Self-buff; When at less than 15% MP, your fighting style returns to that of a warrior.  +5 Might and +3% DR.
+  - Effect: Self-buff; When at less than 15% MP, your fighting style returns to that of a warrior.  +5 Might, +1 Melee Accuracy, and +3% DR.
   - Duration: Rest of battle unless MP raises to at least 15% of maximum
 
 ### Level 3 Abilities
@@ -96,4 +96,4 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 ### Level 6 Abilities
 
 - **Improved Martial Mode** (Passive-Upgrade)
-  - Effect:  Martial mode may be actived and sustained at 20% or less MP. Might gained is increased to +7 and DR% increased to +5%.
+  - Effect:  Martial mode may be actived and sustained at 20% or less MP. Might gained is increased to +7, Melee Accuracy bonus to +2, and DR% increased to +5%.
