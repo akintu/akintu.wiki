@@ -14,6 +14,8 @@ C --> Display Character Sheet
 
 I --> Open inventory
 
+Y --> Levelup (Currently will also give +100 EXP if you don't have enough to levelup yet. Not a permanent feature.)
+
 ## Combat
 
 SPACE --> Open ability selection, Select ability
@@ -38,7 +40,7 @@ PERIOD --> Display weaknesses and strengths of target
 
 E --> Equip an item from your inventory
 
-U --> Unequip and item (or set of items) from your body
+U --> Unequip an item (or set of items) from your body
 
 O --> Equip an appropriate weapon in your off-hand
 
