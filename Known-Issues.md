@@ -2,6 +2,8 @@
 
 Here is a partial list of known issues.  Please check here for an issue before submitting an Issue in github or emailing me about it.  I'll try to update this frequently.
 
+*If something is listed as fixed, it means that the next beta release has the issue fixed, not what you are currently running.*
+
 ## Starting
 
 - Starting gear is not given as recorded in the wiki.  The wiki is incorrect in this instance.
@@ -53,3 +55,14 @@ Here is a partial list of known issues.  Please check here for an issue before s
 - Zone of silence has not been implemented
 
 - Haunt incorrectly applies its DoT even if it is partially resisted.
+
+
+## Class Specific
+
+# Spellsword
+
+- Blades of reduction tooltip does not display fire vulnerability.
+
+- Focal Point doesn't display bonus damage in the text box when triggered.
+
+- Lasting Enchantment isn't affecting Weapon Enhance.
