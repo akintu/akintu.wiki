@@ -36,6 +36,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Any abilities that rely on having a two-handed weapon (of any kind) equipped do not work. (FIXED)
 
+- Sometimes (in multiplayer only?) monsters will die twice, granting double the rewards at the end of combat.
+
 ## Overworld
 
 - Monsters cannot initiate combat with players.
