@@ -18,7 +18,7 @@ Ancient Druids used Natural magic to summon wildlife and commune with the animal
 - Constitution: 10
 
 - Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
-- Armor Tolerance: Light
+- Armor Tolerance: Medium
 
 ## Levelup Stats
 
@@ -30,15 +30,6 @@ Ancient Druids used Natural magic to summon wildlife and commune with the animal
 - Constitution: +1
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
-
-# Starting Equipment
-
-- Leather Breastplate, boots, gauntlets
-- Shortbow
-- Flail
-- 6 basic poisons
-- 2 numbing poisons
-- [[basic hero gear]]
 
 # Abilities
 
