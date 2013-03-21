@@ -8,6 +8,8 @@ ESC --> SAVE and QUIT
 
 UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
 
+SHIFT + DIRECTION --> Run in a given direction
+
 G --> Pick up item/Open chest
 
 C --> Display Character Sheet
