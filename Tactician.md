@@ -23,7 +23,7 @@ Tacticians are rare practitioners of combat strategy.  While most Tacticians are
 
 - Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
 - Starting MP: Base 30 + 4 * 0 Piety = 30 MP
-- Armor Tolerance: Light 
+- Armor Tolerance: Medium
 
 ## Levelup Stats
 
@@ -36,15 +36,6 @@ Tacticians are rare practitioners of combat strategy.  While most Tacticians are
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 - MP Gained: 5 MP (not including Piety Bonuses)
-
-# Starting Equipment
-
-- Leather Breastplate, boots, gauntlets
-- Crossbow
-- Staff
-- 1 basic healing potions
-- 1 basic mana potion
-- [[basic hero gear]]
 
 # Abilities/Spells
 
