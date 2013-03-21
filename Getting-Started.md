@@ -6,7 +6,7 @@ Please review the following pages to get an idea of some of the important game m
 
 [[Attributes]]
 
-[[Basic Strategies]]
+[[Basic Strategy]]
 
 [[Character Classes]]
 
