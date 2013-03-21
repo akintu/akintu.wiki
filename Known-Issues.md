@@ -47,3 +47,9 @@ Here is a partial list of known issues.  Please check here for an issue before s
 - Players start the game stacked on top of each other.
 
 - Most 'white' messages in the console print to all players in combat, not just the one that should receive them.  (Such as 'no target selected' messages.)
+
+## Spells
+
+- Zone of silence has not been implemented
+
+- Haunt incorrectly applies its DoT even if it is partially resisted.
