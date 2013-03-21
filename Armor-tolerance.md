@@ -38,14 +38,14 @@ Each class has its own Armor Tolerance.
 
 - Battle Mage (Wizard/Fighter)
 - Anarchist (Ranger/Fighter)
+- Tactician (Ranger/Wizard)
+- Druid (Ranger/Thief)
 
 ### Light Armor Tolerance (8 AT)
 
 - Assassin (Thief/Ranger)
 - Nightblade (Thief/Wizard)
 - Shadow (Thief/Thief)
-- Druid (Ranger/Thief)
-- Tactician (Ranger/Wizard)
 - Marksman (Ranger/Ranger)
 
 ### No Armor Tolerance (0 AT)
