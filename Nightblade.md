@@ -76,7 +76,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Flavor Text: *Nightblades only need one knife to kill their mark.*
   - Effect: +4 Melee accuracy, +6% critical chance when using only one one-handed weapon and no shield.
 
-- Hex: (Active) (Unimplemented)
+- Hex: (Active)
   - Effect: Debuff; Lower slashing resist by 25%, DR by 10%, and Shadow resist by 25%.  Considered a magical attack for purposes of hitting the target.  (Partial resist is considered a success.)
   - AP: 7
   - Duration: 3 Turns
@@ -88,7 +88,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
 - Magical Darkness: (Passive)
   - Effect: +5% Shadow damage and +4 spellpower while in Stealth.
 
-- Vampire Strike: (Active) (Unimplemented)
+- Vampire Strike: (Active)
   - Effect: Melee Attack; Deal 1-16 + 2/level Shadow Damage to a foe in melee range on a successful physical hit roll.  Receive double the damage dealt as healing.  Both effects +30% if used from stealth and has +3 Accuracy in that case.  Breaks stealth.
   - AP: 8
   - Cooldown: 2 Turns
