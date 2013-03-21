@@ -34,6 +34,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Entering Combat on a pane switch will sometimes result in a crash.  (If you can identify the circumstances under which it does crash vs. when it doesn't, that'd help!)
 
+- Any abilities that rely on having a two-handed weapon (of any kind) equipped do not work. (FIXED)
+
 ## Overworld
 
 - Monsters cannot initiate combat with players.
