@@ -2,7 +2,7 @@
 
 Here is a partial list of known issues.  Please check here for an issue before submitting an Issue in github or emailing me about it.  I'll try to update this frequently.
 
-*If something is listed as fixed, it means that the next beta release has the issue fixed, not what you are currently running.*
+**If something is listed as fixed, it means that the next beta release has the issue fixed, not what you are currently running.**
 
 ## Starting
 
@@ -10,13 +10,13 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 ## Inventory
 
-- It is currently impossible to equip your left hand's ring.
+- It is currently impossible to equip your left hand's ring. (FIXED)
 
 - Sometimes, when attempting to destroy an item from your inventory, it will "jump" to the bottom of your inventory instead of being destroyed.  If you can figure out when/why it does this, let me know!
 
 - When unequipping a shield or weapon, both items are unequipped.  This is probably not a bug we're going to fix before release.
 
-- It is currently not possible to equip a one-handed exclusive weapon with a shield.  This is not intentional.
+- It is currently not possible to equip a one-handed exclusive weapon with a shield.  This is not intentional. (FIXED)
 
 - Items that add HP or MP do not correctly display their changes on the UI immediately and start you in combat with HP and MP levels below maximum.
 
@@ -54,15 +54,15 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Zone of silence has not been implemented
 
-- Haunt incorrectly applies its DoT even if it is partially resisted.
+- Haunt incorrectly applies its DoT even if it is partially resisted. (FIXED)
 
 
 ## Class Specific
 
 # Spellsword
 
-- Blades of reduction tooltip does not display fire vulnerability.
+- Blades of reduction tooltip does not display fire vulnerability. (FIXED)
 
-- Focal Point doesn't display bonus damage in the text box when triggered.
+- Focal Point doesn't display bonus damage in the text box when triggered. (FIXED)
 
-- Lasting Enchantment isn't affecting Weapon Enhance.
+- Lasting Enchantment isn't affecting Weapon Enhance. (FIXED)
