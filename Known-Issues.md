@@ -28,6 +28,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Monsters stupidly walk in a straight line to reach you but will not walk around obstacles.
 
+- If your turn doesn't seem to end properly you probably have a move tile remaining or some AP left over (but not enough to use any of your moves.) Force the turn to end with the N key.
+
 ## Overworld
 
 - Monsters cannot initiate combat with players.
