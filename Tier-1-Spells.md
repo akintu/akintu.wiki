@@ -7,7 +7,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 ## List of Tier 1 Spells
 
 - **Arcane Dart** (Mystical)
-  - Cost: 2 MP & 5 AP
+  - Cost: 2 MP & 6 AP
   - Effect: Deals 2-4 + 3% arcane damage per 1 spellpower.
   - Critical: +25% Damage
   - Range: 14 Tiles
@@ -41,7 +41,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
-  - Effect: Damage; deal 2-9 fire damage + 5% per 1 spellpower.
+  - Effect: Damage; deal 2-10 fire damage + 5% per 1 spellpower.
   - Partial: Deals 1/2 damage.
   - Critical: +20% Fire damage
   - Range: 7 Tiles
