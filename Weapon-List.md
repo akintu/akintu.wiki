@@ -177,7 +177,7 @@ Knives deal either piercing or slashing damage.  They have low base damage and l
 
 ## Polearms
 
-Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  They deal low critical damage but have high base damage.
+Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  They deal low critical damage and don't scale well due to low force values (for 2-H weapons) but have high base damage.
 
 ### Halberd
 
@@ -207,7 +207,7 @@ Polearms are the primary weapon of the Dragoon.  However, anyone can use them.  
 
 ## Clubs
 
-Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Armor Penetration enchantments.  Additionally, many enemies that tend to be strong to most physical attacks are able to be harmed by bludgeoning weapons much more than the other damage types.
+Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Armor Penetration enchantments.  Mny enemies that tend to be strong to most physical attacks are able to be harmed by bludgeoning weapons much more than the other damage types.  Warhammers importantly have a very high Force value, making them very effective for high strength characters.
 
 ### Mace
 
@@ -263,7 +263,7 @@ Clubs all deal bludgeoning damage.  Clubs have a high propensity to come with Ar
 
 ## Wizard Weapons
 
-Wizard weapons are mostly used for their enchantments.  It is much more likely to get a favorable Wizard enchantment on a Wizard weapon than it is on any other weapon.  That does not preclude Wizards from using other melee weapons though.
+Wizard weapons are mostly used for their enchantments. That does not preclude Wizards from using other melee weapons though.
 
 ### Staff
 
