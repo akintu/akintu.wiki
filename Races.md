@@ -27,7 +27,7 @@ Halfling:
   - -5 Penalty to Magic Resistance
   - A good choice for Thief/Stealth classes.
 
-- Orc:
+Orc:
   - +3 Bonus Strength
   - +2 Bonus Constitution
   - +5 Bonus Poison Tolerance (in addition to that granted by the bonus constitution)
