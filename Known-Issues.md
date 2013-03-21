@@ -30,7 +30,7 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 ## Overworld
 
-- Monsters cannot enter combat with players.
+- Monsters cannot initiate combat with players.
 
 - Any pane loaded previously will not having moving monsters on it after loading a saved world.
 
