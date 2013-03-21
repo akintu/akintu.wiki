@@ -87,7 +87,7 @@ The Spellsword selects an active ability every third level from the Wizard or Fi
 ### Level 4 Abilities
 
 - **Blades of Reduction** (Passive)
-  - Effect: If wielding a weapon (or both weapons) that deals slashing damage, successful hits against an enemy reduce its magic resistance by 3 and fire resistance by 10% with a **reliable** chance.  Does not stack but lasts entire battle.
+  - Effect: If wielding a weapon (or both weapons) that deals slashing damage, successful hits against an enemy reduce its magic resistance by 4 and fire resistance by 10% with a **reliable** chance.  Does not stack but lasts entire battle.
 
 ### Level 5 Abilities
 
