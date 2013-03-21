@@ -1,0 +1,50 @@
+# Overview
+
+This page will have some basic tips to get you started with combat in Akintu.  This will be more focused on strategy, not simply how to play.  Refer to the [[Controls]] page for keybindings.  
+
+## Melee Combat
+
+Monsters can hit hard, and frequently in melee.  It is easy to get overwhelmed.  Every class has a different approach to melee combat, but one tip that is very common is to avoid ending your turn adjacent to a monster with melee attacks.  If they have to move at least one tile to reach you, they must spend some of their AP for that turn, which can result in sometimes only being attacked half as many times.  Also, if you find yourself ending your turn with a few AP to spare, check to see if your class has an ability like *Brace* or *Magic Guard*.  Those kinds of abilities will end your turn but also grant a small defensive bonus that can help reduce incoming damage.
+
+## Ranged Combat
+
+Different weapons have different ranges.  In single-player, ranged combat can be tough against melee enemies because they will only be in range for a short time before closing to melee.  Once in melee, using a ranged weapon will have a 20% chance to be "jammed" where you won't have a chance to attack but it will still deduct the AP.  It might be worth moving back a couple of tiles and then attacking at that point.  Spells cannot be jammed.  The trick in solo is thus to quickly eliminate your enemies before they reach melee range (weapon switching has not yet been implemented.)  Most classes with spells have enough mana (MP) to cast just about whatever they'd like in single player without running out of mana.  Remember, HP and MP are restored to 100% after combat.
+
+# Individual Strategies
+
+## Barbarian
+
+Scout around for heavy armor before entering too much combat.  You need the DR (Damage Reduction) to last in combat.  Watch your HP level closely, once it reaches 75%, take advantage of your Berserker Rage which will enhance your offensive abilities.  Like all Fighter classes, take advantage of dash + brace to end your turn away from monsters and with extra DR (This combination will require 5 AP.)
+
+## Dragoon
+
+Early levels as a Dragoon are pretty easy.  Jump attack into a crowd of enemies whenever it is not on cooldown.  Your basic melee attack costs 6 AP, which won't leave you enough to pull off another attack right away so feel free to dash + brace afterward.
+
+## Spellsword
+
+Always have one (or more) enchantments on your weapon.  If you are in mulitplayer, enchant your allies as well.  Your spellpower is low, so don't bother with offensive spells.  Focus instead on enchantment spells and defensive spells such as Stone Guard.  As with all Fighter classes, Dash + Brace is your friend.
+
+## Assassin
+
+Stealth whenever possible to line up hidden shots, cautious shots, and ranged backstabs.  Pick off rats quickly with hidden shots as they can often detect you.  Some battles are better won by continuous use of hidden/cautious shots rather than breaking stealth via ranged backstabs.  Once you gain visible attack, don't forget to use it; its bonus accuracy shouldn't be wasted.
+
+## Shadow
+
+Permastealth.  Deal with foes that can detect you quickly and take your time dealing with others.  If you can find gear to maximize your Cunning and Sneak, you should be nearly invisible to most monsters.
+
+## Nightblade
+
+(This class is underpowered at the time of this writing.)  Use haunt on the toughest foe in your battle.  If you are against multiple foes, wait until you are surrounded to use Shroud; not only will it harm all nearby foes, but the defensive (avoidance) bonus will help you survive.  That said, try not to end your turn adjacent to monsters if you aren't in stealth.  Try to find all the gear you can that maximizes Shadow bonus damage.
+
+## Battle Mage
+
+Try to keep Mystic Shield up (or Buffer Strike) the entire battle if you can.  As long as you have some kind of HP buffer running, use shock every turn you have a monster in range.  It will benefit from your passive abilities and will deal massive damage.  At early levels monsters aren't evasive enough to make mana regeneration difficult, so don't worry about running out.
+
+## Arcane Archer
+
+Arcane Dart will handle foes at very long range.  Always have some kind of threading on -- they last the entire battle.  Use your longbow instead once they enter its range.  If they reach melee range, switch back to arcane dart to avoid getting jammed.  
+
+## Trickster
+
+Maximize your dodge with every piece of gear you can find.  Dodging is your only tool for survival; it is also how you regenerate mana the most quickly.  If you are playing single-player you will find it easier to dual-wield than to use a ranged weapon.  Make sure you equip your starting off-hand weapon with the O key.  Arcane dart can help weaken enemies at long range.
+
