@@ -37,3 +37,11 @@ Here is a partial list of known issues.  Please check here for an issue before s
 - Any pane loaded previously will not having moving monsters on it after loading a saved world.
 
 - Houses/Towns aren't interactable (not a word).
+
+## Multiplayer
+
+- UI doesn't always update AP, HP, MP, or level correctly after a levelup or when joining an existing battle.
+
+- Players start the game stacked on top of each other.
+
+- Most 'white' messages in the console print to all players in combat, not just the one that should receive them.  (Such as 'no target selected' messages.)
