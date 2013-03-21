@@ -34,3 +34,4 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Any pane loaded previously will not having moving monsters on it after loading a saved world.
 
+- Houses/Towns aren't interactable (not a word).
