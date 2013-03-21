@@ -30,6 +30,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - If your turn doesn't seem to end properly you probably have a move tile remaining or some AP left over (but not enough to use any of your moves.) Force the turn to end with the N key.
 
+- Entering Combat on a pane switch will sometimes result in a crash.  (If you can identify the circumstances under which it does crash vs. when it doesn't, that'd help!)
+
 ## Overworld
 
 - Monsters cannot initiate combat with players.
