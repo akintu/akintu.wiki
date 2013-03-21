@@ -34,10 +34,10 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Stone Guard** (Natural)
   - Cost: 15 MP & 9 AP
-  - Effect: Buff; Gives the target +10% DR and +10 Poison Tolerance. (+0.8% effect per 1 spellpower)
+  - Effect: Buff; Gives the target +12% DR and +10 Poison Tolerance. (+0.8% effect per 1 spellpower)
   - Duration: 4 Turns + 5% per 1 spellpower cap 6 turns.
-  - Range: 4 Tiles
-  - *Why should I choose this spell?* Stone Guard gives a good boost to DR.  It is very useful against enemies that have a natural poison on their attacks.
+  - Range: 5 Tiles
+  - *Why should I choose this spell?* Stone Guard gives a good boost to DR.  It is very useful against enemies that have a natural poison on their attacks. Also, unlike Arcane Ward, you can cast this on allies.
 
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
