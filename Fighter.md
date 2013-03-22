@@ -78,7 +78,7 @@ Hit points are determined purely by your primary class.
 
 - **Thrust**
   - Cost: 5 AP
-  - Effect: Melee Attack; Must have a sword equipped.  Deal piercing damage instead of slashing.
+  - Effect: Melee Attack; Must have a sword equipped.  Deal piercing damage instead of slashing and has +1 Accuracy.
   - Cooldown: 1x per turn
   - Flavor Text: *Sometimes hack-n-slash isn't enough.*
 
