@@ -105,7 +105,7 @@ Shadows choose one ability every even level from the Thief skill set.  They also
 ### Level 5 Abilities
 
 - **Stunning Backstab** (Passive-Upgrade)
-  - Effect: Successful backstabs have an **occasional** chance to stun the target. More likely against smaller targets.
+  - Effect: Successful backstabs have an **occasional** chance to stun the target. They also deal an additional +10% Damage against small targets.
 
 ### Level 6 Abilities
 
