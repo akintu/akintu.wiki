@@ -22,6 +22,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - AP losses due to armor tolerance penalties or burden are not correctly updating with the UI.
 
+- Items that have HP Regeneration crash the game. (FIXED)
+
 ## Combat
 
 - Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.)
