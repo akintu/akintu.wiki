@@ -48,6 +48,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Houses/Towns aren't interactable (not a word).
 
+- Treasure chests sometime cause the game to hang.  PLEASE REPORT any instances of this with as much context information as you can give me.
+
 ## Multiplayer
 
 - UI doesn't always update AP, HP, MP, or level correctly after a levelup or when joining an existing battle.
