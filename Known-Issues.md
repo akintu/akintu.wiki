@@ -40,6 +40,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Sometimes (in multiplayer only?) monsters will die twice, granting double the rewards at the end of combat.
 
+- Stun does not work (on monsters or players.) (FIXED)
+
 ## Overworld
 
 - Monsters cannot initiate combat with players.
