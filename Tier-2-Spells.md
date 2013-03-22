@@ -35,7 +35,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Infection** (Natural)
   - Cost: 7 MP & 6 AP
-  - Effect: DoT; Deals 7-10 + 15% per 5 spellpower poison damage each turn against the target foe and lowers poison tolerance by 5 (against future attacks.)
+  - Effect: DoT; Deals 7-12 + 15% per 5 spellpower poison damage each turn against the target foe and lowers poison tolerance by 8 (against future attacks.)
   - Duration: 4 Turns + 1 per 20 spellpower.
   - Range: 1 Tile (melee)
   - Poison Rating: 35 + 2 per 5 spellpower
