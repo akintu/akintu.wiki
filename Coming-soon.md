@@ -10,6 +10,8 @@ This page is to be used to explain features that I plan to implement in the next
 
 - Missing Nightblade abilities at levels 2 and 3
 
+- Nightblade level 5
+
 - Missing Fighter level 4 abilities
 
 ## Combat Features
