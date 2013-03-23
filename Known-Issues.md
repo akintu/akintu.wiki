@@ -76,3 +76,7 @@ Here is a partial list of known issues.  Please check here for an issue before s
 - Focal Point doesn't display bonus damage in the text box when triggered. (FIXED)
 
 - Lasting Enchantment isn't affecting Weapon Enhance. (FIXED)
+
+# Thief
+
+- Far-Sighted-Focus causes the game to crash when it wears off.  (FIXED)
