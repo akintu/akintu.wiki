@@ -86,7 +86,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Trap: Poison Thorn** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap that deals 5-10 poison elemental damage when triggered and poisons the target for 3-6 + 1 per 4 cunning poison damage each turn afterward.  Trap rating = 18 + 1 per 5 cunning.  Poison Rating: 22 + 1 per level (rolled twice; once for initial damage and once for DoT.)
+  - Effect: Tactical; Lay a trap that deals 5-10 poison elemental damage when triggered and poisons the target for 3-6 + 1 per 4 cunning poison damage each turn afterward.  Trap rating = 23 + 1 per 5 cunning.  Poison Rating: 22 + 1 per level (rolled twice; once for initial damage and once for DoT.)
   - Duration (DoT): 3 Turns + 1 per 30 Cunning (max 30)
   - Cooldown: 1x per turn
 
