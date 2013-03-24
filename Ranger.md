@@ -54,7 +54,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Shrapnel** (Active -- Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +7% per 5 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 13 + 1 per 5 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +7% per 5 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 16 + 1 per 5 cunning)
   - Flavor Text: *Its amazing how much broken glass you can find laying around.  Especially when you bring a bag of it wherever you go.*
   - Cooldown: 1x per turn
 
@@ -71,8 +71,8 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Sticky** (Ranger Primary Only)
   - Cost: 3 AP
-  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 1 tile per movement action. Trap rating = 20 + 1 per 7 cunning. Has two charges.
-  - Duration (debuff): Two Turns
+  - Effect: Tactical; Lay down a trap that causes enemies to have their movement slowed by 1 tile per movement action. Trap rating = 24 + 1 per 6 cunning. Has two charges.
+  - Duration (debuff): Three Turns
   - Cooldown: 1x per turn
   - Flavor Text: *It's so sticky I'm gonna die!*
 
@@ -96,7 +96,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Boulder-Pit** (Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will deal 3-8 +10% per 5 cunning bludgeoning damage to any enemy that steps on it. Has a 20% Chance to stun small and medium enemies.  (Trap Rating: 25 + 1 per 7 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 3-8 +10% per 5 cunning bludgeoning damage to any enemy that steps on it. Has a 20% Chance to stun small and medium enemies.  (Trap Rating: 30 + 1 per 6 cunning)
   - Cooldown: 1x per turn
 
 ### Level 6
