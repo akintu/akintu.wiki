@@ -44,7 +44,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - Effect: Damage; deal 2-10 fire damage + 5% per 1 spellpower.
   - Partial: Deals 1/2 damage.
   - Critical: +20% Fire damage
-  - Range: 7 Tiles
+  - Range: 8 Tiles
   - *Why should I choose this spell?* Singe deals a moderate amount of damage for a low mana and AP cost.  Be warned that this spell will be far less effective against fire resistant enemies or those with magical resistance.  If you attempt to use Singe against an enemy with both resistances, you will find it far less useful.
 
 - **Chill** (Primal)
