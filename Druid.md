@@ -59,7 +59,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
   - Cooldown: 1x per turn
 
 - **Painful Shot** (Active)
-  - Cost: 7 AP
+  - Cost: 6 AP
   - Effect: Ranged Attack; A successful ranged attack will have +10% critical magnitude and will have an **occasional** chance to lower enemy attack power by 10%.  
   - Duration: 5 Turns (Does not stack)
 
