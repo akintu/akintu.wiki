@@ -19,7 +19,7 @@ Marksman are either beloved by the common people and hated by kings, or popular 
 - Piety: 7
 - Constitution: 10
 
-- Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
+- Starting HP: Base 50 - 4 * 0 Constitution + 25 Ranger Bonus = 75 HP
 - Armor Tolerance: Light
 
 ## Level up Stats
