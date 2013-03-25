@@ -17,7 +17,7 @@ Ancient Druids used Natural magic to summon wildlife and commune with the animal
 - Piety: 7
 - Constitution: 10
 
-- Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
+- Starting HP: Base 50 - 4 * 0 Constitution + 25 Ranger Bonus = 75 HP
 - Armor Tolerance: Medium
 
 ## Levelup Stats
