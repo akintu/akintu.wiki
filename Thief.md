@@ -154,10 +154,10 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank IV: +13% Critical magnitude
 
 - **Clever**: Bonus magic resistance vs. all spells.
-  - Rank I: +2 Magic resist.
-  - Rank II: +4 Magic resist.
-  - Rank III: +6 Magic resist.
-  - Rank IV: +8 Magic resist.
+  - Rank I: +2 Magic resist, +1 Melee Dodge
+  - Rank II: +4 Magic resist, +1 Melee Dodge
+  - Rank III: +6 Magic resist, +2 Melee Dodge
+  - Rank IV: +8 Magic resist, +2 Melee Dodge
 
 - **Lucky**: Increases trap avoidance and a tiny bit of critical hit chance.
   - Rank I: +5 Trap Avoid, +0.5% critical hit chance
