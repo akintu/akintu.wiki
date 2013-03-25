@@ -137,10 +137,10 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Nature Training**
   - Effect: Increase poison tolerance and poison resistance.
-  - Rank I: +2 Poison Tolerance, +2% Poison Resistance
-  - Rank II: +3 Poison Tolerance, +4% Poison Resistance
-  - Rank III: +4 Poison Tolerance, +6% Poison Resistance
-  - Rank IV: +6 Poison Tolerance, +9% Poison Resistance
+  - Rank I: +2 Poison Tolerance, +2% Poison Resistance, +1 Poison Rating
+  - Rank II: +3 Poison Tolerance, +4% Poison Resistance, +2 Poison Rating
+  - Rank III: +4 Poison Tolerance, +6% Poison Resistance, +3 Poison Rating
+  - Rank IV: +6 Poison Tolerance, +9% Poison Resistance, +5 Poison Rating
 
 - **Explorer**
   - Effect: Increase Trap Evade, Awareness, and Gold Find
