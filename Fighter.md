@@ -16,7 +16,7 @@ All starting statistics are modified by which race and secondary class is chosen
 - Piety: 4
 - Constitution: 16
 
-- Starting HP: Base 50 + 4 * 6 Constitution + 40 Fighter Bonus = 114 HP
+- Starting HP: Base 50 + 4 * 6 Constitution + 35 Fighter Bonus = 109 HP
 
 ## Starting as a secondary
 
