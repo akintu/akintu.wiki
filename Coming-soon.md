@@ -22,17 +22,15 @@ This page is to be used to explain features that I plan to implement in the next
 
 - Arcane Archer Level 5
 
+- Spellsword Level 5
+
 - Some functional Tier 2 Spells (Hands of Healing, Elemental Boon, Hovering Shield at least)
 
 ## Combat Features
 
 - Place-able Traps (for Ranger Primary classes that aren't ready yet.)
 
-- Random Traps that harm players. (in-combat only) **??**
-
 - Traits and Abilities that rely on performing or not performing attacks or movements during a turn will begin to function.
-
-- Status Effects will be visually displayed on the GUI instead of only in the console. (May not get done this week.) **??**
 
 - Monsters and Players will "pivot" to face targets they perform actions on even if they are already in range to perform the action. (Will make repeated backstabbing slightly harder.) **??**
 
