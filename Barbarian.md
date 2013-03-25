@@ -19,7 +19,7 @@ Barbarians and Berserkers used to be two separate classifications, as they came 
 - Piety: 4
 - Constitution: 19
 
-- Starting HP: Base 50 + 4 * 9 Constitution + 40 Fighter Bonus = 126 HP
+- Starting HP: Base 50 + 4 * 9 Constitution + 35 Fighter Bonus = 121 HP
 - Armor Tolerance: Heavy
 
 ## Level up Stats
