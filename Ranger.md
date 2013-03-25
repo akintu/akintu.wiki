@@ -16,7 +16,7 @@ All starting statistics are modified by which race and secondary class is chosen
 - Piety: 7
 - Constitution: 10
 
-- Starting HP: Base 50 - 4 * 0 Constitution + 30 Ranger Bonus = 80 HP
+- Starting HP: Base 50 - 4 * 0 Constitution + 25 Ranger Bonus = 75 HP
 
 ## Starting as a secondary
 Characters with Ranger as a secondary class start with the following bonuses:
