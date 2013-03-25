@@ -16,7 +16,7 @@ The Dragoons were originally formed as a band of dragon hunters that reversed th
 - Piety: 4
 - Constitution: 16
 
-- Starting HP: Base 50 + 4 * 6 Constitution + 40 Fighter Bonus = 114 HP
+- Starting HP: Base 50 + 4 * 6 Constitution + 35 Fighter Bonus = 109 HP
 - Armor Tolerance: Heavy
 
 
