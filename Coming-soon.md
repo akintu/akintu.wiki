@@ -16,6 +16,12 @@ This page is to be used to explain features that I plan to implement in the next
 
 - Shadow Level 5
 
+- Battle Mage Level 5
+
+- Arcane Archer Level 5
+
+- Some functional Tier 2 Spells (Hands of Healing, Elemental Boon, Hovering Shield at least)
+
 ## Combat Features
 
 - Place-able Traps (for Ranger Primary classes that aren't ready yet.)
