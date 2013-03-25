@@ -67,7 +67,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Poisonous Touch** (Active)
   - Cost: 5 AP
-  - Effect: Melee DoT; Instead of attacking in melee, simply touch the target with your hand dipped in deadly poison (of which you have built an immunity.)  If you roll a melee hit with +5 Accuracy, the enemy will take 5-15 + 1 per 2 Cunning poison damage each turn.  Poison rating 12 + 1 per level.
+  - Effect: Melee DoT; Instead of attacking in melee, simply touch the target with your hand dipped in deadly poison (of which you have built an immunity.)  If you roll a melee hit with +5 Accuracy, the enemy will take 1-8 + 1 per 2 Cunning poison damage each turn.  Poison rating 12 + 1 per level.
   - Duration: 4 Turns (Does not stack.)
   - Cooldown: 2 Turns
 
