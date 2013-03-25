@@ -75,7 +75,7 @@ Druids learn an ability every even level of their choice from the Ranger and Thi
 
 - **Target Throat** (Active)
   - Cost: 8 AP
-  - Effect: Self-buff; For the next few turns, you gain +30% critical magnitude with ranged attacks at the cost of 3 Accuracy.  Additionally, if your weapon has an applied poison, its poison rating is increased by 10.  Your ranged attacks also have a **rare** chance to stun for one turn although huge enemies are immune to this effect.
+  - Effect: Self-buff; For the next few turns, you gain +30% critical magnitude with ranged attacks at the cost of 3 Accuracy.  Additionally, the Druid's poison ratings increase by 5.  Your ranged attacks also have a **rare** chance to stun for one turn although huge enemies are immune to this effect.
   - Duration: 4 Turns
   - Cooldown: 5 Turns
 
