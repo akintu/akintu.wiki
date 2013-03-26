@@ -14,4 +14,4 @@ Please review the following pages to get an idea of some of the important game m
 
 [[Movement]]
 
-[[Levelup]] (Especially the second half: "Levelup Details" and onward)
+[[Level up]] (Especially the second half: "Levelup Details" and onward)
