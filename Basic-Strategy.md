@@ -46,5 +46,5 @@ Arcane Dart will handle foes at very long range.  Always have some kind of threa
 
 ## Trickster
 
-Maximize your dodge with every piece of gear you can find.  Dodging is your only tool for survival; it is also how you regenerate mana the most quickly.  If you are playing single-player you will find it easier to dual-wield than to use a ranged weapon.  Make sure you equip your starting off-hand weapon with the O key.  Arcane dart can help weaken enemies at long range.
+Maximize your dodge with every piece of gear you can find.  Dodging is your only tool for survival; it is also how you regenerate mana the most quickly.  If you are playing single-player you will find it easier to dual-wield than to use a ranged weapon.  Make sure you equip your starting off-hand weapon with the O key.  Singe can help weaken enemies at medium range.
 
