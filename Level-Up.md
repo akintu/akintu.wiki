@@ -47,3 +47,25 @@ Experience gained will never cause you to levelup more than once.  Any excess ex
 </table>
 
 Other values omitted until post-Beta.
+
+# Levelup Details
+
+Upon leveling up, several windows become available for your selection of skills/traits/spells or at least for your review of automatically given ones.  Additionally the final screen of this process is a summary page where the stats you gain are displayed.
+
+## Traits
+
+Everyone selects a trait every level from 2-20.  Each trait may be selected up to four times, gaining in power with each "rank" of the trait.  Different ranks of a trait become unlocked at different levels.  
+
+- Rank 1
+  - Requires level 2
+
+- Rank 2
+  - Requires level 3
+
+- Rank 3
+  - Requires level 5
+
+- Rank 4
+  - Requires level 7
+
+To be continued...
