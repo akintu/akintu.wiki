@@ -62,7 +62,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Cusp of Escape** (Active)
   - Cost: 10 AP
-  - Effect: Ranged Attack; +10 Accuracy, +5% Critical chance. Only usable if an enemy is exactly on the edge of your weapon's range.
+  - Effect: Ranged Attack; +12 Accuracy, +12% Critical chance. Only usable if an enemy is exactly on the edge of your weapon's range.
   - Cooldown: 1x per turn
 
 ### Level 2
