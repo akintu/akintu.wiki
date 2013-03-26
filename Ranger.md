@@ -164,7 +164,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank IV: +20% Overall Damage, -3 Trap Rating
 
 - **Mastermind**
-  - Effect: You gain confidence while you have at least four traps on the map and gain magic resistance, knockback resistance, and critical hit chance.
+  - Effect: You gain confidence when starting a turn with at least four of your traps on the map, gaining magic resistance, knockback resistance, and critical hit chance.
   - Rank I: +2 Magic Resist, 10% Knockback Resist, +1% Critical Chance
   - Rank II: +4 Magic Resist, 20% Knockback Resist, +2% Critical Chance
   - Rank III: +6 Magic Resist, 30% Knockback Resist, +3% Critical Chance
