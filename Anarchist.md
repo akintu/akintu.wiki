@@ -60,7 +60,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
   - Cooldown: 1x per turn
 
 - **Face shot** (Active)
-  - Cost: 9 AP
+  - Cost: 8 AP
   - Effect: Ranged Attack; Attack a foe in melee with a ranged weapon after you attempted to hit it with a trap via trap chaos earlier this turn.  This attack does not suffer from any increased chance to miss from being in melee range (but may benefit from bonus damage if applicable).  This attack has +15% critical magnitude and +5% critical hit chance.
   - Range: melee
 
