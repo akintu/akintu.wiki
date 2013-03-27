@@ -26,6 +26,8 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 ## Combat
 
+- Traps have all kinds of issues regarding where you can and cannot place them.  That'll be getting fixed up in the next few days.
+
 - Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.) (FIXED)
 
 - Monsters will often cast the same debuff spell on you repeatedly, even after you already have the debuff.  This is not intentional. (The blue ghosts do this all the time.)
