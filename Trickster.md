@@ -46,7 +46,7 @@ A long-lived Trickster is a thing of legend.  By their nature, Tricksters love t
 
 # Abilities and Spells
 
-Tricksters start the game with the spells: *Arcane Dart*, *Arcane Warding*, and *Flicker of Life*.
+Tricksters start the game with the spells: *Singe*, *Arcane Warding*, and *Flicker of Life*.
 
 Tricksters, like all Wizard primaries, select one spell on even levels and two on odd levels.  They choose an ability from the Wizard and Thief skill sets every fourth level, and a passive skill from the same sets every levelup.
 
