@@ -58,7 +58,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
   - Effect: +2 range with all ranged weapons.  +2 Awareness.
 
 - **Laying in Wait** (Passive)
-  - Effect: If the marksman did not move last turn, +2 Accuracy (stacks until the next attack performed).
+  - Effect: If the marksman did not move last turn, +4 Accuracy (lasts until an attack is performed.)
 
 - **Cusp of Escape** (Active)
   - Cost: 10 AP
@@ -72,7 +72,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Hot Arrow** (Active)
   - Cost: 5 AP
-  - Effect: Ranged Attack; -1 Accuracy, Deals damage as normal +3 Fire Damage.  Must be using either a bow or crossbow.
+  - Effect: Ranged Attack; -1 Accuracy, Deals damage as normal +3 + 1/8 Cunning Fire Damage.  Must be using either a bow or crossbow.
   - Cooldown: 1x per turn
 
 - **Camouflage** (Passive)
@@ -82,17 +82,17 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Hot Bullet** (Active)
   - Cost: 5 AP
-  - Effect: Ranged Attack; Deals damage as normal +8 Fire Damage and +10% critical magnitude. Must be using a sling.
+  - Effect: Ranged Attack; Deals damage as normal +8 + 1/6 Cunning Fire Damage and +10% critical magnitude. Must be using a sling.
   - Cooldown: 1x per turn
 
 - **Shortbow Niche** (Passive)
-  - Effect: +10% Critical Magnitude and +1 Accuracy when using a shortbow.
+  - Effect: +10% Critical Magnitude and +5% Critical Chance when using a shortbow.
 
 ### Level 4
 
 - **Suppressing Fire** (Active)
   - Cost: 5 AP
-  - Effect: Self-Buff; While active, successful ranged attacks reduce enemy accuracy by 5 and all attack power by 5% but have a -10% critical chance penalty.  If a short-bow, sling, or crossbow is being used, attacks also have a **rare** chance to cripple movement by 25% and further reduce attack power by 5%.
+  - Effect: Self-Buff; While active, successful ranged attacks reduce enemy accuracy by 5 and all attack power by 5% but have a -10% critical chance penalty.  If a short-bow, sling, or crossbow is being used, attacks also have a **rare** chance to cripple movement by 1 tile/move and further reduce attack power by 5%.
   - Duration (self-buff): 4 Turns
   - Duration (all debuffs): 2 Turns (does not stack)
 
@@ -106,7 +106,7 @@ Marksmen gain an active ability from the Ranger skill set every even level.  The
 
 - **Smoking Projectile** (Active)
   - Cost: 12 AP
-  - Effect: Ranged Attack; Attack deals 0% overall damage but has +5 accuracy.  If it hits, it ignites the feet (or lower extremity) of the target dealing 2-10 +3% per point of Cunning fire damage each turn.  The smoke from the flames cause a 10 point decrease in accuracy for the duration as well.
+  - Effect: Ranged Attack; Attack deals 0% overall damage but has +5 accuracy.  If it hits, it ignites the feet (or lower extremity) of the target dealing 2-10 +3% per point of Cunning fire damage each turn.  The smoke from the flames cause a 10 point decrease in accuracy and -10% fire resistance for the duration as well.
   - Duration: 4 Turns
 
 ### Level 6
