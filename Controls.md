@@ -18,6 +18,8 @@ I --> Open inventory
 
 Y --> Levelup (Currently will also give +100 EXP if you don't have enough to levelup yet. Not a permanent feature.)
 
+F2 --> Open shop (A beta testing shop implementation, will not be a button in release.)
+
 ## Combat
 
 SPACE --> Open ability selection, Select ability, Cancel trap placement.
