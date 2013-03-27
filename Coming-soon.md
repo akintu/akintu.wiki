@@ -6,8 +6,6 @@ This page is to be used to explain features that I plan to implement in the next
 
 - Dragoon Level 4
 
-- Druid Level 1 (Maybe up through 4??)
-
 - Missing Spellsword ability at level 3
 
 - Missing Nightblade abilities at levels 2 and 3
