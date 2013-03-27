@@ -122,7 +122,7 @@ Hit points are determined purely by your primary class.
   - Rank IV: +11 Dodge
 
 - **Preparation**
-  - If no attacks were attempted the previous turn, Gain bonus accuracy on your next attack.
+  - If no physical attacks were attempted the previous turn, Gain bonus accuracy on your next attack.
   - Rank I: +8 Accuracy
   - Rank II: +11 Accuracy
   - Rank III: +14 Accuracy
