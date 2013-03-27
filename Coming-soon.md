@@ -36,9 +36,9 @@ This page is to be used to explain features that I plan to implement in the next
 
 ## Overworld Features
 
-- Locks on some treasure chests
+- Locks on some treasure chests **Pushed to next week**
 
-- Shops
+- Shop (with Gambling!)
 
 ## Game Balance
 
