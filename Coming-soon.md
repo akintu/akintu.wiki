@@ -26,6 +26,8 @@ This page is to be used to explain features that I plan to implement in the next
 
 - Some functional Tier 2 Spells (Hands of Healing, Elemental Boon, Hovering Shield at least)
 
+- All traits actually do what they say.
+
 ## Combat Features
 
 - Place-able Traps (for Ranger Primary classes that aren't ready yet.)
