@@ -18,15 +18,15 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - It is currently not possible to equip a one-handed exclusive weapon with a shield.  This is not intentional. (FIXED)
 
-- Items that add HP or MP do not correctly display their changes on the UI immediately and start you in combat with HP and MP levels below maximum.
+- Items that add HP or MP do not correctly display their changes on the UI immediately and start you in combat with HP and MP levels below maximum. (FIXED)
 
-- AP losses due to armor tolerance penalties or burden are not correctly updating with the UI.
+- AP losses due to armor tolerance penalties or burden are not correctly updating with the UI. (Partly Fixed)
 
 - Items that have HP Regeneration crash the game. (FIXED)
 
 ## Combat
 
-- Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.)
+- Low level monsters will sometimes join higher level battles (a level 1 monster joining with a level 6 group for example.) (FIXED)
 
 - Monsters will often cast the same debuff spell on you repeatedly, even after you already have the debuff.  This is not intentional. (The blue ghosts do this all the time.)
 
