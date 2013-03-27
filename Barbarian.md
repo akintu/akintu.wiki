@@ -103,7 +103,7 @@ Barbarians select one ability every even level from the Fighter skill set as wel
 ### Level 5 Abilities
 
 - **Walk it Off** (Passive)
-  - Effect: As long as the Barbarian performed at least one movement action this turn, he regains 0.5% Max HP at the end of his turn.
+  - Effect: As long as the Barbarian performed at least one movement action during the previous turn, he regains 1% Max HP at the start of this turn.
 
 - **Crush Armor** (Active)
   - Cost: 8 AP
