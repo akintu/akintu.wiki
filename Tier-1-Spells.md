@@ -95,9 +95,9 @@ As with every tier, once you levelup past the maximum level for this tier (level
   - *Why should I choose this spell?*  Haunt deals a large amount of damage up front and a moderate amount over time.  The total damage could be as high as 44 at 0 spellpower.  However, Haunt does carry the drawback of a high mana cost, a significant AP cost and a cooldown.  Furthermore, the Damage over time can be ignored via a partial resist.
 
 - **Zone of Silence** (Illusion)
-  - Cost: 20 MP & 6 AP
+  - Cost: 10 MP & 5 AP
   - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Characters in the region have their sneak increased by 10.  Additionally, characters wishing to enter stealth in the area may do so with the AP cost reduced by 5.
-  - Range: 4 Tiles to center of 3x3 region.
+  - Range: 6 Tiles to center of 3x3 region.
   - Duration: 3 Turns + 1 per 30 spellpower cap 6 turns
   - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
 
