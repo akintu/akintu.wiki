@@ -72,6 +72,9 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
   - Effect: Defense; +3 Dodge during this next monster turn.
   - Duration: Next monster turn only.
 
+- **Burning Passion** (Passive)
+  - Effect: +15% Fire Damage Bonus
+
 ### Level 2
 
 - **Double Dodge** (Passive)
