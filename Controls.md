@@ -20,7 +20,7 @@ Y --> Levelup (Currently will also give +100 EXP if you don't have enough to lev
 
 ## Combat
 
-SPACE --> Open ability selection, Select ability
+SPACE --> Open ability selection, Select ability, Cancel trap placement.
 
 B --> Open Spellbook
 
@@ -37,6 +37,8 @@ S --> Select self as target (ignores selection mode)
 I --> Open consumable selection screen (a subset of your inventory.)
 
 PERIOD --> Display weaknesses and strengths of target
+
+NUMPAD Digits --> Direction to place a trap (once selected) other than 5 which cancels.
 
 ## Inventory
 
