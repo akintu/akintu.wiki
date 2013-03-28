@@ -20,7 +20,7 @@ Welcome to the akintu wiki!
 
 [[Controls]]
 
-[[Death Penalty (Softcore)]]
+[[Death Penalty]]
 
 [[Elements]]
 
