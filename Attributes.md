@@ -17,9 +17,8 @@
 
 ### [[Sorcery]]:
 - Increases the power of all magical spells
-- Allows for the identification and curse removal of magical potions.
 - Enhances the effects of imbibed potions.
-- Enhances the effects of magical rings and amulets equipped.
+- Enhances the power of magical rings and amulets that you find.
 	
 ### [[Cunning]]:
 - Increases the chance of landing critical hits.
