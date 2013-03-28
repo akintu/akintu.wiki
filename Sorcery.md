@@ -1,6 +1,6 @@
 # Sorcery:
 
-Sorcery is most important for Wizard-primary classes as it gives their spells the ability to overcome magical resistances, and makes most of their spells more powerful in some fashion.  It is also of use when dealing with potions.  Characters with high Sorcery may identify unidentified potions and remove curses on potions that are known to be cursed.  The effects of healing and mana potions are heightened with high Sorcery, and buffing potions may last longer.  Finally, Sorcery is useful for all characters equipped with rings or amulets as they have their positive effects enhanced according to your Sorcery level.
+Sorcery is most important for Wizard-primary classes as it gives their spells the ability to overcome magical resistances, and makes most of their spells more powerful in some fashion.  It is also of use when dealing with potions. The effects of healing and mana potions are heightened with high Sorcery, and buffing potions may last longer.  Finally, Sorcery is useful for all characters equipped with rings or amulets as they have their positive effects enhanced according to your Sorcery level.
 
 ## Mechanics:
 
