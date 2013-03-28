@@ -133,22 +133,3 @@ Only used by monsters.  Some abilities are affected by the size of the target mo
 
 ### Critical Resistance:
 Only used by monsters.  A small number of monsters (mostly boss monsters) will have a chance that your critical hit will be counted as a normal hit.  Undead monsters are often completely immune to critical hits.
-
-
-***
-
-Kyle:  I can see that you've put a ton of thought into this, so I hate to say this, but think I need to...  It seems way too complex to me.  For one thing, the complexity and interactions of many different attributes might be hard to balance.  For two, I think the most interesting combat systems are ones you can readily understand (and remember).
-
-So here's a first pass on proposed changes.  It makes the system a little more stereotypical, but I think we can still iterate the system and make it unique, without making it so complex.
-* Merge ranged and melee accuracy
-* Merge +Mag and +Heal, Derive (almost?) entirely from Sorcery stat
-* Merge magic and poison resistance (Not sure about.  In my mind, poison is simply one of the "magical" elements)
-* Distinguish +Sorcery from +Piety.  As it is, they both grant +MP, +Heal, and +MRes.  They feel like very similar stats.  What about making +Sorc the offensive magical stat, and +Piety the defensive magical trait?
-
-Devin: I'm going to revamp parts of this, partly because of your good ideas!
-
-+Mag and +Heal should be the same.  Sorcery should apply for wizard types and Piety performs the same role for clerical types.
-
-Sorcery and piety need to be distinguished and I'll figure that out shortly.  Magic resistance is a stat that is compared primarily against status inducing spells and doesn't behave like a % elemental reduction.  That comment does make me feel the need to revisit a few poison skills now though.
-
-I disagree about ranged and melee accuracy.  I don't think it is terribly complex as it is.  1/2 from strength 1/2 from dex.  We can discuss that further after I make some of the more agreed upon changes though.
