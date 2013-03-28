@@ -16,7 +16,7 @@ While main "boss" treasure chests will not ever be hidden, occasionally a smalle
 
 ### [[Trap]]s
 
-All traps in the game are hidden and will require Awareness or magical spells to detect.
+All traps in the game are hidden and will require Awareness, Intuition or magical spells to detect.
 
 ### Hidden monsters
 
