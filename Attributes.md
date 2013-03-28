@@ -34,7 +34,7 @@ To be filled in
 ### [[Piety]]:
 - Increases magic resistance.
 - Increases available mana.
-- Allows for the identification of rare equipment.
+- Increases intuition which is used to protect yourself from traps.
 
 ### [[Constitution]]:
 - Increases health points.
@@ -87,8 +87,11 @@ Rolled against traps that are sprung to see if the effects can be dodged.
 - Increased by: [[Dexterity]] (Moderately), [[Cunning]] (Moderately)
 
 ### [[Awareness]]: 
-Used to determine if secret doors/treasure or traps can be seen on the real-time map.  Each secret door, secret treasure, or trap is rolled against once per player nearby.  If that roll is failed, the door/treasure cannot be found.  If it was a trap, it will only be discovered if it is sprung.
+Used to determine if secret doors/treasure or traps can be seen on the real-time map.  Each secret door, secret treasure, or trap is rolled against once per player nearby.  If that roll is failed, the door/treasure cannot be found.
 - Increased by: [[Cunning]] (Heavily)
+
+### [[Intuition]]:
+Similar to Awareness, it helps you discover traps without stepping on them.  If your intuition is higher than your awareness, it is used to detect traps instead of awareness.  Additionally intuition decreases the amount of damage that traps deal to you.
 
 ### [[Damage Resistance]] (DR%): 
 Used against physical attacks to shave off a percentage of the damage dealt.  Magical weapons may ignore some or all of this via [[armor penetration]].  [[Cunning]] will also grant [[armor penetration]] reducing the effect of your DR.  Has a hard limit at 80% and cannot be reduced below 0%.
