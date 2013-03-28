@@ -63,6 +63,9 @@ Dragoons gets to select an active ability every even level, and an extra ability
   - Effect: +2 Melee/Ranged accuracy against dragonkin.  +2 Dodge vs. dragonkin.
   - Flavor Text: *Even beginner Dragoons have learned to kindle the flame of rivalry with the Great Beasts.*
 
+- **Oblivious** (Passive)
+  - Effect: -12 Intuition, -5 Awareness
+
 ### Level 2
 
 - **Fire-Touched** (Passive)
