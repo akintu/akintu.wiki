@@ -132,4 +132,4 @@ A fixed stat to your character class combination that determines what armor type
 Only used by monsters.  Some abilities are affected by the size of the target monster.
 
 ### Critical Resistance:
-Only used by monsters.  A small number of monsters (mostly boss monsters) will have a chance that your critical hit will be counted as a normal hit.  Undead monsters are often completely immune to critical hits.
+Only used by monsters.  A small number of monsters (mostly boss monsters) will have a chance that your critical hit will be counted as a normal hit.
