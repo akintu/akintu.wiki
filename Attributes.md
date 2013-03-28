@@ -1,5 +1,4 @@
 # Overview
-.
 
 # List of Attributes
 
