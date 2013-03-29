@@ -56,7 +56,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Follow up** (Active)
   - Cost: 5 AP
-  - Effect: Melee attack; Attack a foe that you attempted to hit a trap with via trap chaos earlier this turn.  This attack uses less AP than a standard melee attack.  The target does not need to have failed their evasion roll for this ability to become active.
+  - Effect: Melee attack; Attack a foe that you attempted to hit a trap with via trap chaos earlier this turn.  This attack uses less AP than a standard melee attack and has +20% Armor Penetration.  The target does not need to have failed their evasion roll for this ability to become active.
   - Cooldown: 1x per turn
 
 - **Face shot** (Active)
