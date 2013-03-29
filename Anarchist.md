@@ -81,7 +81,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 3
 
 - **Shock and Burn** (Passive)
-  - Effect: +5% Fire and Electric damage dealt (from any source.)
+  - Effect: +5% Fire and Electric damage dealt; +10% Electric Resistance.
 
 ### Level 4
 
