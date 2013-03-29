@@ -103,4 +103,4 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 6
 
 - **Celebrate Misfortune** (Passive)
-  - Effect: If an enemy fails to save against one of your traps that does not deal damage, you gain +20% Critical Magnitude and Force * 1.10 on all ranged and melee attacks for two turns.
+  - Effect: If an enemy fails to save against one of your traps that does not deal damage, you gain +20% Critical Magnitude, +5% Armor Penetration, and Force * 1.10 on all ranged and melee attacks for two turns.
