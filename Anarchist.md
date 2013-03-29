@@ -52,7 +52,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 1 (Starting)
 
 - **Trap Chaos** (Passive)
-  - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).  However, these traps deal 20% less damage overall.
+  - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).
 
 - **Follow up** (Active)
   - Cost: 5 AP
@@ -87,7 +87,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Explosive Trap** (Active)
   - Cost: 5 AP
-  - Effect: Tactical; Lay down a trap that deals 5-10 + 5% per 5 Cunning fire damage to the target that triggers it and 75% of that to all foes within 1 Tile.  Does not suffer from the 20% Anarchist damage penalty.  Trap rating = 25 + 1/4 per Cunning
+  - Effect: Tactical; Lay down a trap that deals 5-10 + 5% per 5 Cunning fire damage to the target that triggers it and 75% of that to all foes within 1 Tile.  Trap rating = 25 + 1/4 per Cunning
   - Cooldown: 1 Turn
 
 ### Level 5
