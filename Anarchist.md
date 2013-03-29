@@ -61,7 +61,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Face shot** (Active)
   - Cost: 8 AP
-  - Effect: Ranged Attack; Attack a foe in melee with a ranged weapon after you attempted to hit it with a trap via trap chaos earlier this turn.  This attack does not suffer from any increased chance to miss from being in melee range (but may benefit from bonus damage if applicable).  This attack has +15% critical magnitude and +5% critical hit chance.
+  - Effect: Ranged Attack; Attack a foe in melee with a ranged weapon after you attempted to hit it with a trap via trap chaos earlier this turn.  This attack does not suffer from any increased chance to miss from being in melee range (but may benefit from bonus damage if applicable).  This attack has +15% critical magnitude, +5% Armor Penetration, and +5% critical hit chance.
   - Range: melee
 
 ### Level 2
@@ -81,7 +81,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 3
 
 - **Shock and Burn** (Passive)
-  - Effect: +5% Fire and Electric damage dealt; +10% Electric Resistance.
+  - Effect: +5% Fire and Electric damage dealt, +10% Electric Resistance, and +1% Armor Penetration on all attacks.
 
 ### Level 4
 
