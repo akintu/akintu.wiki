@@ -68,8 +68,9 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 ### Level 2
 
 - **Disarm Trap**
-  - Cost: 2 AP
-  - Effect: Utility; Success is dependent on Cunning and [[Trap Rating]].  Must be able to detect trap.  May be used out of combat.
+  - Cost: 6 AP
+  - Effect: Utility; Disarm all adjacent, revealed traps. Success is dependent on Cunning and [[Trap Rating]].
+  - Cooldown: 1x/Turn
   - Flavor Text: *Cut the red wire...wait, no! The green wire!*
 
 - **Hit and Run**
