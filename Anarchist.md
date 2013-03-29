@@ -1,6 +1,6 @@
 # Overview
 
-Anarchists can lay down traps on adjacent monsters, causing an immediate triggering effect.  This effect is harder to avoid (has a higher trap rating).  Because the Ranger class has separate cooldowns for each trap, and traps do not take an enormous amount of AP to place, the Anarchist can throw multiple traps on a single foe in a single turn and have them all active immediately.  This makes him an excellent "shock trooper" where he will have bursts of damage.  However, the Anarchist is not as skilled in ranged combat as most Rangers, nor melee combat as most Fighters and takes more AP to perform either attack than most classes.
+Anarchists can lay down traps on adjacent monsters, causing an immediate triggering effect.  This effect is harder to avoid (has a higher trap rating).  Because the Ranger class has separate cooldowns for each trap, and traps do not take an enormous amount of AP to place, the Anarchist can throw multiple traps on a single foe in a single turn and have them all active immediately.  This makes him an excellent "shock trooper" where he will have bursts of damage.  He has a slight edge against heavily armored targets as several of his abilities have armor penetration.  However, the Anarchist is not as skilled in ranged combat as most Rangers, nor melee combat as most Fighters and takes more AP to perform either attack than most classes.
 
 ## Theme
 
