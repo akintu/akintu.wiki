@@ -15,9 +15,9 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Identification** (Mystic)
   - Cost: 5 MP & 5 AP (if used in combat)
-  - Effect: Utility\Self-Buff; Will attempt to identify all items in your inventory as though you had 20 more Piety than you actually have.  If used in combat, it will grant a self buff that increases your spellpower by 5 points.
-  - Duration (Buff): 5 Turns (Does not stack)
-  - *Why should I choose this spell?* Being able to identify items without equipping them first both saves you from the effects of curses and gives you bonus Experience. This option is cheaper than going to a shopkeeper to identify gear as well. Keep in mind that if you have abysmal Piety, this spell might not be enough to make a difference in your identification efforts.  In combat this spell can be used early on to give your other spells more impact or perhaps simply allow them to overcome enemy magical resistance.
+  - Effect: Self-Buff;  If used in combat, it will grant a self buff that increases your spellpower by 5 points and intuition by 15 points.
+  - Duration (Buff): 3 Turns (Does not stack)
+  - *Why should I choose this spell?* Identification can make it very easy to detect traps for caster classes.  Even in the event that the intuition bonus isn't enough to detect traps on a map, it still will grant a significant amount of damage reduction from traps.  Additionally, the 5 points of spellpower make the 5 AP investment useful for something other than merely dealing with traps.
 
 - **Hovering Shield** (Mystic)
   - Cost: 8 MP & 5 AP
