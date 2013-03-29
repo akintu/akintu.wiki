@@ -4,42 +4,11 @@ This page is to be used to explain features that I plan to implement in the next
 
 ## Character Classes
 
-- Dragoon Level 4
-
-- Missing Spellsword ability at level 3
-
-- Missing Nightblade abilities at levels 2 and 3
-
-- Nightblade level 5
-
-- Missing Fighter level 4 abilities
-
-- Shadow Level 5
-
-- Battle Mage Level 5
-
-- Arcane Archer Level 5
-
-- Spellsword Level 5
-
-- Some functional Tier 2 Spells (Hands of Healing, Elemental Boon, Hovering Shield at least)
-
-- Marksman and Druid classes through level 5.
-
 ## Combat Features
 
-- Place-able Traps (for Ranger Primary classes that aren't ready yet.)
-
-- Traits and Abilities that rely on performing or not performing attacks or movements during a turn will begin to function.
-
-- Monsters and Players will "pivot" to face targets they perform actions on even if they are already in range to perform the action. (Will make repeated backstabbing slightly harder.) **??**
+- Monsters and Players will "pivot" to face targets they perform actions on even if they are already in range to perform the action. (Will make repeated backstabbing slightly harder.)
 
 ## Overworld Features
 
-- Locks on some treasure chests **Pushed to next week**
+- Locks on some treasure chests
 
-- Shop (with Gambling!)
-
-## Game Balance
-
-- Experience will follow a slightly more predictable growth curve.
