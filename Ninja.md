@@ -90,7 +90,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Blind Strike** (Active)
   - Cost: 5 AP
-  - Effect: Melee attack; Deal 120% overall damage with a melee attack.  Must be in conceal.  This attack will not break conceal.
+  - Effect: Melee attack; Deal 130% overall damage with a melee attack.  Must be in conceal.  This attack will not break conceal.
   - Cooldown: 1x per turn
   - Flavor Text: *The enemy might as well be blind.  They'd have just as much hope of seeing this coming.*
 
