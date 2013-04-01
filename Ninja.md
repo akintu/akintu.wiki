@@ -103,7 +103,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Follow-through** (Active)
   - Cost: 8 AP
-  - Effect: Melee attack; Attack with Force * 1.40.  If you hit, the target is knocked back one space.
+  - Effect: Melee attack; Attack with Force * 1.40 and +30% critical magnitude.  If you hit, the target is knocked back one space.
   - Required Style(s): Tiger or Panther
   - Cooldown: 1x per turn
 
@@ -116,7 +116,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Hidden Slice** (Active)
   - Cost: 5 AP
-  - Effect: Melee/Ranged Attack; +1 Accuracy, Deal 70% damage overall.  Will never break conceal. Must be using a slashing weapon (including shuriken).
+  - Effect: Melee/Ranged Attack; +1 Accuracy, +3% Critical Chance, Deal 70% damage overall.  Will never break conceal. Must be using a slashing weapon (including shuriken).
 
 - **Urgency Attack** (Active)
   - Cost: 9 AP
@@ -127,17 +127,17 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - **Whittle Away** (Active)
   - Cost: 10 AP
-  - Effect: Melee/Ranged Attack; +3 Accuracy (+5 if snake or crane), deals 90% overall damage (100% if tiger), Attack has a **frequent** chance of lowering enemy attack power by 15% -- more likely against larger foes.   
+  - Effect: Melee/Ranged Attack; +3 Accuracy (+5 if snake or crane), deals 90% overall damage (100% if tiger), Attack has a **frequent** chance of lowering enemy attack power by 25% -- more likely against larger foes.   
   - Duration (debuff): 3 Turns
   - Required Style(s): Snake, Crane or Tiger
 
 ### Level 6
 
 - **Chi blast** (Active)
-  - Cost: 15 AP (13 AP if Dragon)
-  - Effect: Ranged Holy Attack; Fire a ball of chi toward a target at a small distance, dealing 20-45 Holy damage + 10% per 5 piety. This attack never misses.
+  - Cost: 10 AP
+  - Effect: Ranged Holy Attack; Fire a ball of chi toward a target at a small distance, dealing 20-45 Holy damage + 2% per point of Piety. This attack never misses. Refunds 2 AP if in Dragon style.
   - Cooldown: 3 Turns
-  - Range: 3 Tiles (5 if Snake)
+  - Range: 5 Tiles (7 if Snake)
   - Required Style(s): Dragon or Snake
 
 # This page is old but do not delete
