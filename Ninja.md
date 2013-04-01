@@ -47,7 +47,7 @@ Ninja learn one optional active ability every 2nd level, as well as their choice
 
 Because Ninja select a passive style to upgrade every level as well as their passive ability selection and their selection of an active ability every 2nd level, they do not have many active abilities.
 
-- Movement cost: 3 AP (6 in concealment)
+- Movement cost: 3 AP (5 in concealment)
 - Melee Attack cost: 5 AP
 - Ranged attack cost: 5 AP
 
@@ -56,7 +56,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 ### Level 1
 
 - Conceal (Active)
-  - Cost: 11 AP
+  - Cost: 10 AP
   - Effect: Replaces Stealth; Conceal grants a 40% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 40% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.  Gains +1% avoidance per 10 points of [[Sneak]] up to a maximum of 50% avoidance. Chance of breaking conceal is lowered by 1% per 5 points of [[Sneak]] down to a minimum of 25%.
   - Cooldown: No cooldown (unlike Stealth.)
 
@@ -66,7 +66,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - Southern Tiger (Style)
   - Flavor Text: The Southern Tiger style uses low stances and physical might to deal with enemies head-on.
-  - Effect: +5 Might, +10% DR, +20 max HP, enables abilities.
+  - Effect: +5 Might, +10% DR, +4 HP regen/turn, enables abilities.
   - Selected out of battle
 
 - Flying Crane (Style)
@@ -76,11 +76,11 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - Way of the Serpent (Style)
   - Flavor Text: The Serpent uses precision strikes to pressure points and chi to disable and destroy its rivals.
-  - Effect: +4 Melee accuracy, +3 Piety, enables abilities
+  - Effect: +6 Melee accuracy, +4 Piety, enables abilities
 
 - Swift Panther (Style)
   - Flavor Text: The Panther hits hard, fast, and does not relent until its target is eliminated.
-  - Effect: +2 Might, +5 Dodge, +3 Dexterity, enables abilities
+  - Effect: +3 Might, +5 Dodge, +3 Dexterity, enables abilities
 
 - Dragon Master (Style)
   - Flavor Text: The Dragon circles its foes with hidden strikes until they are consumed.
