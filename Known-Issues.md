@@ -10,7 +10,6 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 ## Inventory
 
-
 - Sometimes, when attempting to destroy an item from your inventory, it will "jump" to the bottom of your inventory instead of being destroyed.  If you can figure out when/why it does this, let me know!
 
 - When unequipping a shield or weapon, both items are unequipped.  This is probably not a bug we're going to fix before release.
@@ -33,15 +32,13 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Monsters cannot initiate combat with players.
 
-- Any pane loaded previously will not having moving monsters on it after loading a saved world.
+- Any pane loaded previously will not having moving monsters on it after loading a saved world. **(FIXED)**
 
 - Houses/Towns aren't interactable (not a word).
 
 - Treasure chests sometime cause the game to hang.  PLEASE REPORT any instances of this with as much context information as you can give me.
 
 ## Multiplayer
-
-- UI doesn't always update AP, HP, MP, or level correctly after a levelup or when joining an existing battle.
 
 - Players start the game stacked on top of each other.
 
