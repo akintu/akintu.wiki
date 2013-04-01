@@ -16,4 +16,4 @@
   - Rank X: +17 Accuracy, +8 Piety, +35% critical magnitude
 
 - Snake Capstone (Passive)
-  - Effect: +7 Melee accuracy, +5 Piety, +20% critical magnitude, 30% chance to absorb all damage from arcane elemental attacks. 
+  - Effect: +7 Melee accuracy, +5 Piety, +20% critical magnitude, 30% chance to absorb all damage from arcane and holy elemental attacks. 
