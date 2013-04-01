@@ -9,7 +9,7 @@ The ranks of this style are additive instead of totals.  Thus, the true value at
   - Rank I: +1 All primary stats, +5% critical hit chance
   - Rank II: +5 Dodge
   - Rank III: +2% Armor penetration
-  - Rank IV: +5 Max HP
+  - Rank IV: +1 HP Regen
   - Rank V: +1 All primary stats
   - Rank VI: +3 Ranged/Melee Accuracy
   - Rank VII: +5% Damage Resistance
@@ -17,7 +17,7 @@ The ranks of this style are additive instead of totals.  Thus, the true value at
   - Rank IX: +1 All primary stats
   - Rank X: +1 All primary stats
 
-(Total at rank X: +5 all primary stats, +5% critical hit chance, +5 Dodge, +2% Armor penetration, +5 Maximum HP, +3 Ranged Accuracy, +3 Melee Accuracy, +5% DR, +10% critical magnitude)
+(Total at rank X: +5 all primary stats, +5% critical hit chance, +5 Dodge, +2% Armor penetration, +1 HP Regen, +3 Ranged Accuracy, +3 Melee Accuracy, +5% DR, +10% critical magnitude)
 
 - Dragon Capstone (Passive)
-  - +50% overall damage for a turn if you successfully hit an enemy from four different angles in a turn. +5% critical chance (always)
+  - +125% overall damage for a turn if you successfully hit an enemy from four different angles in a turn. +5% critical chance (always)
