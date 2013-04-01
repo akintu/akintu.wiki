@@ -64,7 +64,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
   - Flavor Text: The Ninja have mastered the art of the shuriken and can use them without penalty.
   - Effect: Ninja may use shuriken without suffering the 60% accuracy penalty.
 
-- Southern Tiger (Style)
+- [[Southern Tiger]] (Style)
   - Flavor Text: The Southern Tiger style uses low stances and physical might to deal with enemies head-on.
   - Effect: +5 Might, +10% DR, +4 HP regen/turn, enables abilities.
   - Selected out of battle
@@ -74,15 +74,15 @@ Because Ninja select a passive style to upgrade every level as well as their pas
   - Effect: +5 Ranged Accuracy, +2 Damage with shuriken, +2 Cunning, enables abilities.
   - Selected out of battle
 
-- Way of the Serpent (Style)
+- [[Way of the Serpent]] (Style)
   - Flavor Text: The Serpent uses precision strikes to pressure points and chi to disable and destroy its rivals.
   - Effect: +6 Melee accuracy, +4 Piety, enables abilities
 
-- Swift Panther (Style)
+- [[Swift Panther]] (Style)
   - Flavor Text: The Panther hits hard, fast, and does not relent until its target is eliminated.
   - Effect: +3 Might, +5 Dodge, +3 Dexterity, enables abilities
 
-- Dragon Master (Style)
+- [[Dragon Master]] (Style)
   - Flavor Text: The Dragon circles its foes with hidden strikes until they are consumed.
   - Effect: +1 Str/Dex/Pie/Sorc/Cun/Con, enables abilities 
 
