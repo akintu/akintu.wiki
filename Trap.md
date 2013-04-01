@@ -17,25 +17,10 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Trap Rating: Low
   - Rarity: Common
 
-- **Snake pit**: 
-  - Effect: Physical damage, additional damage if wearing armor (the heavier the worse it is), automatic application of [[poison]] debuff with a very high poison rating, spawns a [[snake]] or [[fire snake]].
-  - Trap Rating: Medium
-  - Rarity: Uncommon
-
-- **Trap door**: 
-  - Effect: Only appears in dungeons.  Transports player to next lower dungeon level and deals flat damage from the fall. Characters with heavier armor take more damage than those with lighter armor on.  Lowers maximum AP by 2 due to injured leg(s).
-  - Trap Rating: Low
-  - Rarity: Uncommon
-
 - **Dart trap (Standard)**: 
   - Effect: Five darts are launched at player (instantaneously).  Individually, they can be dodged via [[trap evade]].  If all 5 hit, total damage dealt is more than bear trap.  If you have good trap evade, it is much less threatening than the bear trap.
   - Trap Rating: Medium to avoid (x5), High to disarm
   - Rarity: Common
-
-- **Dart trap (Poisonous)**:
-  - Effect: Same as standard dart trap but each dart has a chance to apply a poison from the *snake pit* list (each dart carries the same poison.)
-  - Trap Rating: Medium to avoid (x5), High to disarm
-  - Rarity: Rare
 
 - **Fire trap**: 
   - Effect: Fire damage
@@ -52,18 +37,8 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
   - Trap Rating: Medium (but cannot avoid flash unless disarmed)
   - Rarity: Rare
 
-- **Quicksand**: 
-  - Effect: Stuck!  Every attempt to move rolls against your [[trap evade]] to see if you can get out.  You have between 5 and 10 chances to escape before you're fully engulfed in the quicksand and die.  The number is randomly determined for each individual instance of quicksand.  A magic rope might come in handy here...
-  - Trap Rating: N/A (and cannot be disarmed)
-  - Rarity: Rare (only found in outdoor areas.)
-
 - **Mana siphon**:
   - Effect: All mana depleted.  *Sucks to be a wizard-secondary that engages in combat before regenerating at least some mana!*
-  - Trap Rating: Very High
-  - Rarity: Rare
-
-- **Cursed ground**:
-  - Effect: Randomly applies one [curse](Curses).
   - Trap Rating: Very High
   - Rarity: Rare
 
