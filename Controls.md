@@ -42,6 +42,14 @@ PERIOD --> Display weaknesses and strengths of target
 
 NUMPAD Digits --> Direction to place a trap (once selected) other than 5 which cancels.
 
+## Shop
+
+F2 --> Enter shop
+
+A --> Buy/Sell (depending on whether you are selecting your gear or shop gear.)
+
+SPACE --> Exit shop
+
 ## Inventory
 
 E --> Equip an item from your inventory
