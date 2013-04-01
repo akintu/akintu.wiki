@@ -69,7 +69,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
   - Effect: +5 Might, +10% DR, +4 HP regen/turn, enables abilities.
   - Selected out of battle
 
-- Flying Crane (Style)
+- [[Flying Crane]] (Style)
   - Flavor Text: The Flying Crane uses deception, ranged attacks, and trapping motions to conquer its foes.
   - Effect: +5 Ranged Accuracy, +2 Damage with shuriken, +2 Cunning, enables abilities.
   - Selected out of battle
