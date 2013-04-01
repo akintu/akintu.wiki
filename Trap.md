@@ -46,5 +46,5 @@ Finally, traps have their actual effect (such as fire damage dealt, or poison de
 
 A trap can be disarmed by a [[Thief]] skill *Disarm Trap* after the Thief has become aware of the trap.  The  Thief must be adjacent to any part of the trap to be able to disarm it.  Failure to disarm a trap has no penalty other than a [[noise]] factor.  The difficulty of doing so is determined by the [[Cunning]] and level of the player, and the [[Trap Rating]] and level of the trap.
 
-- Chance of Success: 15% + (5 * (Thief Level - Trap Level)) + (2 * (Cunning - Trap Rating))
+- Chance of Success: 55% + (5 * (Thief Level - Trap Level)) + (2 * (Cunning - Trap Rating))
 - Maximum chance of success: 95%    
