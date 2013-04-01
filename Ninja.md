@@ -57,7 +57,7 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - Conceal (Active)
   - Cost: 11 AP
-  - Effect: Replaces Stealth; Conceal grants a 40% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 40% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.  Gains +1% avoidance per 10 points of [[Sneak]] up to a maximum of 50% avoidance.
+  - Effect: Replaces Stealth; Conceal grants a 40% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 40% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.  Gains +1% avoidance per 10 points of [[Sneak]] up to a maximum of 50% avoidance. Chance of breaking conceal is lowered by 1% per 5 points of [[Sneak]] down to a minimum of 25%.
   - Cooldown: No cooldown (unlike Stealth.)
 
 - Shuriken Training (Passive)
