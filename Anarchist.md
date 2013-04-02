@@ -60,21 +60,21 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
   - Cooldown: 1x per turn
 
 - **Face shot** (Active)
-  - Cost: 8 AP
+  - Cost: 7 AP
   - Effect: Ranged Attack; Attack a foe in melee with a ranged weapon after you attempted to hit it with a trap via trap chaos earlier this turn.  This attack does not suffer from any increased chance to miss from being in melee range (but may benefit from bonus damage if applicable).  This attack has +15% critical magnitude, +5% Armor Penetration, and +5% critical hit chance.
   - Range: melee
 
 ### Level 2
 
 - **Trap Worry** (Active)
-  - Cost: 10 AP
-  - Effect: Debuff; Trick the target into believing you are going to lay a trap under them.  If it works, the enemy is so paranoid about the "impending" trap, they are vulnerable to other attacks.  -8 Dodge, -4 Accuracy, -5% DR.  Enemy gains +10 Trap evade for duration.  Chance of success is (Your Cunning - Target's Cunning) * 10%) +20% (max 80%). Some enemies are immune.  
+  - Cost: 8 AP
+  - Effect: Debuff; Trick the target into believing you are going to lay a trap under them.  If it works, the enemy is so paranoid about the "impending" trap, they are vulnerable to other attacks.  -8 Dodge, -4 Accuracy, -5% DR.  Enemy gains +10 Trap evade for duration.  Chance of success is (Your Cunning - Target's Cunning) * 10%) +20% (max 80%). 
   - Duration: 3 Turns
   - Range: 4
 
 - **Harmless Grin** (Active)
   - Cost: 5 AP
-  - Effect: Debuff; Trick the target into believing you have no intention of laying a trap under them.  If it works, the enemy becomes less likely to avoid traps for a time.  -12 Trap Evade.  Chance of success is (Your Cunning - Target's Cunning * 10%) +10% (max 80%). Some enemies are immune.
+  - Effect: Debuff; Trick the target into believing you have no intention of laying a trap under them.  If it works, the enemy becomes less likely to avoid traps for a time.  -12 Trap Evade.  Chance of success is (Your Cunning - Target's Cunning * 10%) +10% (max 80%).
   - Duration: 3 Turns
   - Range: 4
 
