@@ -234,16 +234,5 @@ Poisons are applied to a weapon to add a possible chance to deal more damage, or
   - Rating: 24
   - Gold Cost: 40
 
-# Scrolls
-Scrolls are used out of combat, only.
-
-- **Scroll of Identify**
-  - Effect: Instantly identify one unidentified item.
-  - Gold Cost: 300
-
-- **Scroll of Remove Curse**
-  - Effect: Remove a curse from an identified, cursed item.
-  - Gold Cost: 400
-
 
   
