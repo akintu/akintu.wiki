@@ -4,4 +4,4 @@ All characters start with this set of items in addition to class specific starti
 
 - 3 Basic Healing Potions
 - 1 Antidote
-- 325 [[gold]]
+- 325 gold
