@@ -70,18 +70,18 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
   - Cost: 10 AP
   - Effect: Debuff; Trick the target into believing you are going to lay a trap under them.  If it works, the enemy is so paranoid about the "impending" trap, they are vulnerable to other attacks.  -8 Dodge, -4 Accuracy, -5% DR.  Enemy gains +10 Trap evade for duration.  Chance of success is (Your Cunning - Target's Cunning) * 10%) +20% (max 80%). Some enemies are immune.  
   - Duration: 3 Turns
-  - Range: melee
+  - Range: 4
 
 - **Harmless Grin** (Active)
   - Cost: 5 AP
   - Effect: Debuff; Trick the target into believing you have no intention of laying a trap under them.  If it works, the enemy becomes less likely to avoid traps for a time.  -12 Trap Evade.  Chance of success is (Your Cunning - Target's Cunning * 10%) +10% (max 80%). Some enemies are immune.
   - Duration: 3 Turns
-  - Range: Melee
+  - Range: 4
 
 ### Level 3
 
 - **Shock and Burn** (Passive)
-  - Effect: +5% Fire and Electric damage dealt, +10% Electric Resistance, and +1% Armor Penetration on all attacks.
+  - Effect: +5% Fire and Electric damage dealt, +10% Electric Resistance, and +2% Armor Penetration on all attacks.
 
 ### Level 4
 
@@ -93,7 +93,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 5
 
 - **Rushed Delivery** (Passive)
-  - Effect: If you have performed three or more movements this turn, any trap you use on an enemy will deal +50% Overall damage and have an additional +2 Trap Rating.
+  - Effect: If you have moved three or more tiles this turn, any trap you use on an enemy will deal +50% Overall damage and have an additional +2 Trap Rating.
 
 - **Grab Bag** (Active)
   - Cost: 10 AP
