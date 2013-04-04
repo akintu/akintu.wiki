@@ -31,14 +31,6 @@ Anarchists can lay down traps on adjacent monsters, causing an immediate trigger
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 
-# Starting Equipment
-
-- Scale Breastplate, boots, gauntlets
-- Battleaxe
-- Medium Shield
-- Rock Potion
-- [[basic hero gear]]
-
 # Abilities
 
 Anarchists gain an optional ability every 2 levels, and selected passive every level -- both chosen from the Fighter and Ranger sets.  They can use no magic.
