@@ -54,6 +54,9 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 - **Trap Chaos** (Passive)
   - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).
 
+- **Crafted with Anger** (Passive)
+  - Effect: Anarchist traps are particularly deadly.  +20% Overall Trap damage.
+
 - **Follow up** (Active)
   - Cost: 5 AP
   - Effect: Melee attack; Attack a foe that you attempted to hit a trap with via trap chaos earlier this turn.  This attack uses less AP than a standard melee attack and has +20% Armor Penetration.  The target does not need to have failed their evasion roll for this ability to become active.
@@ -97,7 +100,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 
 - **Grab Bag** (Active)
   - Cost: 10 AP
-  - Effect: AoE; Throw random hazardous trap components at all adjacent enemies.  All enemies in melee range take 2-20 + 5% per 5 Cunning piercing damage with no avoidance roll.
+  - Effect: AoE; Throw random hazardous trap components at all adjacent enemies.  All enemies in melee range take 2-20 + 1% per point of Cunning Piercing damage with no avoidance roll.  Deals +25% damage to large targets and +50% damage to huge targets.
   - Cooldown: 1 Turn
 
 ### Level 6
