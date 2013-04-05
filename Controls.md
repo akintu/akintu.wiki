@@ -2,7 +2,7 @@
 
 ## All
 
-ESC --> SAVE and QUIT
+CTRL-X or CTRL-Q --> Save and Quit
 
 ## Overworld
 
