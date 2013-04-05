@@ -12,6 +12,8 @@ SHIFT + DIRECTION --> Run in a given direction (alternate method)
 
 G --> Pick up item/Open chest/Attempt to unlock chest (if thief)
 
+B --> Bash locked chest
+
 C --> Display Character Sheet
 
 I --> Open inventory
