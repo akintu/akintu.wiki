@@ -54,7 +54,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Cooldown: 1 Turn
 
 - **Lockpicking** (Out of Combat -- Thief primary only)
-  - Effect: Attempt to unlock a locked door or treasure chest without a key.  Chance of success is dependent on [[Cunning]].
+  - Effect: Attempt to unlock a locked door or treasure chest without a key.  Success is dependent on [[Cunning]].  If you fail to unlock a chest, you do not have the necessary Cunning to do so.  Repeat attempts will not change that outcome (unlike Bashing).
 
 - **Chain Grasp**
   - Cost: 6AP
