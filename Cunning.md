@@ -12,3 +12,4 @@ Cunning is a very important statistic to all characters that rely on physical da
 - Decreases the cost of buying items from shopkeepers by 0.5% for every point above 10 Cunning up to a maximum of -35%.
 - Increases the effectiveness of Thief-primary skills and most traps as listed with each skill.
 - Increases [[Sneak]] by 1 per point beyond 10 Cunning.
+- Is used to pick the locks on locked chests ([[Thief]]-primary classes only).
