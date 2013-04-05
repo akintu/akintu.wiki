@@ -6,11 +6,11 @@ ESC --> SAVE and QUIT
 
 ## Overworld
 
-UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad)
+UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad) Hold down buttons to run
 
-SHIFT + DIRECTION --> Run in a given direction
+SHIFT + DIRECTION --> Run in a given direction (alternate method)
 
-G --> Pick up item/Open chest
+G --> Pick up item/Open chest/Attempt to unlock chest (if thief)
 
 C --> Display Character Sheet
 
@@ -18,7 +18,7 @@ I --> Open inventory
 
 Y --> Levelup (Currently will also give +100 EXP if you don't have enough to levelup yet. Not a permanent feature.)
 
-F2 --> Open shop (A beta testing shop implementation, will not be a button in release.)
+F2 --> Open shop (A beta testing shop implementation, will not be a button in release?)
 
 ## Combat
 
@@ -38,6 +38,8 @@ S --> Select self as target (ignores selection mode)
 
 I --> Open consumable selection screen (a subset of your inventory.)
 
+O --> Swap weapon sets (if alternate weapons are equipped and you have at least 7 AP)
+
 PERIOD --> Display weaknesses and strengths of target
 
 NUMPAD Digits --> Direction to place a trap (once selected) other than 5 which cancels.
@@ -54,9 +56,13 @@ SPACE --> Exit shop
 
 E --> Equip an item from your inventory
 
+ALT-E --> Equip a weapon/shield in your an alternate weapon slot
+
 U --> Unequip an item (or set of items) from your body
 
 O --> Equip an appropriate weapon in your off-hand
+
+ALT-O --> Equip a weapon in your alternate weapon slot (off-hand)
 
 D --> Destroy an item in your inventory
 
