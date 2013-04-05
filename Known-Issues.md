@@ -14,8 +14,6 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - When unequipping a shield or weapon, both items are unequipped.  This is probably not a bug we're going to fix before release.
 
-- AP losses due to armor tolerance penalties or burden are not correctly updating with the UI. (Partly Fixed)
-
 ## Combat
 
 - Traps have all kinds of issues regarding where you can and cannot place them.  That'll be getting fixed up in the next few days.
@@ -26,15 +24,15 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - If your turn doesn't seem to end properly you probably have a move tile remaining or some AP left over (but not enough to use any of your moves.) Force the turn to end with the N key.
 
-- Entering Combat on a pane switch will sometimes result in a crash.  (If you can identify the circumstances under which it does crash vs. when it doesn't, that'd help!)
+- Entering Combat on a pane switch will sometimes result in a crash.  (If you can identify the circumstances under which it does crash vs. when it doesn't, that'd help! *Might* have been fixed.)
 
 ## Overworld
 
-- Monsters cannot initiate combat with players.
+- Monsters cannot initiate combat with players. Probably not going to be fixed before release.
 
 - Any pane loaded previously will not having moving monsters on it after loading a saved world. **(FIXED)**
 
-- Houses/Towns aren't interactable (not a word).
+- Houses/Towns aren't really interactable (not a word).
 
 - Treasure chests sometime cause the game to hang.  PLEASE REPORT any instances of this with as much context information as you can give me.
 
@@ -42,8 +40,9 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Players start the game stacked on top of each other.
 
-- Most 'white' messages in the console print to all players in combat, not just the one that should receive them.  (Such as 'no target selected' messages.)
-
 ## Spells
 
 - Zone of silence has not been implemented
+
+- A few Tier 2 spells have not been implemented.
+
