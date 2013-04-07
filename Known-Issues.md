@@ -44,3 +44,6 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - A few Tier 2 spells have not been implemented.
 
+## Classes
+
+- The Anarchist is not implemented at the moment, even though it might seem like he is...
