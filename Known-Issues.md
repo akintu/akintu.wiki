@@ -16,9 +16,7 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 ## Combat
 
-- Traps have all kinds of issues regarding where you can and cannot place them.  That'll be getting fixed up in the next few days.
-
-- Monsters will often cast the same debuff spell on you repeatedly, even after you already have the debuff.  This is not intentional. (The blue ghosts do this all the time.)
+- Traps have all kinds of issues regarding where you can and cannot place them.  Traps also require you to press 5 or space after placing them to get you back into normal combat mode.
 
 - Monsters stupidly walk in a straight line to reach you but will not walk around obstacles.
 
@@ -30,7 +28,7 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 - Monsters cannot initiate combat with players. Probably not going to be fixed before release.
 
-- Any pane loaded previously will not having moving monsters on it after loading a saved world. **(FIXED)**
+- Monsters are often found in the middle of a lake or something.
 
 - Houses/Towns aren't really interactable (not a word).
 
