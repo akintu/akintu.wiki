@@ -2,7 +2,15 @@
 
 ## All
 
-CTRL-X or CTRL-Q --> Save and Quit
+CTRL-X or CTRL-Q --> Open Save Menu
+
+CTRL+SHIFT+X or CTRL+SHIFT+Q --> Force save-quit (may be removed from release version)
+
+## Most Menus
+
+A --> Accept
+
+ESCAPE --> Exit menu
 
 ## Overworld
 
