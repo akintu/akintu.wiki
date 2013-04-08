@@ -38,15 +38,6 @@ Sorcerers are the most elite and prestigious of Wizards.  They are the ones that
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 - MP Gained (primary): 10 MP (not including Piety bonuses)
 
-# Starting Equipment
-
-- Cloth robes, shoes, gloves
-- Staff (+2 Spellpower)
-- Sling
-- 5 basic mana potions
-- 1 antidote
-- [[basic hero gear]]
-
 # Abilities and Spells
 
 Sorcerers start the game with the spells: *Stone Guard*, *Chill*, and *Arcane Dart*.
