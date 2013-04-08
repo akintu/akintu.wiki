@@ -33,14 +33,6 @@ The first Spellswords existed to prove that you can be physically powerful witho
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 - MP Gained: 5 per level (not including Piety bonuses)
 
-# Starting Equipment
-
-- Plate Breastplate, boots, gauntlets
-- Greatsword
-- 1 basic healing potion
-- 1 basic mana potion
-- [[basic hero gear]]
-
 # Abilities and Spells
 
 The Spellsword starts with the spell **Weapon Enhance**.  He then learns one spell from any of those schools or the Enchantment school of magic each level.
