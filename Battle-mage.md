@@ -37,16 +37,6 @@ Children in some militaristic nations that demonstrate magical potential are tak
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 - MP Gained: 10 MP (not including Piety bonuses)
 
-# Starting Equipment
-
-- Scale Breastplate, boots, gauntlets
-- Longsword
-- Medium Shield
-- Sling
-- 1 basic healing potion
-- 2 basic mana potions
-- [[basic hero gear]]
-
 # Abilities/Spells
 
 ## Starting Spells
