@@ -34,16 +34,6 @@ Arcane Archers are wizards by profession and archers by necessity.  Many of the 
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
 - MP Gained: 10 MP (not including Piety bonuses)
 
-# Starting Equipment
-
-- Cloth Robes, shoes, gloves
-- Shortbow
-- Crossbow
-- Staff
-- 2 basic mana potions
-- 2 basic healing potions
-- [[basic hero gear]]
-
 # Abilities/Spells
 
 Arcane Archers start the game with the spells: *Arcane Dart*, *Singe*, and *Flicker of Life*.
