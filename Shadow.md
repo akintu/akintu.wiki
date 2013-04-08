@@ -34,15 +34,6 @@ Shadows are legends.  No one has ever seen one in action; no one has ever learne
 
 - HP Gained: Base 5 + 1 Thief Bonus = 6 HP (not including Constitution bonuses)
 
-# Starting Equipment
-
-- Leather breastplate, cloth boots, gloves
-- 2 Stilletos
-- 1 Sling (+4 Ranged Accuracy)
-- 2 basic healing potions
-- [[basic hero gear]]
-- 130 bonus [[gold]]
-
 # Abilities
 
 Shadows choose one ability every even level from the Thief skill set.  They also choose one passive ability from the same set every level.  Shadows cannot cast spells.
