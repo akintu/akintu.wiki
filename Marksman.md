@@ -33,15 +33,6 @@ Marksman are either beloved by the common people and hated by kings, or popular 
 
 - HP Gained: Base 5 + 2 Ranger Bonus = 7 HP (not including Constitution bonuses)
 
-# Starting Equipment
-
-- Leather Breastplate, boots, gauntlets
-- Longbow
-- Crossbow
-- 1 basic healing potion
-- 1 vaccine
-- [[basic hero gear]]
-
 # Abilities
 
 Marksmen gain an active ability from the Ranger skill set every even level.  They gain a passive skill from the Ranger set every level.  Marksmen gain no spells.
