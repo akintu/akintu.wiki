@@ -96,10 +96,11 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Zone of Silence** (Illusion)
   - Cost: 10 MP & 5 AP
-  - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Characters in the region have their sneak increased by 10.  Additionally, characters wishing to enter stealth in the area may do so with the AP cost reduced by 5.
+  - Effect: Tactical AoE; Cause a 3x3 area to cause a dampening of sound.  Player characters that begin their turn in this region have their sneak increased by 10 and their critical hit chance increased by 10%.
   - Range: 6 Tiles to center of 3x3 region.
-  - Duration: 3 Turns + 1 per 30 spellpower cap 6 turns
-  - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, you can re-enter stealth for a smaller AP cost if you are in the zone.  If you are not capable of stealth, this is purely a support spell for allied Thief primary classes, although it also benefits lesser invisibility if you have learned that spell or have such a potion.
+  - Duration: 4 Turns + 1 per 30 spellpower cap 7 turns
+  - Cooldown: 2 Turns
+  - *Why should I choose this spell?*  If you are capable of stealth, this spell can aid you in avoiding detection from powerful and perceptive monsters.  Additionally, this is spell will be a huge help to any class that relies on physical attacks as +10% critical hit bonus is a significant amount.
 
 - **Blurry** (Illusion)
   - Cost: 6 MP & 3 AP
