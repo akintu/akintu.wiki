@@ -30,13 +30,6 @@ The Dragoons were originally formed as a band of dragon hunters that reversed th
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
-# Starting Equipment
-- 1x Spear
-- 1x Plate Breastplate
-- 1x Plate Helm
-- 1x Plate Boots
-- 1x [[Basic Hero Gear]]
-
 ## Abilities
 Dragoons gets to select an active ability every even level, and an extra ability on the 20th level as a capstone.  Dragoons can use no magic.  Dragoons can select one passive skill every level (after 1) from either the Fighter or Ranger ability pool.
 
