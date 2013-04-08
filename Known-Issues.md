@@ -4,10 +4,6 @@ Here is a partial list of known issues.  Please check here for an issue before s
 
 **If something is listed as fixed, it means that the next beta release has the issue fixed, not what you are currently running.**
 
-## Starting
-
-- Starting gear is not given as recorded in the wiki.  The wiki is incorrect in this instance.
-
 ## Inventory
 
 - Sometimes, when attempting to destroy an item from your inventory, it will "jump" to the bottom of your inventory instead of being destroyed.  If you can figure out when/why it does this, let me know!
