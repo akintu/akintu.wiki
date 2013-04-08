@@ -31,14 +31,6 @@ The Weaponmaster is a very defensive class capable of taking a beating while dis
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
-# Starting Equipment
-
-- Plate Breastplate, boots, gauntlets
-- Longsword
-- Heavy Shield
-- 1 basic healing potion
-- [[basic hero gear]]
-
 # Abilities
 
 The Weaponmaster selects abilities from the Fighter and Thief sets every even level.  He selects a passive ability from the same sets every level.  The Weaponmaster does not gain any spells.
