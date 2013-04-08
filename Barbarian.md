@@ -33,14 +33,6 @@ Barbarians and Berserkers used to be two separate classifications, as they came 
 
 - HP Gained: Base 5 + 3 Fighter Bonus = 8 HP (not including Constitution bonuses)
 
-# Starting Equipment
-
-- Scale Breastplate, boots, gauntlets
-- Greatsword
-- 2 Hatchets
-- 2 basic healing potions
-- [[basic hero gear]]
-
 # Abilities
 
 Barbarians select one ability every even level from the Fighter skill set as well as a passive skill from the same set each level.  Barbarians learn no spells.
