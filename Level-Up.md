@@ -15,7 +15,7 @@ Other than defeating monsters, experience may be gained by picking locks success
 
 ## Levelup Restrictions
 
-Experience gained will never cause you to levelup more than once.  Any excess experience may be applied toward the next level, but it will be capped a 1 point of experience beneath the next level's requirement.  
+Experience gained will never cause you to levelup more than once.  Any excess experience may be applied toward the next level, but it will be capped at 1 point of experience beneath the next level's requirement.  
 
 # Normal Experience Chart
 
