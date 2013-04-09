@@ -46,7 +46,7 @@ Experience gained will never cause you to levelup more than once.  Any excess ex
 </tr>
 </table>
 
-Other values omitted until post-Beta.
+Other values omitted until after Release.
 
 # Levelup Details
 
