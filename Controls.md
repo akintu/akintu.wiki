@@ -26,7 +26,9 @@ C --> Display Character Sheet
 
 I --> Open inventory
 
-Y --> Levelup (Currently will also give +100 EXP if you don't have enough to levelup yet. Not a permanent feature.)
+Y --> Levelup (Currently will also give +30 EXP if you don't have enough to levelup yet. Not a permanent feature.)
+
+R --> Repsec character (if not ironman)
 
 F2 --> Open shop (A beta testing shop implementation, will not be a button in release?)
 
