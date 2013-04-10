@@ -44,7 +44,7 @@ Anarchists gain an optional ability every 2 levels, and selected passive every l
 ### Level 1 (Starting)
 
 - **Trap Chaos** (Passive)
-  - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).
+  - Effect: You can lay down traps on adjacent tiles instead of just your current location.  You may lay traps down on tiles currently containing a monster.  If you do so, the trap is immediately triggered and has a trap rating of +5 + (Cunning / 10).  Traps with multiple charges apply all charges at once.  (If the trap does not deal damage, the duration of the inflicted status is multiplied instead.)
 
 - **Hate Craft** (Passive)
   - Effect: Anarchist traps are particularly deadly.  +20% Overall Trap damage.
