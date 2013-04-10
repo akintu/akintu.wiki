@@ -33,7 +33,7 @@ Anarchists can lay down traps on adjacent monsters, causing an immediate trigger
 
 # Abilities
 
-Anarchists gain an optional ability every 2 levels, and selected passive every level -- both chosen from the Fighter and Ranger sets.  They can use no magic.
+Anarchists gain an optional ability every 2 levels, and selected passive every level -- both chosen from the Fighter and Ranger sets. Anarchists automatically earn all Ranger traps without having to select them as well.  They can use no magic.
 
 - Movement Cost: 5 AP
 - Melee Attack: 7 AP
