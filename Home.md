@@ -52,6 +52,8 @@ Welcome to the akintu wiki!
 
 ## Item Mechanics
 
+[[Alternate Weapon Set]]
+
 [[Armor Properties]]
 
 [[Burden]]
