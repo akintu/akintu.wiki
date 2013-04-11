@@ -8,7 +8,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Burst** (Mystic)
   - Cost: 16 MP & 11 AP
-  - Effect: AoE; Deal 10-12 + 5% per 5 spellpower arcane damage to a selected target and half of that to   every target within three tiles of it.  Knocks back all secondary targets 1 tile away from the center.  The center target does not need to be a hostile target; if a friendly target (or no target at all) is on the selected tile, only the secondary damage will be considered.  There is no "friendly-fire" in Akintu.
+  - Effect: AoE; Deal 10-12 + 5% per 5 spellpower arcane damage to a selected target and half of that to   every target within four tiles of it.  Knocks back all secondary targets 1 tile away from the center.  The center target does not need to be a hostile target; if a friendly target (or no target at all) is on the selected tile, only the secondary damage will be considered.  There is no "friendly-fire" in Akintu.
   - Range: 8
   - Cooldown: 1x per Turn
   - *Why should I choose this spell?* Burst is perfect for handling groups of foes in a tight cluster. While bursts damage to secondary targets is somewhat modest, it is still Arcane elemental which few things resist.
