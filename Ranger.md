@@ -54,7 +54,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Shrapnel** (Active -- Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-12 +7% per 5 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 16 + 1 per 5 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 5-14 +7% per 5 cunning piercing damage to any enemy that steps on it.  (Trap Rating: 16 + 1 per 5 cunning)
   - Flavor Text: *Its amazing how much broken glass you can find laying around.  Especially when you bring a bag of it wherever you go.*
   - Cooldown: 1x per turn
 
