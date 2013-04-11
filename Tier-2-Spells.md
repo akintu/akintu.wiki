@@ -90,10 +90,10 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Smoke Screen** (Illusion)
   - Cost: 18 MP & 6 AP
-  - Effect: Tactical; A 1x4 row of tiles will become covered in smoke, causing players and monsters that end their turns in those tiles to have a +10 to dodge chance but suffer a 10% reduction in fire resistance (or a 10% fire vulnerability if the target has no fire resistance.)
-  - Cooldown: 1 Turn
+  - Effect: Tactical; A circle of radius 4 will become covered in smoke, causing players and monsters that end their turns in those tiles to have a +10 to dodge chance but suffer a 35% reduction in fire resistance.
+  - Cooldown: 2 Turns
   - Range: 4 
-  - Duration: 2 + 1 Turn per 15 Spellpower cap 60
+  - Duration: 3 + 1 Turn per 15 Spellpower cap 60
   - *Why should I choose this spell?* Smoke Screen can buff an entire party if you maintain a 1x4 formation.  It can be used to help a retreating party member take respite from a monster or protect a couple of your ranged allies protect themselves from enemy missiles.  Beware that monsters ending their turns in the smoke will gain the same benefit.  This effect can be used to prepare monsters for fire attacks from your party as well.  Note that there is no magical resistance roll for the fire resistance reduction.
 
 - **Shrink** (Enchantment)
