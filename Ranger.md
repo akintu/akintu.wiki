@@ -96,7 +96,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Boulder-Pit** (Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will deal 3-8 +10% per 5 cunning bludgeoning damage to any enemy that steps on it. Has a 20% Chance to stun small and medium enemies.  (Trap Rating: 30 + 1 per 6 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will deal 4-11 +10% per 5 cunning bludgeoning damage to any enemy that steps on it. Has a 30% Chance to stun small and medium enemies.  (Trap Rating: 30 + 1 per 6 cunning)
   - Cooldown: 1x per turn
 
 ### Level 6
