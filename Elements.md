@@ -9,6 +9,7 @@ Elemental damage is less common than physical damage, but can still come from a 
 - Monsters
 - Enchantments on weapons
 - Spells
+- A few non-magical abilities
 - Applied poisons and oils
 
 # Element Types
