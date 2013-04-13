@@ -6,7 +6,7 @@ Increasing [[Cunning]] is the primary way to improve awareness, although some ma
 
 ### [[Trap]]s
 
-All traps in the game are hidden and will require Awareness, Intuition or magical spells to detect.
+All traps in the game are hidden and will require Awareness or Intuition to detect.
 
 ## Mechanics
 
