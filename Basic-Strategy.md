@@ -8,7 +8,7 @@ Monsters can hit hard, and frequently in melee.  It is easy to get overwhelmed. 
 
 ## Ranged Combat
 
-Different weapons have different ranges.  In single-player, ranged combat can be tough against melee enemies because they will only be in range for a short time before closing to melee.  Once in melee, using a ranged weapon will have a 20% chance to be "jammed" where you won't have a chance to attack but it will still deduct the AP.  It might be worth moving back a couple of tiles and then attacking at that point.  Spells cannot be jammed.  The trick in solo is thus to quickly eliminate your enemies before they reach melee range (weapon switching has not yet been implemented.)  Most classes with spells have enough mana (MP) to cast just about whatever they'd like in single player without running out of mana.  Remember, HP and MP are restored to 100% after combat.
+Different weapons have different ranges.  In single-player, ranged combat can be tough against melee enemies because they will only be in range for a short time before closing to melee.  Once in melee, using a ranged weapon will have a 20% chance to be "jammed" where you won't have a chance to attack but it will still deduct the AP.  It might be worth moving back a couple of tiles and then attacking at that point.  Spells cannot be jammed.  The trick in solo is thus to quickly eliminate your enemies before they reach melee range and then consider if it is worth 7 AP to swap to an alternate weapon set that hopefully includes a melee weapon (or two.)  Most classes with spells have enough mana (MP) to cast just about whatever they'd like in single player without running out of mana.  Remember, HP and MP are restored to 100% after combat.
 
 # Individual Strategies
 
