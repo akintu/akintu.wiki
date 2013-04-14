@@ -34,7 +34,7 @@ Permastealth.  Deal with foes that can detect you quickly and take your time dea
 
 ## Nightblade
 
-(This class is underpowered at the time of this writing.)  Use haunt on the toughest foe in your battle.  If you are against multiple foes, wait until you are surrounded to use Shroud; not only will it harm all nearby foes, but the defensive (avoidance) bonus will help you survive.  That said, try not to end your turn adjacent to monsters if you aren't in stealth.  Try to find all the gear you can that maximizes Shadow bonus damage.
+Use haunt on the toughest foe in your battle.  If you are against multiple foes, wait until you are surrounded to use Shroud; not only will it harm all nearby foes, but the defensive (avoidance) bonus will help you survive.  That said, try not to end your turn adjacent to monsters if you aren't in stealth.  Try to find all the gear you can that maximizes Shadow bonus damage.  Use your unique abilities often.  Your ability to steal health from foes makes learning a healing spell probably unnecessary.  Shroud not only harms all nearby foes but also gives you a defensive edge.  If you find yourself surrounded, Shroud followed by stealth can come in handy.
 
 ## Battle Mage
 
