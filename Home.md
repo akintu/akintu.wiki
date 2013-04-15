@@ -6,8 +6,6 @@ Welcome to the akintu wiki!
 
 [[Known Issues]]
 
-[[Coming Soon]]
-
 # Game Mechanics
 
 ## General Mechanics
