@@ -77,9 +77,9 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Flavor Text: *It's so sticky I'm gonna die!*
 
 - **Balm**
-  - Cost: 6 AP
-  - Effect: Self-Healing; Fashion a healing balm out of nearby components and immediately use it on yourself.  Recover 5% of maximum HP.
-  - Cooldown: 1 Turn
+  - Cost: 5 AP
+  - Effect: Self-Healing; Fashion a healing balm out of nearby components and immediately use it on yourself.  Recover 18% of maximum HP (+1% of max HP per 10 Cunning).
+  - Cooldown: 2 Turn
   - Flavor Text: *The ranger is a firm believer in the ten second rule.*
 
 - **Rapid Reload**
