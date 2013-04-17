@@ -44,6 +44,9 @@ Hit points are determined purely by your primary class.
 
 ## Starting Abilities
 
+- **Polearm Basics** (Passive) (No-icon)
+  - Effect: Fighter-Primary classes suffer no accuracy penalties when using polearms.
+
 - **Mighty Blow** (Active)
   - Cost: 8 AP
   - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.60, +3 Might
