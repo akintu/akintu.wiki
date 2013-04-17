@@ -91,7 +91,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Ranger's Aim**
   - Cost: 2 AP
-  - Effect: Self-Buff; +5 Accuracy and +1% critical hit chance for the remainder of this turn.
+  - Effect: Self-Buff; +5 Accuracy and +2% critical hit chance for the remainder of this turn.
   - Cooldown: 1x/turn
 
 - **Trap: Boulder-Pit** (Ranger Primary Only)
