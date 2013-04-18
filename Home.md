@@ -4,8 +4,6 @@ Welcome to the akintu wiki!
 
 [[Getting Started]]
 
-[[Known Issues]]
-
 # Game Mechanics
 
 ## General Mechanics
