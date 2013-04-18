@@ -133,10 +133,10 @@ Hit points are determined purely by your primary class.
 
 - **Tank**
   - If wearing heavy armor, gain bonus damage resistance.
-  - Rank I: +1% DR
-  - Rank II: +2% DR
-  - Rank III: +4% DR
-  - Rank IV: +7% DR
+  - Rank I: +2% DR
+  - Rank II: +4% DR
+  - Rank III: +6% DR
+  - Rank IV: +9% DR
 
 - **Fencer**
   - If NOT wearing heavy armor, Gain bonus Melee Attack Accuracy
@@ -175,7 +175,7 @@ Hit points are determined purely by your primary class.
 
 - **Hammer and Anvil**
   - Deal additional overall damage with melee attacks against an enemy with its back against a wall (or similar immovable surface.)
-  - Rank I: +5% Overall damage
-  - Rank II: +10% Overall damage
-  - Rank III: +15% Overall damage
-  - Rank IV: +20% Overall damage
+  - Rank I: +8% Overall damage
+  - Rank II: +15% Overall damage
+  - Rank III: +23% Overall damage
+  - Rank IV: +30% Overall damage
