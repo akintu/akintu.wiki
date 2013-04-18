@@ -4,8 +4,6 @@
 
 CTRL-X or CTRL-Q --> Open Save Menu
 
-CTRL+SHIFT+X or CTRL+SHIFT+Q --> Force save-quit (may be removed from release version)
-
 ## Most Menus
 
 A --> Accept
@@ -26,15 +24,13 @@ C --> Display Character Sheet
 
 I --> Open inventory
 
-Y --> Levelup (Currently will also give +30 EXP if you don't have enough to levelup yet. Not a permanent feature.)
+Y --> Levelup (Respec only)
 
 R --> Repsec character (if not ironman)
 
-F2 --> Open shop (A beta testing shop implementation, will not be a button in release?)
-
 ## Combat
 
-SPACE --> Open ability selection, Select ability, Cancel trap placement.
+SPACE --> Open ability selection, Select ability.
 
 B --> Open Spellbook
 
@@ -46,23 +42,19 @@ A --> Attack target\Activate Ability or Spell, Select ability\spell\item, Use it
 
 N --> End turn
 
-S --> Select self as target (ignores selection mode)
+S --> Select self as target
 
 I --> Open consumable selection screen (a subset of your inventory.)
 
-O --> Swap weapon sets (if alternate weapons are equipped and you have at least 7 AP)
+O --> Swap weapon sets (if alternate weapons are equipped and you have at least 5 AP)
 
 PERIOD --> Display weaknesses and strengths of target
 
-NUMPAD Digits --> Direction to place a trap (once selected) other than 5 which cancels.
-
 ## Shop
-
-F2 --> Enter shop
 
 A --> Buy/Sell (depending on whether you are selecting your gear or shop gear.)
 
-SPACE --> Exit shop
+SPACE/ESCAPE --> Exit shop
 
 ## Inventory
 
