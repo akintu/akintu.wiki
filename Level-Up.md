@@ -46,8 +46,6 @@ Experience gained will never cause you to levelup more than once.  Any excess ex
 </tr>
 </table>
 
-Other values omitted until after Release.
-
 # Levelup Details
 
 Upon leveling up, several windows become available for your selection of skills/traits/spells or at least for your review of automatically given ones.  Additionally the final screen of this process is a summary page where the stats you gain are displayed.
