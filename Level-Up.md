@@ -88,6 +88,8 @@ As you levelup, you will lose access to spells you didn't select from earlier ti
 
 Spells in each tier are meant to be more powerful than earlier tier spells.  However, lower tier spells are designed to always have a use, even at higher levels.
 
+-- Image K --
+
 ## Martial Styles
 
 If you are a [[Ninja]] you will select a martial style to upgrade on each levelup.  Only Ninjas will have this phase of the levelup process.
