@@ -1,5 +1,9 @@
 # Overview
 
+## Example Character sheet with attributes:
+
+-- Image B --
+
 # List of Attributes
 
 ## Primary Statistics:
