@@ -83,6 +83,8 @@ We have a primary class and a secondary class.  The combination is given a disti
 
 Core abilities are unique to each *Primary Class*.  They are automatically learned at level 1.
 
+-- Image G --
+
 ### Skills
 
 Optional abilities belong to both the *Primary* and *Secondary* classes you chose.  You select from a pool of these.  Depending on whether you can cast magic, and if you are furthermore a Wizard primary you will gain these at a different rate.
@@ -93,9 +95,13 @@ Magic secondary classes select a Skill every third level.
 
 Wizard primaries select a Skill every fourth level.
 
+-- Image H --
+
 ### Unique Abilities
 
 Unique Abilities are active abilities granted automatically based on your combination class (and level.)
+
+-- Image I --
 
 ### Passive-Unique Abilities
 
@@ -105,6 +111,7 @@ These are automatic (not selected in battle) abilities that you earn based on yo
 
 Traits are "passive abilities" selected from your primary and secondary pools during each levelup.  You can have up to five traits and each trait may be upgraded up to rank IV.  Once you have selected five different traits, you may only upgrade the ones you chose (cannot select a new trait.)
 
+-- Image J --
 
 ## Effect of secondary classes on attributes
 
