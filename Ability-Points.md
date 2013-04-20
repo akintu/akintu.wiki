@@ -6,4 +6,4 @@ AP can be increased by up to 5 points to a total of 25AP each turn.  This is pri
 
 Some debuffs may reduce your maximum AP for a turn.
 
-Armor beyond your [[Armor Tolerance]] will reduce your maximum AP.
+Armor beyond your [[Armor Tolerance]] or carrying too much weight will reduce your maximum AP.
