@@ -40,6 +40,18 @@ Early levels as a Dragoon are pretty easy.  Jump attack into a crowd of enemies 
 
 Always have one (or more) enchantments on your weapon.  If you are in mulitplayer, enchant your allies as well.  Your spellpower is low, so don't bother with offensive spells.  Focus instead on enchantment spells and defensive spells such as Stone Guard.  As with all Fighter classes, Dash + Brace is your friend.
 
+## Anarchist
+
+Focus on laying traps down on enemies.  Your traps are very powerful, and they are tough to avoid when you lay them down directly on enemies.  Your AP costs for basic attacks are high so be sure to select alternate ways to use physical attacks for your abilities.  
+
+## Marksman
+
+You are very weak in melee.  You can't escape quickly and you don't have a lot of defenses.  Lay down traps every turn while slowly retreating while the enemies are out of range.  Once they are in range attack with ranged attacks and ignore traps.  On leveling up, melee archery is a good trait to select to allow you to be consistent with your damage even if an enemy closes in.
+
+## Druid
+
+You start with a bunch of poisons.  They will help you deal enough damage to get through some of the tougher early fights.  Use your bleeding attack on foes with lots of HP as soon as they enter range.  If an enemy has high poison tolerance or poison resistance, be sure to focus on killing them with physical attacks instead of your usual poison traps and abilities.  Don't let rats walk over your traps because they will likely avoid them and waste their charge(s).  
+
 ## Assassin
 
 Stealth whenever possible to line up hidden shots, cautious shots, and ranged backstabs.  Pick off rats quickly with hidden shots as they can often detect you.  Some battles are better won by continuous use of hidden/cautious shots rather than breaking stealth via ranged backstabs.  Once you gain visible attack, don't forget to use it; its bonus accuracy shouldn't be wasted.
