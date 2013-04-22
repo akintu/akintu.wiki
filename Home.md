@@ -48,7 +48,7 @@ Welcome to the akintu wiki!
 
 ## Item Mechanics
 
-[[Accuracy Penalty]]
+[[Accuracy Penalties]]
 
 [[Alternate Weapon Set]]
 
