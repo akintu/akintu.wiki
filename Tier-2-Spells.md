@@ -57,7 +57,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Torrent** (Primal)
   - Cost: 25 MP & 14 AP
-  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first monster it encounters while travelling toward its destination. The enemy hit will receive 10-35 +7% per 5 spellpower cold damage and will be knocked back up to 5 tiles. Cannot knockback huge enemies.
+  - Effect: Damage; A torrent of supercooled liquid jets out from the caster's hands and blasts away the first monster it encounters while travelling toward its destination. The enemy hit will receive 10-28 +7% per 5 spellpower cold damage and will be knocked back up to 5 tiles. Cannot knockback huge enemies.
   - Range: 16
   - Cooldown: 1 Turn
   - Partial: No knockback
