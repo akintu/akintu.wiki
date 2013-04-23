@@ -24,10 +24,6 @@ The next (small) update is planned for roughly the 5th of May.
 - Carrying capacity magical property will increase carrying capacity by an additional 2 lbs per stack.
 - The AP-bonus magical property will be considered slightly more powerful, and will be more difficult to find on lower-level items.
 
-### Monsters
-- Wolf base HP will be raised slightly (possible change).
-- Both Dragonlings will have their total AP raised and their movement speed lowered to accommodate.  (This will result in more attacks per turn if in range.) Their base HP will also be raised slightly.
-
 ### Other
 - Performance improvement for high-level monster-dense regions. (Hopefully)
 
