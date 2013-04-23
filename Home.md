@@ -6,6 +6,8 @@ Welcome to the akintu wiki!
 
 [[Acknowledgments]]
 
+[[Looking Forward]]
+
 # Game Mechanics
 
 ## General Mechanics
