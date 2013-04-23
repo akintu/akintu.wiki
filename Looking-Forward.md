@@ -25,7 +25,6 @@ The next (small) update is planned for roughly the 5th of May.
 - The AP-bonus magical property will be considered slightly more powerful, and will be more difficult to find on lower-level items.
 
 ### Monsters
-- Hired Goons will be considered weaker and more will be in monster groups at a time.  They may also gain +1 movement tile per turn.
 - Wolf base HP will be raised slightly (possible change).
 - Both Dragonlings will have their total AP raised and their movement speed lowered to accommodate.  (This will result in more attacks per turn if in range.) Their base HP will also be raised slightly.
 
