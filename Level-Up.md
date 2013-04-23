@@ -86,7 +86,7 @@ As you levelup, you will lose access to spells you didn't select from earlier ti
 
 Spells in each tier are meant to be more powerful than earlier tier spells.  However, lower tier spells are designed to always have a use, even at higher levels.
 
--- Image K --
+![Archer Spell Selection Level Up 4-5](http://files.basepi.net/hosted/images/K_ArcherSpells4-5.png)
 
 ## Martial Styles
 
