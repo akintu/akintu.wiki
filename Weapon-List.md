@@ -1,8 +1,8 @@
 # Overview
 
-## Note:
+## Note
 
-The statistics on this page are not likely to be up to date until release.  In general, they behave as listed but with variance of +/- 30% damage.  Most weapons have had their damage increased by about 20% from the listing here.  The weapon ranges for ranged weapons are not accurate either (they have more range in-game.)
+This page is full of weapon stats to be viewed as approximations.  For the exact numbers of weapon properties, check the Weapon_Data.txt file included in the data folder of your Akintu installation.
 
 # Explanation of Weapon Stats
 
@@ -36,7 +36,7 @@ The %chance of a non-magical shuriken to hit the next enemy in a line behind the
 - **Damage Gradient**:
 The amount of increase per grouping of points applied toward base damage for this weapon.  The number inside the parenthesis indicates the IP required to achieve that difference.
 - **[[Bonus Tendency]]**:
-The probability weights toward a specific subset of item attributes
+The probability weights toward a specific subset of item attributes; not currently implemented.
 - **Bonus Modifier**:
 A flat bonus to IP given whenever a magical version of the weapon is found
 - **[[Gold]] Value**:
