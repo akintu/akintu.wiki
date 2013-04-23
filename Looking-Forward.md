@@ -21,8 +21,6 @@ The next (small) update is planned for roughly the 5th of May.
 
 ### Items
 - Shortbows, Shuriken, and Crossbows will gain +1 range.
-- Carrying capacity magical property will increase carrying capacity by an additional 2 lbs per stack.
-- The AP-bonus magical property will be considered slightly more powerful, and will be more difficult to find on lower-level items.
 
 ### Other
 - Performance improvement for high-level monster-dense regions. (Hopefully)
