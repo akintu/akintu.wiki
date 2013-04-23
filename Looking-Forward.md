@@ -29,6 +29,9 @@ The next (small) update is planned for roughly the 5th of May.
 - Wolf base HP will be raised slightly (possible change).
 - Both Dragonlings will have their total AP raised and their movement speed lowered to accommodate.  (This will result in more attacks per turn if in range.) Their base HP will also be raised slightly.
 
+### Other
+- Performance improvement for high-level monster-dense regions. (Hopefully)
+
 # Coming Later
 
 End of Summer 2013?
