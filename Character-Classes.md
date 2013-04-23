@@ -83,7 +83,7 @@ We have a primary class and a secondary class.  The combination is given a disti
 
 Core abilities are unique to each *Primary Class*.  They are automatically learned at level 1.
 
--- Image G --
+![Level 1 Shadow Abilities](http://files.basepi.net/hosted/images/G_ShadowAbilitiesLVL1.png)
 
 ### Skills
 
@@ -95,13 +95,13 @@ Magic secondary classes select a Skill every third level.
 
 Wizard primaries select a Skill every fourth level.
 
--- Image H --
+![Level 3 Trickster Leveled Up](http://files.basepi.net/hosted/images/H_TricksterAbilityPage3-4.png)
 
 ### Unique Abilities
 
 Unique Abilities are active abilities granted automatically based on your combination class (and level.)
 
--- Image I --
+![Level 1 Shadow Leveled Up](http://files.basepi.net/hosted/images/I_ShadowUniqueSkills1-2.png)
 
 ### Passive-Unique Abilities
 
@@ -111,7 +111,7 @@ These are automatic (not selected in battle) abilities that you earn based on yo
 
 Traits are "passive abilities" selected from your primary and secondary pools during each levelup.  You can have up to five traits and each trait may be upgraded up to rank IV.  Once you have selected five different traits, you may only upgrade the ones you chose (cannot select a new trait.)
 
--- Image J --
+![Level 1 Dragoon Leveled Up](http://files.basepi.net/hosted/images/J_DragoonTraits1-2.png)
 
 ## Effect of secondary classes on attributes
 
