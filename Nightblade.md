@@ -68,7 +68,7 @@ Nightblades learn one optional active ability every 3rd level, as well as their 
   - Effect: +4 Melee accuracy, +6% critical chance when using only one one-handed weapon and no shield.
 
 - Hex: (Active)
-  - Effect: Debuff; Lower slashing resist by 25%, DR by 10%, and Shadow resist by 25%.  Considered a magical attack for purposes of hitting the target.  (Partial resist is considered a success.)
+  - Effect: Debuff; Lower slashing resist by 25%, DR by 10%, and Shadow resist by 25%.  Considered a magical attack for purposes of hitting the target.  (Partial resist is considered a success.) Does not break stealth.
   - AP: 7
   - Duration: 3 Turns
   - Cooldown: 1 Turn
