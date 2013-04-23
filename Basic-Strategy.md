@@ -18,11 +18,11 @@ Different weapons have different ranges.
 
 ### Example range of a Sling ###
 
-![Sling Overlay](http://files.basepi.net/hosted/images/E_SlingOverlay.png)
+![E: Sling Overlay](https://f.cloud.github.com/assets/1383245/415088/62afdddc-ac2a-11e2-9785-22361dd47884.png)
 
 ### Example range of a Longbow ###
 
-![Longbow Overlay](http://files.basepi.net/hosted/images/F_CrossbowOverlay.png)
+![F: Longbow Overlay](https://f.cloud.github.com/assets/1383245/415089/62c72050-ac2a-11e2-8187-b1f2a6bfe6e2.png)
 
 In single-player, ranged combat can be tough against melee enemies because they will only be in range for a short time before closing to melee.  Once in melee, using a ranged weapon will have a 20% chance to be "jammed" where you won't have a chance to attack but it will still deduct the AP.  It might be worth moving back a couple of tiles and then attacking at that point.  Spells cannot be jammed.  The trick in solo is thus to quickly eliminate your enemies before they reach melee range and then consider if it is worth 5 AP to swap to an alternate weapon set that hopefully includes a melee weapon (or two.)  Most classes with spells have enough mana (MP) to cast just about whatever they'd like in single player without running out of mana.  Remember, HP and MP are restored to 100% after combat.
 
