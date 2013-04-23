@@ -2,7 +2,7 @@
 
 ## Example Character sheet with attributes:
 
--- Image B --
+![Alt Shadow Class Character Sheet](http://files.basepi.net/hosted/images/B_CharacterSheet.png)
 
 # List of Attributes
 
