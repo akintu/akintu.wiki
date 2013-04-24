@@ -42,3 +42,6 @@ End of Summer 2013?
 - At least one monster in existing level brackets will be added.
 - At least three monsters in the level 6-10 bracket will be added.
 
+### Items
+- Shuriken will correctly pierce through targets 1/3 of the time (up to three piercings.)
+
