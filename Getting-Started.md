@@ -16,6 +16,8 @@ Welcome to the Akintu Wiki!  While a deep understanding of game rules is not req
 
 [[Level up]] (Especially the second half: "Levelup Details" and onward)
 
+The in-game help menu can be accessed by pressing F1 in Akintu or may be accessed via the main menu.  It contains an overview of many topics contained in the wiki in more depth.
+
 ## How to Play -- Overworld
 
 Akintu is a game of exploration, combat, and treasure.  When you begin
