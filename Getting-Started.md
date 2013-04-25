@@ -23,6 +23,8 @@ Akintu, your character will be placed in the starting town.  Towns are safe
 areas that monsters cannot enter and you can safely make purchases in shops
 and not have to worry about entering combat.
 
+![Town pane at (0, 0) using seed 'asdf'](https://f.cloud.github.com/assets/1383245/422880/918f17e2-ad3a-11e2-8e6b-d62a62377114.png)
+
 When you leave your home town by walking off of the edge of the screen, you
 will notice monsters and bandits walking around the screen.  These monsters
 indicate entire groups of monsters -- only the leader of these groups are
@@ -95,4 +97,3 @@ defeating the monsters.
 *Note: If your turn will not expire because you don't have enough AP to 
 perform any actions (or only have enough for an action or move you don't 
 wish to perform), the END TURN button will help combat progress.
-
