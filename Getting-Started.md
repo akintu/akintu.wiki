@@ -60,7 +60,7 @@ succeed in Akintu.
 
 When you get close enough to monster groups on the overworld, the game will
 zoom in on that section of the Overworld and will enter combat.  In combat
-your AP (Ability Points) will determine how many actions you can take
+your AP ([[Ability Points]]) will determine how many actions you can take
 before your turn will end.  (If you have a turn timer active, the green bar
 on the right edge of the screen will end your turn early if it expires.)
 
@@ -74,7 +74,7 @@ tile for free.  You can split up your move actions with abilities, and may
 choose to end your turn rather than finishing any move action.
 
 To use a spell or ability, you will need to open your spellbook, or ability
-list.  (See the Controls page for help.)  This will bring up your spells
+list.  (See the [[Controls]] page for help.)  This will bring up your spells
 or abilities that you have learned.  Each ability/spell has its own AP cost
 as well as a range indicating from how far away you can use it.
 Additionally, many spells and abilities have a "Cooldown" indicating that 
