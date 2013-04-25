@@ -22,6 +22,10 @@ The next (small) update is planned for roughly the 5th of May.
 ### Items
 - Shortbows, Shuriken, and Crossbows will gain +1 range.
 
+### Bugs
+- Bug(s) related to equipping off-hand weapons over two-handed weapons will be addressed.
+- Duplicate item equip-destruction bug will be addressed.
+
 ### Other
 - Performance improvement for high-level monster-dense regions. (Hopefully)
 
