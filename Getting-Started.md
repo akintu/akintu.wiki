@@ -20,14 +20,14 @@ Welcome to the Akintu Wiki!  While a deep understanding of game rules is not req
 
 Akintu is a game of exploration, combat, and treasure.  When you begin
 Akintu, your character will be placed in the starting town.  Towns are safe
-areas that monsters cannot enter and you can safely make purchases in shops
+areas that monsters cannot enter and where you can safely make purchases in shops
 and not have to worry about entering combat.
 
 ![Town pane at (0, 0) using seed 'asdf'](https://f.cloud.github.com/assets/1383245/422880/918f17e2-ad3a-11e2-8e6b-d62a62377114.png)
 
 When you leave your home town by walking off of the edge of the screen, you
 will notice monsters and bandits walking around the screen.  These monsters
-indicate entire groups of monsters -- only the leader of these groups are
+indicate entire groups of monsters -- only the leaders of these groups are
 displayed.  If you get close to these monster groups, you will enter combat
 with them.
 
@@ -80,7 +80,7 @@ abilities target allies, some only target yourself, and many target
 enemies.  Each of these abilities will allow you to cycle through valid
 targets that are in range.  There are some abilities that target locations
 in the combat arena.  These abilities can be placed anywhere in range, but
-they might not have a useful effect unelss there is a valid target in their
+they might not have a useful effect unless there is a valid target in their
 area of effect.  (Refer to the individual ability's description for more
 details.)
 
