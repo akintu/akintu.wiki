@@ -1,6 +1,12 @@
 # Overview
 
-Every character has 20AP to spend on each turn.  When AP is exhausted for all players, or if they use an ability that ends their turn, or if they manually end their turn, or if the time limit is reached, the turn is over.
+Every character has 20AP to spend on each turn.  There are multiple ways to end your turn, for example: 
+* When your AP is exhausted
+* When you use an ability that ends your turn
+* If you manually end you turn by pressing 'n'
+* When the time limit is reached (if playing with the timer)
+
+NOTE: During multiplayer, in order for monsters to begin their turn ALL players' turns must end
 
 ![Combat with the Shadow Class using a sling](https://f.cloud.github.com/assets/1383245/416288/b54724be-ac49-11e2-93a3-365fd630fc7f.png)
 
