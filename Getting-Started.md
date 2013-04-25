@@ -44,6 +44,8 @@ powerful enough to venture further.  (You can tell the level of the monster
 groups by the text next to their leader's icon in the bottom right of the
 screen.)
 
+![Treasure chests guarded by monsters using default Seed.](https://f.cloud.github.com/assets/1383245/423182/a2fcd2bc-ad49-11e2-8026-79ba635b67b1.png)
+
 By fighting and defeating monsters in combat, you will gain experience.  
 When enough experience is gained, you will progress to a new character
 level.  This is referred to as "leveling up."  Each level grants new powers
