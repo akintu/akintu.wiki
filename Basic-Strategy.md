@@ -30,7 +30,7 @@ In single-player, ranged combat can be tough against melee enemies because they 
 
 ## Barbarian
 
-Scout around for heavy armor before entering too much combat.  You need the DR (Damage Reduction) to last in combat.  Watch your HP level closely, once it reaches 75%, take advantage of your Berserker Rage which will enhance your offensive abilities.  Like all Fighter classes, take advantage of dash + brace to end your turn away from monsters and with extra DR (This combination will require 5 AP.)
+Scout around for heavy armor before entering too much combat.  You need the DR (Damage Reduction) to last in combat.  Watch your HP level closely, once it reaches 75%, take advantage of your Berserker Rage which will enhance your offensive abilities.  Like all Fighter classes, take advantage of dash + brace to end your turn away from monsters and with extra DR (This combination will require 4 AP.)
 
 ## Dragoon
 
