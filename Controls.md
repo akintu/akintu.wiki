@@ -12,7 +12,7 @@ ESCAPE --> Exit menu
 
 ## Overworld
 
-UP, DOWN, LEFT, RIGHT --> Movment (Also: numpad) Hold down buttons to run
+UP, DOWN, LEFT, RIGHT --> Movement (Also: numpad) Hold down buttons to run
 
 SHIFT + DIRECTION --> Run in a given direction (alternate method)
 
