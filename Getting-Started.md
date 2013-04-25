@@ -64,6 +64,8 @@ your AP (Ability Points) will determine how many actions you can take
 before your turn will end.  (If you have a turn timer active, the green bar
 on the right edge of the screen will end your turn early if it expires.)
 
+![Combat zooms in on the existing pane's features](https://f.cloud.github.com/assets/1383245/423191/9a39380e-ad4a-11e2-9c10-7331b4b80dfe.png)
+
 AP is consumed by moving, using abilities, or hitting the END TURN button*.
 When you press a button to move, you begin a "Move Action".  By default you
 can move two tiles per move action.  This means that you pay your movement
