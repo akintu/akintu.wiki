@@ -18,7 +18,7 @@ The first Spellswords existed to prove that you can be physically powerful witho
 - Constitution: 16
 
 - Starting HP: Base 50 + 4 * 6 Constitution + 35 Fighter Bonus = 109 HP
-- Starting MP: Base 30 + 4 * 0 Piety = 30 MP
+- Starting MP: Base 30 + 3 * 0 Piety = 30 MP
 - Armor Tolerance: Heavy
 
 ## Levelup Stats
