@@ -97,7 +97,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Shrink** (Enchantment)
   - Cost: 10 MP & 9 AP
-  - Effect: Debuff; Lowers target attack power by 12% and DR by 12%; also affects all enemies adjacent to the target enemy. Small creatures are immune.
+  - Effect: Debuff; Lowers target attack power by 18% and DR by 18%; also affects all enemies adjacent to the target enemy. Small creatures are immune.
   - Cooldown: 1 Turn
   - Range: 4
   - Partial: No effect
