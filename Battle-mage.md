@@ -22,7 +22,7 @@ Children in some militaristic nations that demonstrate magical potential are tak
 - Constitution: 10
 
 - Starting HP: Base 50 - 4 * 0 Constitution + 0 Wizard Bonus = 50 HP
-- Starting MP: Base 50 + 4 * 4 Piety = 66 MP
+- Starting MP: Base 40 + 3 * 4 Piety = 52 MP
 - Armor Tolerance: Medium
 
 ## Levelup Stats
@@ -35,7 +35,7 @@ Children in some militaristic nations that demonstrate magical potential are tak
 - Constitution: +5/4
 
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
-- MP Gained: 10 MP (not including Piety bonuses)
+- MP Gained: 8 MP (not including Piety bonuses)
 
 # Abilities/Spells
 
