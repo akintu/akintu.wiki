@@ -20,7 +20,7 @@ A long-lived Trickster is a thing of legend.  By their nature, Tricksters love t
 - Constitution: 7
 
 - Starting HP: Base 50 - 4 * 3 Constitution + 0 Wizard Bonus = 38 HP
-- Starting MP(Primary): Base 50 + 4 * 4 Piety = 66 MP
+- Starting MP(Primary): Base 40 + 3 * 4 Piety = 52 MP
 - Armor Tolerance: None
 
 ## Level up Stats
@@ -33,7 +33,7 @@ A long-lived Trickster is a thing of legend.  By their nature, Tricksters love t
 - Constitution: +2/3
 
 - HP Gained: Base 5 + 0 Wizard Bonus = 5 HP (not including Constitution bonuses)
-- MP Gained: 10 MP (not including Piety bonuses)
+- MP Gained: 8 MP (not including Piety bonuses)
 
 # Abilities and Spells
 
