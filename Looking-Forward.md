@@ -13,8 +13,10 @@ The next (small) update is planned for roughly the 5th of May.
 - All spellcasting classes will have 1 fewer MP per point of Piety above 10.
 - Mana Siphon traps will drain 50% of max MP instead of 100% and are easier to evade (but they're still extremely difficult...)
 
-### Spellsword
+### Spells
 - Shrink will reduce Attack power and DR by 18% (up from 12%).
+- Torrent's damage has been reduced slightly, and now has an extra turn of cooldown.
+- Lightning Bolt's damage has been reduced slightly.
 
 ### Magic Resist
 - It will now only require a roll of 2.5x magic resist to spellpower to completely ignore a spell (down from 3x.)
