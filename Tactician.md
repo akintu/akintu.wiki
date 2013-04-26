@@ -22,7 +22,7 @@ Tacticians are rare practitioners of combat strategy.  While most Tacticians are
 - Constitution: 10
 
 - Starting HP: Base 50 - 4 * 0 Constitution + 25 Ranger Bonus = 75 HP
-- Starting MP: Base 30 + 4 * 0 Piety = 30 MP
+- Starting MP: Base 30 + 3 * 0 Piety = 30 MP
 - Armor Tolerance: Medium
 
 ## Levelup Stats
