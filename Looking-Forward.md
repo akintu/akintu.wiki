@@ -28,6 +28,8 @@ The next (small) update is planned for roughly the 5th of May.
 ### Bugs
 - Bug(s) related to equipping off-hand weapons over two-handed weapons will be addressed.
 - Duplicate item equip-destruction bug will be addressed.
+- Status effect fields will be correctly removed from the server upon their expiration.
+- Traps should be removed from the game client's screens when triggered (always).
 
 ### Other
 - Performance improvement for high-level monster-dense regions. (Hopefully -- Probably not.)
