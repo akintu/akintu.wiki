@@ -1,6 +1,6 @@
 Upon casting an offensive spell, your spellpower is compared against the target's magic resistance. A roll from 75% to 100% of your spellpower is compared against a roll of 75% to 100% of their magic resistance. The results are handled accordingly:
 
-- Magic Resist is 3x or greater than Spellpower.
+- Magic Resist is 2.5x or greater than Spellpower.
   - Spell fails completely.
 
 - Magic Resist is greater than Spellpower
