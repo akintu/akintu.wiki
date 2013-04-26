@@ -9,12 +9,12 @@ The next (small) update is planned for roughly the 5th of May.
 ## Balance Update
 
 ### Casters
-- Wizard-primary classes will start with slightly less MP.
+- Wizard-primary classes will start with 10 less MP.
 - All spellcasting classes will have 1 fewer MP per point of Piety above 10.
-- Mana Siphon traps will drain 50% of max MP instead of 100%.
+- Mana Siphon traps will drain 50% of max MP instead of 100% and are easier to evade (but they're still extremely difficult...)
 
 ### Spellsword
-- Shrink will reduce Attack power and DR by 15~18% (up from 12%).
+- Shrink will reduce Attack power and DR by 18% (up from 12%).
 
 ### Magic Resist
 - It will now only require a roll of 2.5x magic resist to spellpower to completely ignore a spell (down from 3x.)
@@ -27,7 +27,7 @@ The next (small) update is planned for roughly the 5th of May.
 - Duplicate item equip-destruction bug will be addressed.
 
 ### Other
-- Performance improvement for high-level monster-dense regions. (Hopefully)
+- Performance improvement for high-level monster-dense regions. (Hopefully -- Probably not.)
 
 # Coming Later
 
