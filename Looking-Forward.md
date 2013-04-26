@@ -17,6 +17,7 @@ The next (small) update is planned for roughly the 5th of May.
 - Shrink will reduce Attack power and DR by 18% (up from 12%).
 - Torrent's damage has been reduced slightly, and now has an extra turn of cooldown.
 - Lightning Bolt's damage has been reduced slightly.
+- Frost Weapon's chill effect now lowers dodge by 6 (up from 4.)
 
 ### Magic Resist
 - It will now only require a roll of 2.5x magic resist to spellpower to completely ignore a spell (down from 3x.)
