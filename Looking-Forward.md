@@ -20,7 +20,7 @@ The next (small) update is planned for roughly the 5th of May.
 - It will now only require a roll of 2.5x magic resist to spellpower to completely ignore a spell (down from 3x.)
 
 ### Items
-- Shortbows, Shuriken, and Crossbows will gain +1 range.
+- Shortbows, Shuriken, Slings and Crossbows will gain +1 range.
 
 ### Bugs
 - Bug(s) related to equipping off-hand weapons over two-handed weapons will be addressed.
