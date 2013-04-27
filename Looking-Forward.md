@@ -38,6 +38,7 @@ The next (small) update is planned for roughly the 5th of May.
 
 ### Other
 - Performance improvement for high-level monster-dense regions. (Hopefully -- Probably not.)
+- Might and Force fixes have resulted in massively increased damage output for physical attacks.  All monsters have had their HP raised to varying degrees to compensate.
 
 # Coming Later
 
