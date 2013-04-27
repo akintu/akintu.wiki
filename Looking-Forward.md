@@ -43,6 +43,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 ### Bugs
 - Status effect fields will be correctly removed from the server upon their expiration.
 - Performance improvement for high-level monster-dense regions.
+- Critical hits will no longer deal an additional 100% bonus damage.  (Huge bug -- cannot believe I missed this.)
 
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
