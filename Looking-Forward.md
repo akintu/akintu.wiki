@@ -40,9 +40,13 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 ## Bug-Balance Patch
 
+### Bugs
 - Status effect fields will be correctly removed from the server upon their expiration.
-End of Summer 2013?
 - Performance improvement for high-level monster-dense regions.
+
+### Monsters
+- Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
+
 
 # Coming Later
 
