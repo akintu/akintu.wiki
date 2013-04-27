@@ -16,7 +16,7 @@ The next (small) update is planned for roughly the 5th of May.
 ### Abilities
 - Chain grasp now has a 15% chance to cause spell failure (up from 7%) and has an updated description.
 - Marksman starts with a new ability: "Hunter's Shot" which trades a small amount of accuracy for additional critical chance, critical damage, bonus might, and deals slightly more damage to large and huge foes.
-- Cusp of Escape AP cost lowered to 5 (from 10) and now deals +12% Critical damage as well.
+- Cusp of Escape AP cost lowered to 5 (from 10) and now deals +12% Critical damage as well but has an additional turn of cooldown.
 
 ### Spells
 - Shrink will reduce Attack power and DR by 18% (up from 12%).
