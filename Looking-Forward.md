@@ -15,6 +15,7 @@ The next (small) update is planned for roughly the 5th of May.
 
 ### Abilities
 - Chain grasp now has a 15% chance to cause spell failure (up from 7%) and has an updated description.
+- Marksman starts with a new ability: "Hunter's Shot" which trades a small amount of accuracy for additional critical chance, critical damage, bonus might, and deals slightly more damage to large and huge foes.
 
 ### Spells
 - Shrink will reduce Attack power and DR by 18% (up from 12%).
@@ -31,7 +32,7 @@ The next (small) update is planned for roughly the 5th of May.
 ### Bugs
 - Bug(s) related to equipping off-hand weapons over two-handed weapons will be addressed.
 - Duplicate item equip-destruction bug will be addressed.
-- Status effect fields will be correctly removed from the server upon their expiration.
+- Status effect fields will be correctly removed from the server upon their expiration. (Next patch?)
 - Traps should be removed from the game client's screens when triggered (always).
 
 ### Other
