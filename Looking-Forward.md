@@ -52,6 +52,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 ### Items
 - Some minor changes to the Force of some weapons will be made.
+- Most buffing potions have been given improved potency.
 
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
