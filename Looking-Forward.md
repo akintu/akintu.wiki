@@ -45,6 +45,11 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Performance improvement for high-level monster-dense regions.
 - Critical hits will no longer deal an additional 100% bonus damage.  (Huge bug -- cannot believe I missed this.)
 
+### Abilities
+- Mighty blow will be reverted to dealing Force x 1.5 damage and give no bonus might.
+- Quick Strike's overall damage reduction will be reduced to -5% (It will still halve force.)
+- Precise blow will grant +3% Critical hit chance (down from +6%.)
+
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
 
