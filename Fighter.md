@@ -49,7 +49,7 @@ Hit points are determined purely by your primary class.
 
 - **Mighty Blow** (Active)
   - Cost: 8 AP
-  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.60, +3 Might
+  - Effect: Melee Attack; Attack Accuracy - 5, Force modifier * 1.50
   - Flavor Text: *Hit a little harder, and hope they don't move.*
 
 - **Brace** (Active)
@@ -69,12 +69,12 @@ Hit points are determined purely by your primary class.
 
 - **Quick Strike**
   - Cost: 4 AP
-  - Effect: Melee Attack; Attack Accuracy -12, Force * 0.50, Overall Damage - 25%.
+  - Effect: Melee Attack; Attack Accuracy -12, Force * 0.50, Overall Damage - 5%.
   - Flavor Text: *Keep swinging! One of them has got to hit, right?*
 
 - **Precise Blow**
   - Cost: 7 AP 
-  - Effect: Melee Attack; Attack Accuracy + 5 and +6% Critical Hit Chance
+  - Effect: Melee Attack; Attack Accuracy + 5 and +3% Critical Hit Chance
   - Flavor Text: *Some fighters rely on more than brute strength.  They're the ones that actually hit their targets.*
 
 ### Level 4
