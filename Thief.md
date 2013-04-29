@@ -68,7 +68,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 ### Level 2
 
 - **Disarm Traps**
-  - Cost: 6 AP
+  - Cost: 5 AP
   - Effect: Utility; Disarm all adjacent, revealed traps. Success is dependent on Cunning and [[Trap Rating]].
   - Cooldown: 1x/Turn
   - Flavor Text: *Cut the red wire...wait, no! The green wire!*
@@ -121,7 +121,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Shock Fator**
   - Cost: 11 AP
-  - Effect: Debuff; Do something so shocking that the target cannot help but be stunned for a moment.  Has a **frequent** chance to stun the foe, a **reliable** chance to give a 15% attack power debuff, and a **reliable** chance to cause a 5% chance to fail to cast spells.  Mindless creatures are immune.
+  - Effect: Debuff; Do something so shocking that the target cannot help but be stunned for a moment.  Has a **frequent** chance to stun the foe, a **reliable** chance to give a 15% attack power debuff, and a **reliable** chance to cause a 10% chance to fail to cast spells.
   - Range: 6 Tiles
   - Cooldown: 3 Turns
   - Duration (Attack power reduction/spell failure chance): 3 Turns   
@@ -173,13 +173,13 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
   - Rank IV: +11 Awareness, +4 Effective Cunning
 
 - **Treasure Hunter**: Increased Gold Find
-  - Rank I: +2% Gold Find
-  - Rank II: +3% Gold Find
-  - Rank III: +5% Gold Find
-  - Rank IV: +8% Gold Find
+  - Rank I: +4% Gold Find
+  - Rank II: +6% Gold Find
+  - Rank III: +10% Gold Find
+  - Rank IV: +16% Gold Find
 
 - **Dilatant**: Increased HP, Carrying Capacity, Awareness, and Shadow Resistance
-  - Rank I: +3 HP, +5 lbs, +1 Awareness, +1% SR
-  - Rank II: +6 HP, +10 lbs, +2 Awareness, +2% SR
-  - Rank III: +9 HP, +15 lbs, +3 Awareness, +3% SR
-  - Rank IV: +14 HP, +25 lbs, +5 Awareness, +5% SR 
+  - Rank I: +3 HP, +5 lbs, +1 Awareness, +2% SR
+  - Rank II: +6 HP, +10 lbs, +2 Awareness, +4% SR
+  - Rank III: +9 HP, +15 lbs, +3 Awareness, +6% SR
+  - Rank IV: +14 HP, +25 lbs, +5 Awareness, +8% SR 
