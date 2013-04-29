@@ -16,6 +16,8 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Quick Strike's overall damage reduction will be reduced to -5% (It will still halve force.)
 - Precise blow will grant +3% Critical hit chance (down from +6%.)
 - Disarm Traps' AP cost has been reduced to 5 (from 6.)
+- Two-Weapon Targeting's Accuracy bonus has been raised to 3 (from 2.)
+- Sacrificial Strike now only grants Force x 1.4 and Critical chance +2% (no longer grants a flat bonus to Might.)
 
 ### Traits
 - Well traveled's Fire and Cold resistance has been raised to 2/4/6/9% (up from 1/2/3/5%).
