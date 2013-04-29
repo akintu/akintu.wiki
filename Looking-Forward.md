@@ -34,6 +34,8 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
 
+### Other
+- Might is now rolled from between 0 and 100% instead of 50 and 100%.
 
 # Coming Later
 
