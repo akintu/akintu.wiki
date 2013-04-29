@@ -67,7 +67,7 @@ Barbarians select one ability every even level from the Fighter skill set as wel
   - Effect: +6 Might while wielding a two-handed weapon.
 
 - **Two-Weapon Targeting** (Passive)
-  - Effect: +2 Melee Accuracy while wielding two weapons.
+  - Effect: +3 Melee Accuracy while wielding two weapons.
 
 ### Level 3 Abilities
 
