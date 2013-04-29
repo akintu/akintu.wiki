@@ -8,6 +8,8 @@ Welcome to the akintu wiki!
 
 [[Looking Forward]]
 
+[[Version History]]
+
 # Game Mechanics
 
 ## General Mechanics
