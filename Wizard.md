@@ -109,11 +109,11 @@ Spells are chosen from tiers of magic.  Each tier spans across four levels.  The
   - Rank IV: +25 Max mana
 
 - **Survivor**: 
-  - Gain a permanent bonus to your maximum health.
-  - Rank I: +4 Max HP
-  - Rank II: +8 Max HP
-  - Rank III: +12 Max HP
-  - Rank IV: +16 Max HP
+  - Gain a permanent bonus to your maximum health and intuition.
+  - Rank I: +4 Max HP, +1 Intuition
+  - Rank II: +8 Max HP, +2 Intuition
+  - Rank III: +12 Max HP, +3 Intuition
+  - Rank IV: +16 Max HP, +4 Intuition
 
 - **Spell Focus: Illusion**:
   - Give various benefits to casting Illusion spells. (Benefits only apply to illusion spells.)
