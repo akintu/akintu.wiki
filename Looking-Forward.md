@@ -33,7 +33,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
-- Hired Goons will now Panic whenever attacked with a melee attack, not just when under 50% of their HP.
+- Hired Goons will now Panic whenever hit by a melee attack, not just when under 50% of their HP.
 
 ### Other
 - Might is now rolled from between 0 and 100% instead of 50 and 100%.
