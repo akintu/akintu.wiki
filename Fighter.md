@@ -94,13 +94,13 @@ Hit points are determined purely by your primary class.
 
 - **Wound Leg**
   - Cost: 9 AP
-  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 15 and may decrease movement speed by 2 tiles/move.
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy dodge rating by 15 and has an Occasional chance to decrease movement speed by 2 tiles/move.
   - Duration: 3 Turns
   - Flavor Text: *It is surprisingly difficult to run with a broken leg.*
 
 - **Wound Arm**
   - Cost: 9 AP 
-  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy accuracy by 6 and enemy attack power by 10%.
+  - Effect: Melee Debuff; Deals no damage, Attack Accuracy -10, if successful, decreases enemy accuracy by 7 and enemy attack power by 20%.
   - Duration: 3 Turns
   - Flavor Text: *He said it was just a flesh wound.*
 
@@ -108,7 +108,7 @@ Hit points are determined purely by your primary class.
 
 - **Combo Attack**
   - Cost: 6 AP
-  - Effect: Melee Attack; -2 Accuracy, +10% Damage and gains +1 Accuracy, +1% critical chance and +3% critical damage per combo attack preceding current combo attack in this turn.
+  - Effect: Melee Attack; -2 Accuracy, +10% Damage and gains +2 Accuracy, +2% critical chance and +10% critical damage per combo attack preceding current combo attack in this turn.
 
 - **Rush** 
   - Cost: 7 AP/8 AP with heavy armor
