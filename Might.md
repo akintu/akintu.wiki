@@ -7,7 +7,7 @@ Might is used by weapons/abilities to deal additional physical damage.  A high a
 The mechanics are slightly complicated, but the main thing players need to know is that larger weapons benefit more from Might and abilities that increase Force.
 
 ## Equation (Assuming no [[critical hit]])
-- Overall Damage = (Base Weapon Roll + (Might x (Force x Ability Bonus)) Roll from 50~100%) + Ability Flat Bonus) * Overall Damage Modifier
+- Overall Damage = (Base Weapon Roll + (Might x (Force x Ability Bonus)) Roll from 0~100%) + Ability Flat Bonus) * Overall Damage Modifier
 
 ## Terms
 - Overall Damage: Damage dealt to enemy before considering [[Damage Reduction]] and [[Armor penetration]].
