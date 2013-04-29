@@ -102,7 +102,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 ### Level 6
 
 - **Defensive Slash**
-  - Cost: 10 AP 
+  - Cost: 9 AP 
   - Effect: Melee attack; Accuracy -3, Deals 75% overall damage but applies a self buff adding 10 to dodge rating if it hits.
   - Duration: 2 Turns (does not stack)
 
@@ -115,7 +115,7 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Trap: Tar** (Ranger Primary Only)
   - Cost: 5 AP
-  - Effect: Tactical; Lay a trap down on your current tile that will cover the target in flammable tar that decreases fire resistance by 20% (or gives a 20% vulnerability) and weakens their physical attack power by 5%  (Trap Rating: 30 + 1 per 7 cunning)
+  - Effect: Tactical; Lay a trap down on your current tile that will cover the target in flammable tar that decreases fire resistance by 25% and weakens their physical attack power by 10%  (Trap Rating: 30 + 1 per 7 cunning)
   - Cooldown: 1x per turn
   - Duration (Debuff): 6 Turns (does not stack.)
 
@@ -123,10 +123,10 @@ Fractions of a point are applied only once they total whole numbers.  Levelup st
 
 - **Wounding Projectiles**
   - Effect: All successful ranged attacks have a chance to lower enemy dodge rating for 2 turns.  Stacks up to 3 times.
-  - Rank I: 10% chance, -5 Dodge
-  - Rank II: 12% chance, -6 Dodge
-  - Rank III: 15% chance, -7 Dodge
-  - Rank IV: 18% chance, -8 Dodge
+  - Rank I: 12% chance, -5 Dodge
+  - Rank II: 14% chance, -6 Dodge
+  - Rank III: 17% chance, -7 Dodge
+  - Rank IV: 20% chance, -8 Dodge
 
 - **Melee Archery**
   - Effect: Reduces the miss rate from using a ranged weapon in melee range.
