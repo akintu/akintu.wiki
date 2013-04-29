@@ -168,10 +168,10 @@ Hit points are determined purely by your primary class.
 
 - **Well-traveled**
   - Gain a bonus to fire and cold elemental resistance as well as carrying capacity.
-  - Rank I: +15 lbs, +1% Fire Resistance, +1% Cold Resistance
-  - Rank II: +30 lbs, +2% Fire Resistance, +2% Cold Resistance
-  - Rank III: +45 lbs, +3% Fire Resistance, +3% Cold Resistance
-  - Rank IV: +70 lbs, +5% Fire Resistance, +5% Cold Resistance
+  - Rank I: +15 lbs, +2% Fire Resistance, +2% Cold Resistance
+  - Rank II: +30 lbs, +4% Fire Resistance, +4% Cold Resistance
+  - Rank III: +45 lbs, +6% Fire Resistance, +6% Cold Resistance
+  - Rank IV: +70 lbs, +9% Fire Resistance, +9% Cold Resistance
 
 - **Hammer and Anvil**
   - Deal additional overall damage with melee attacks against an enemy with its back against a wall (or similar immovable surface.)
