@@ -50,6 +50,9 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Quick Strike's overall damage reduction will be reduced to -5% (It will still halve force.)
 - Precise blow will grant +3% Critical hit chance (down from +6%.)
 
+### Traits
+- Well traveled's Fire and Cold resistance has been raised to 2/4/6/9% (up from 1/2/3/5%).
+
 ### Items
 - Some minor changes to the Force of some weapons will be made.
 - Most buffing potions have been given improved potency.
