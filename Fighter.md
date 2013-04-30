@@ -69,7 +69,7 @@ Hit points are determined purely by your primary class.
 
 - **Quick Strike**
   - Cost: 4 AP
-  - Effect: Melee Attack; Attack Accuracy -12, Force * 0.50, Overall Damage - 5%.
+  - Effect: Melee Attack; Attack Accuracy -12, Force * 0.50.
   - Flavor Text: *Keep swinging! One of them has got to hit, right?*
 
 - **Precise Blow**
@@ -133,17 +133,17 @@ Hit points are determined purely by your primary class.
 
 - **Tank**
   - If wearing heavy armor, gain bonus damage resistance.
-  - Rank I: +2% DR
-  - Rank II: +4% DR
-  - Rank III: +6% DR
-  - Rank IV: +9% DR
+  - Rank I: +3% DR
+  - Rank II: +5% DR
+  - Rank III: +7% DR
+  - Rank IV: +10% DR
 
 - **Fencer**
-  - If NOT wearing heavy armor, Gain bonus Melee Attack Accuracy
-  - Rank I: +2 Melee Accuracy
-  - Rank II: +4 Melee Accuracy
-  - Rank III: +6 Melee Accuracy
-  - Rank IV: +9 Melee Accuracy
+  - If NOT wearing heavy armor, Gain bonus Melee Attack Accuracy and Melee Dodge
+  - Rank I: +2 Melee Accuracy, +1 Melee Dodge
+  - Rank II: +4 Melee Accuracy, +1 Melee Dodge
+  - Rank III: +6 Melee Accuracy, +2 Melee Dodge
+  - Rank IV: +9 Melee Accuracy, +2 Melee Dodge
 
 - **Shield Resilience**
   - While equipped with a shield, you are gain resistance to knockback and bonus dodge vs. ranged attacks.
