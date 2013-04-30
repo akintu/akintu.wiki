@@ -37,6 +37,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
 - Hired Goons will now Panic whenever hit by a melee attack, not just when under 50% of their HP.
 - Monsters within the level 1-5 bracket have had their offensive capabilities increased slightly.  The most notable change is with the Vile Apprentice, who can now use her ranged attack twice in a turn if she doesn't move (up from once.)
+- Wolf Howl will now lower Might according to the level of the Wolf (9% + 1 per level) and will cause spell failure 4% of the time (up from 3%).
 
 ### Other
 - Might is now rolled from between 0 and 100% instead of 50 and 100%.
