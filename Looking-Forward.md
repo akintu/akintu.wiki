@@ -27,13 +27,13 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Survivor now grants bonus intuition in addition to maximum HP.
 
 ### Items
-- Some minor changes to the Force of some weapons will be made.
 - Most buffing potions have been given improved potency.
 - Force % has been lowered by roughly 1/3 on most weapons.
 
 ### Monsters
 - Dragonlings will use Draconic Guard earlier, and it will raise their fire resist by a larger amount.
 - Hired Goons will now Panic whenever hit by a melee attack, not just when under 50% of their HP.
+- Monsters within the level 1-5 bracket have had their offensive capabilities increased slightly.  The most notable change is with the Vile Apprentice, who can now use her ranged attack twice in a turn if she doesn't move (up from once.)
 
 ### Other
 - Might is now rolled from between 0 and 100% instead of 50 and 100%.
