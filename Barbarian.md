@@ -90,7 +90,7 @@ Barbarians select one ability every even level from the Fighter skill set as wel
   - Cooldown: 3 Turns
 
 - **Stunning Recovery** (Passive)
-  - Effect: Whenever the Barbarian is stunned, he recovers 5% of his max HP.  May occur once per monster turn.
+  - Effect: Whenever the Barbarian is stunned, he recovers 10% of his max HP.  May occur once per monster turn.
 
 ### Level 5 Abilities
 
