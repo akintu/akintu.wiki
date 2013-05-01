@@ -20,6 +20,9 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Sacrificial Strike now only grants Force x 1.4 and Critical chance +2% (no longer grants a flat bonus to Might.)
 - Stunning Recovery now restores 10% of max HP (up from 5%)
 
+### Spells
+- Chill now deals slightly more damage, and its debuff now reduces Cold resistance by 20% in addition to its dodge penalty.
+
 ### Traits
 - Well traveled's Fire and Cold resistance has been raised to 2/4/6/9% (up from 1/2/3/5%).
 - Wounding Projectile's Chance to affect has been raised 2% at all ranks.
