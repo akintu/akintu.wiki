@@ -41,6 +41,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 ### Other
 - Might is now rolled from between 0 and 100% instead of 50 and 100%.
+- Spellpower/Magic Resist are now rolled from between 0 and 100% instead of 75 and 100%.
 
 # Coming Later
 
