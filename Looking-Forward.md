@@ -7,15 +7,13 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 ## Bug-Balance Patch
 
 ### Bugs
-- Status effect fields will be correctly removed from the server upon their expiration.
-- Performance improvement for high-level monster-dense regions.
 - Critical hits will no longer deal an additional 100% bonus damage.  (Huge bug -- cannot believe I missed this.)
 - Swapping to two weapons (dual wielding) works once more.
 
 ### Abilities
-- Mighty blow will be reverted to dealing Force x 1.5 damage and give no bonus might.
-- Quick Strike's overall damage reduction will be removed (It will still halve force.)
-- Precise blow will grant +3% Critical hit chance (down from +6%.)
+- Mighty blow has been reverted to dealing Force x 1.5 damage and give no bonus might.
+- Quick Strike's overall damage reduction has been removed (It will still halve force.)
+- Precise blow grants +3% Critical hit chance (down from +6%.)
 - Disarm Traps' AP cost has been reduced to 5 (from 6.)
 - Two-Weapon Targeting's Accuracy bonus has been raised to 3 (from 2.)
 - Sacrificial Strike now only grants Force x 1.4 and Critical chance +2% (no longer grants a flat bonus to Might.)
@@ -55,6 +53,10 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 # Coming Later
 
 ## Content Patch
+
+### Bug fixes
+- Status effect fields will be correctly removed from the server upon their expiration.
+- Performance improvement for high-level monster-dense regions.
 
 ### New Classes
 - The Ninja class will be available.
