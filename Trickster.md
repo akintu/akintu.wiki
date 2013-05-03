@@ -82,7 +82,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
 
 - **Weary Bolt** (Active)
   - Cost: 5 AP
-  - Effect: Ranged Attack; Must have a crossbow equipped.  If you hit your target, it loses 5% attack power for a time.  Stacks up to a total of -20% attack power.
+  - Effect: Ranged Attack; +2 Accuracy, must have a crossbow equipped.  If you hit your target, it loses 5% attack power for a time.  Stacks up to a total of -20% attack power.
   - Duration: 3 Turns (additional stacks reset duration.)
 
 - **Risky Fighting** (Passive)
