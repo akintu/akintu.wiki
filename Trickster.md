@@ -53,7 +53,7 @@ Tricksters, like all Wizard primaries, select one spell on even levels and two o
   - Effect: +14 Dodge
 
 - **Glee** (Passive)
-  - Effect: Regain 18 + Level * 2 MP every time you dodge.
+  - Effect: Regain 10 + Level * 2 MP every time you dodge.
 
 - **Infuriating Blows** (Passive)
   - Effect: Regain 2 MP for every successful melee or ranged attack.
