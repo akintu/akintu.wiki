@@ -41,7 +41,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Singe** (Primal)
   - Cost: 6 MP & 7 AP
-  - Effect: Damage; deal 2-10 fire damage + 5% per 1 spellpower.
+  - Effect: Damage; deal 2-10 fire damage + 4% per 1 spellpower.
   - Partial: Deals 1/2 damage.
   - Critical: +20% Fire damage
   - Range: 8 Tiles
@@ -49,7 +49,7 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Chill** (Primal)
   - Cost: 10 MP & 6 AP
-  - Effect: Damage, debuff; deal 2-12 cold damage + 1% per 1 spellpower.  Has a **Frequent** chance to reduce the dodge of the target by 5 (+1.2% per 1 spellpower) and lower Cold resistance by 20%.
+  - Effect: Damage, debuff; deal 2-12 cold damage + 2% per 1 spellpower.  Has a **Frequent** chance to reduce the dodge of the target by 5 (+1.2% per 1 spellpower) and lower Cold resistance by 20%.
   - Duration: Debuff lasts 3 Turns (does not stack.)
   - Range: 6 Tiles
   - *Why should I choose this spell?*  Chill is not very mana efficient for the damage it outputs, especially when compared to either Arcane Dart or Singe.  However, Chill does have a debuff that can help out physical attackers on your team (or yourself?) land blows.  Furthermore, Chill does not suffer the 1/2 damage penalty against magically resistant foes that Singe does.
