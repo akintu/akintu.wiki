@@ -21,6 +21,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Sacrificial Strike now only grants Force x 1.4 and Critical chance +2% (no longer grants a flat bonus to Might.)
 - Stunning Recovery now restores 10% of max HP (up from 5%)
 - Weary Bolt now has +2 Accuracy.
+- Glee now recovers 10 + 2 x level MP per dodge (down from 18 + 2 x level)
 
 ### Spells
 - Chill now deals slightly more damage, and its debuff now reduces Cold resistance by 20% in addition to its dodge penalty.
