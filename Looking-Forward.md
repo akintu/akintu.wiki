@@ -10,6 +10,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 - Status effect fields will be correctly removed from the server upon their expiration.
 - Performance improvement for high-level monster-dense regions.
 - Critical hits will no longer deal an additional 100% bonus damage.  (Huge bug -- cannot believe I missed this.)
+- Swapping to two weapons (dual wielding) works once more.
 
 ### Abilities
 - Mighty blow will be reverted to dealing Force x 1.5 damage and give no bonus might.
@@ -45,6 +46,8 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 ### Other
 - Might is now rolled from between 0 and 100% instead of 50 and 100%.
 - Spellpower/Magic Resist are now rolled from between 0 and 100% instead of 75 and 100%.
+- Coordinates for the pane you enter are now displayed in Cartesian coordinates (Up is positive.)
+- Various minor display fixes for status effects
 
 # Coming Later
 
