@@ -23,6 +23,7 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 ### Spells
 - Chill now deals slightly more damage, and its debuff now reduces Cold resistance by 20% in addition to its dodge penalty.
+- Singe now scales slightly less with Spellpower (base damage remains unchanged.)
 
 ### Traits
 - Well traveled's Fire and Cold resistance has been raised to 2/4/6/9% (up from 1/2/3/5%).
