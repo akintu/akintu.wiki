@@ -2,10 +2,6 @@
 
 This page will be kept updated with the upcoming future plans for Akintu.  Check back periodically to see what features and changes the Akintu team is planning on implementing!  (See [[Version History]] for previous patches.)
 
-# Coming Soon
-
-
-
 # Coming Later
 
 ## Content Patch
