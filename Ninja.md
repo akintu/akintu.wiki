@@ -1,6 +1,6 @@
 # Overview
 
-The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  However, he has painfully weak defenses because he has no armor tolerance, little innate magical defense (from [[Piety]]) and his version of stealth, *conceal*, does not hide him from enemies in combat.  The ninja is also the fastest character in the game.
+The Ninja is the combination of a Thief primary class and a Fighter secondary class.  The Ninja specializes in dealing powerful melee attacks, attacking with dangerous shuriken, and in switching martial styles in between combat to suit his needs.  His role tends to be dealing large amounts of damage, possibly more than any other physical class.  To compensate for his painfully weak defenses (no armor tolerance, little innate magical defense (from [[Piety]]) and no true hiding from enemies via stealth), he starts with a significant bonus to all elemental resistances.  The ninja has the lowest AP cost of move actions in the game.
 
 
 ## Theme
@@ -50,8 +50,11 @@ Because Ninja select a passive style to upgrade every level as well as their pas
 
 - Conceal (Active)
   - Cost: 10 AP
-  - Effect: Replaces Stealth; Conceal grants a 40% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 40% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.  Gains +1% avoidance per 10 points of [[Sneak]] up to a maximum of 50% avoidance. Chance of breaking conceal is lowered by 1% per 5 points of [[Sneak]] down to a minimum of 25%.
+  - Effect: Replaces Stealth; Conceal grants a 40% chance that the ninja will be *missed* by a physical attack.  Most attacks performed while concealed have a 40% chance of breaking conceal.  Conceal does not hide the Ninja from enemies in combat, but behaves the same as stealth outside of combat.  Gains +1% avoidance per 10 points of [[Sneak]] up to a maximum of 50% avoidance. Chance of breaking conceal is lowered by 1% per 5 points of [[Sneak]] down to a minimum of 25%. Also grants +4 Magic resist +1 per 7 Piety.
   - Cooldown: No cooldown (unlike Stealth.)
+
+- Rigor (Passive)
+  - Effect: +20% Electric, Fire, Cold, Poison, Divine, and Shadow Resistance
 
 - Shuriken Training (Passive)
   - Flavor Text: The Ninja have mastered the art of the shuriken and can use them without penalty.
