@@ -4,6 +4,18 @@ This page will be kept updated with the upcoming future plans for Akintu.  Check
 
 # Coming Later
 
+## Balance Patch
+
+### Races
+- Humans will start with -1 [[Intuition]].
+- Dwarves will start with -4 Magic Resist (reduced from -5).
+- Elves will start with -3 Poison Tolerance (reduced from -5) not including that tolerance lost from their Constitution penalty.
+- Halflings will start with -4 Might instead of -2 Strength and will have -8 HP instead of -5 Magic Resist; they will start with +3 Cunning instead of +2.
+- Orcs will start with +4 Poison Tolerance (reduced from +5) not including that tolerance gained from their Constitution bonus.
+
+### Spells
+- Chill no longer incorrectly applies its debuff when fully resisted.
+
 ## Content Patch
 
 ### Bug fixes
