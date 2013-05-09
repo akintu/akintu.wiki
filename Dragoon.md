@@ -73,7 +73,7 @@ Dragoons gets to select an active ability every even level, and an extra ability
 
 - **Diagonal Thrusts** (Active)
   - Cost: 11 AP
-  - Effect: Melee Attacks; Strike foes in both forward diagonal directions.  Attack with 120% Force and +5% critical magnitude on each.  Must have a polearm equipped.
+  - Effect: Melee Attacks; Strike foes in all diagonal directions.  Attack with 120% Force and +5% critical magnitude on each.  Must have a polearm equipped.
   - Flavor Text: *With practice, even slow weapons like spears can become lightning fast.*
 
 ### Level 4
@@ -98,7 +98,15 @@ Dragoons gets to select an active ability every even level, and an extra ability
 
 ### Level 6
 
-- **Restful Jump Attack** (Passive-Upgrade)
-  - Effect: The time spent in midair refreshes the Dragoon's resolve.  After a jump attack, a +10% DR buff is given and a random Debuff on the Dragoon is removed.
+- **Extremist** (Passive)
+  - Effect: +5% Force with non-Polearm weapons (including ranged weapons), +1 Accuracy with Polearms, -2 Awareness, -4 Intuition
+
+- **Secondary Weaponry** (Passive)
+  - Effect: While using a melee weapon that is not a polearm, +5 Melee Dodge, +10% Armor Penetration, +15% Fire Resistance
+
+### Level 7
+
+- **Resolute Jump Attack** (Passive-Upgrade)
+  - Effect: The time spent in midair can refresh the Dragoon's resolve.  After a jump attack, there is a 50% chance that a +10% DR buff is given and a 25% chance that a random Debuff on the Dragoon is removed.
   - Duration (buff): 1 Turn (next enemy turn)
 
