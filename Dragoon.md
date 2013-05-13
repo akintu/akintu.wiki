@@ -1,6 +1,6 @@
 # Overview
 
-The Dragoon is a heavy armor, heavy mobility unit that uses polearms and jump attacks to defeat his foes.  His survivability is high, but many of his actions consume a lot of AP.  Because of his Ranger sub-class, he is able to used ranged weapons with some skill if he selects skills from that class.  The Dragoon has several passive abilities that grant him bonuses when fighting against dragons and dragon-kin.  The Dragoon's biggest weakness is his poor ability to detect and defend against traps.  He starts with a large disadvantage in this area but it can be overcome with the right Traits and gear.
+The Dragoon is a heavy armor, heavy mobility unit that uses polearms and jump attacks to defeat his foes.  His survivability is high, but many of his actions consume a lot of AP.  Because of his Ranger sub-class, he is able to used ranged weapons with some skill if he selects skills from that class.  The Dragoon has several passive abilities that grant him bonuses when fighting against dragons and dragon-kin.  The Dragoon's biggest weakness is his poor ability to detect and defend against traps.  He starts with a large disadvantage in this area but it can be partially overcome with the right Traits and gear.
 
 ## Theme
 
