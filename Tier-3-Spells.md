@@ -111,11 +111,11 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Dazzling Lights** (Illusion)
   - Cost: 20 MP & 12 AP
-  - Effect: AoE Debuff; Release a dazzling array of lights in a cone shape in the direction you choose. Monsters with eyes become dazzled, having various effects dependent on their size and level. Huge creatures are never affected. Large creatures are briefly distracted, losing 8 Accuracy for their next turn. Medium and small creatures are stunned with a **reliable** chance.  All creatures without eyes are immune.
+  - Effect: AoE Debuff; Release a dazzling array of lights in a cone shape in the direction you choose. Monsters become dazzled, having various effects dependent on their size and level. Huge creatures are never affected. Large creatures are briefly distracted, losing 8 Accuracy for their next turn. Medium and small creatures are stunned with a **reliable** chance.  All creatures without eyes are immune.
   - Duration (Distraction): Next turn only
   - Cooldown: 3 Turns
   - Range: 3 (Cone from caster)
-  - *Why should I choose this spell?* Dazzling Lights can keep a tight grouping of nearby creatures disabled with a high probability, as long as they have eyes. The MP cost is reasonable to control a potentially large number of creatures, but the short range means you must be very close to reach them.
+  - *Why should I choose this spell?* Dazzling Lights can keep a tight grouping of nearby creatures disabled with a high probability. The MP cost is reasonable to control a potentially large number of creatures, but the short range means you must be very close to reach them.
 
 - **Spellhunger Weapon** (Enchantment)
   - Cost: 28 MP & 12 AP
