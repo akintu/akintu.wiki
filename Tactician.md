@@ -85,7 +85,7 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
 ### Level 4
 
 - **Mage Hunting** (Active)
-  - Cost: 10 AP
+  - Cost: 5 AP
   - Effect: Self-buff; Against enemies with any mana, Melee/Ranged attacks: +2 Accuracy, +10% Overall damage, Hits have a **frequent** chance of causing an 8% chance to fail to cast spells.
   - Duration (buff): 5 Turns
   - Duration (debuff): 3 Turns
@@ -105,8 +105,14 @@ Tacticians learn an active ability of their choice from the Ranger and Wizard sk
 
 ### Level 6
 
-- **Improved Basic Favors** (Passive-Upgrade)
-  - Effect: Accuracy Favor's buff lasts 4 turns (up from 2).  Mana Favor has 4 charges (up from 3) and costs 1 less AP to place (down to 4 AP).  Mighty Favor has a 1x per turn cooldown (down from 1 Turn).
+- **Improved Accuracy Favor** (Passive-Upgrade)
+  - Effect: Accuracy Favor's buff lasts 4 turns (up from 2).
+
+- **Improved Mana Favor** (Passive-Upgrade) 
+  - Effect: Mana Favor has 4 charges (up from 3) and costs 1 less AP to place (down to 4 AP).
+
+- **Improved Mighty Favor** (Passive-Upgrade)
+  - Effect: Mighty Favor has a 1x per turn cooldown (down from 1 Turn).
 
 - **Offensive Tactics** (Passive)
   - Effect: +3 to all Trap Ratings, +1 to Illusion spellpower, -1 Awareness. 
