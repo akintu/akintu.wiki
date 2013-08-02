@@ -85,8 +85,8 @@ As with every tier, once you levelup past the maximum level for this tier (level
 
 - **Fever** (Mental)
   - Cost: 10 MP & 5 AP
-  - Effect: Debuff; Trick the target's internal thermometer to believe it is far warmer than it is. The target's strength wanes and susceptibility to fire increases. -15% attack power and -20% fire resistance (may cause a 20% fire vulnerability). Mindless creatures are immune to Fever.
-  - Partial: Only lowers fire resistance (cannot cause vulnerability if partially resisted)
+  - Effect: Debuff; Trick the target's internal thermometer to believe it is far warmer than it is. The target's strength wanes and susceptibility to fire increases. -15% attack power and -20% fire resistance.  
+  - Partial: Only lowers fire resistance
   - Range: 7
   - Duration: 3 Turns + 1 per 15 Spellpower
   - *Why should I choose this spell?* Fever can assist your party against foes that hit hard but don't have excellent magical resistance. It will also be a benefit to parties that have a large number of ways to deal fire damage. Because of its low AP cost and no cooldown, it could be cast multiple times in a turn if the first casting was resisted.
