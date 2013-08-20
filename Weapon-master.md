@@ -72,7 +72,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 
 - **True Friend** (Active)
   - Cost: 10 AP ~Ends Turn~ 
-  - Effect: Defensive; If you end your turn adjacent to another player that is not a Weaponmaster, you will receive all melee attacks directed at that player with a 90% certainty.  You have 5% bonus DR during this period.  You cannot counter attacks from angles that you could not previously.
+  - Effect: Defensive; If you end your turn adjacent to another player that is not a Weaponmaster, you will receive all melee attacks directed at that player with a 60% certainty.  You have 5% bonus DR during this period.  You cannot counter attacks from angles that you could not previously.
   - Duration: Next turn only
 
 - **Hold the Line** (Passive)
