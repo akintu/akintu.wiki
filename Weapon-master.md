@@ -76,7 +76,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
   - Duration: Next turn only
 
 - **Hold the Line** (Passive)
-  - Effect: If a melee attack reduces your HP to lower than 30%, you gain +5% DR until it reaches 30% or higher.  Must have a shield equipped.
+  - Effect: If your HP is reduced below 30%, you gain +5% DR until it reaches 30% or higher.  Must have a shield equipped.
 
 ### Level 4
 
