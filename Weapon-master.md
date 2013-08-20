@@ -94,5 +94,5 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 ### Level 6
 
 - **Cleave** (Active)
-  - Cost: 8 AP
-  - Effect: Melee Attack; -5 Accuracy, Deal 80% Damage to primary target and 30% damage to any other adjacent foes in a 180 degree arc.  If an axe weapon (or two) is equipped, primary damage is increased to 100%.
+  - Cost: 7 AP
+  - Effect: Melee Attack; -5 Accuracy, Deal 80% Damage to primary target and 40% damage to any other adjacent foes in a 180 degree arc.  If an axe weapon (or two) is equipped, primary damage is increased to 100%.
