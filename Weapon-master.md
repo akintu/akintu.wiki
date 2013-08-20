@@ -38,10 +38,13 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 ## Combination Abilities
 
 - Movement: 5 AP
-- Melee Attack: 5 AP (4 if using Shield)
+- Melee Attack: 5 AP
 - Ranged Attack: 8 AP
 
 ### Level 1 (Starting)
+
+- **Shield Efficiency** (Passive--No Image)
+  - Effect: When using a basic melee attack while using a shield, 1 AP is refunded.
 
 - **Direct Counterattack** (Passive)
   - Effect: Upon being attacked in melee by an enemy directly in front of you, you will immediately counterattack with a basic melee attack during the enemy's turn.
