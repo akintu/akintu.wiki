@@ -47,7 +47,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
   - Effect: When using a basic melee attack while using a shield, 1 AP is refunded.
 
 - **Direct Counterattack** (Passive)
-  - Effect: Upon being attacked in melee by an enemy directly in front of you, you will immediately counterattack with a basic melee attack during the enemy's turn.
+  - Effect: Upon being attacked in melee by an enemy directly in front of you, you will counterattack with a basic melee attack at the end of the enemy's turn. Chance to counterattack is 40% + Cunning / 4 + Dexterity / 4 (maximum 60%).
 
 - **Shield Deflection** (Active)
   - Cost: 4 AP
@@ -72,7 +72,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 
 - **True Friend** (Active)
   - Cost: 10 AP ~Ends Turn~ 
-  - Effect: Defensive; If you end your turn adjacent to another player that is not a Weaponmaster, you will receive all melee attacks directed at that player with a 60% certainty.  You have 5% bonus DR during this period.  You cannot counter attacks from angles that you could not previously.
+  - Effect: Defensive; Grant +25 DR to all allies adjacent to you and +30 DR to yourself for the coming enemy turn.  If you are using a shield, both you and affected allies gain and additional +5 DR.  If you are not using a shield, both you and affected allies gain a bonus +2 Dodge.
   - Duration: Next turn only
 
 - **Hold the Line** (Passive)
@@ -81,7 +81,7 @@ The Weaponmaster selects abilities from the Fighter and Thief sets every even le
 ### Level 4
 
 - **Direct Counterattack 2** (Passive-Upgrade)
-  - Effect: Upon being attacked in melee by an enemy directly in front of you *or in front-diagonal of you*, you will immediately counterattack with a basic melee attack during the enemy's turn.
+  - Effect: Upon being attacked in melee by an enemy directly in front of you *or in front-diagonal of you*, you will counterattack with a basic melee attack at the end of the enemy's turn. Chance to counterattack is 40% + Cunning / 4 + Dexterity / 4 (maximum 60%).
 
 ### Level 5
 
