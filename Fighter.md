@@ -146,7 +146,7 @@ Hit points are determined purely by your primary class.
   - Rank IV: +9 Melee Accuracy, +2 Melee Dodge
 
 - **Shield Resilience**
-  - While equipped with a shield, you are gain resistance to knockback and bonus dodge vs. ranged attacks.
+  - While equipped with a shield, you gain resistance to knockback and bonus dodge vs. ranged attacks.
   - Rank I: +30% Knockback resistance, +1 Dodge vs. ranged
   - Rank II: +60% Knockback resistance, +2 Dodge vs. ranged
   - Rank III: +90% Knockback resistance, +3 Dodge vs. ranged
